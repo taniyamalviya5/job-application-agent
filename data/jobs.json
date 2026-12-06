@@ -18390,15 +18390,34 @@
    "emails": [],
    "description": "* Manage and oversee the production process to ensure maximum efficiency and productivity.\n* Develop and implement strategies to improve production quality and reduce costs.\n* Lead and motivate a team of production staff to achieve targets.\n* Coordinate with other departments to ensure smooth operations.\n* Analyze production data to identify areas for improvement and optimize processes.\n* Implement and maintain quality control measures to ensure high standards.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-06T12:26:43+00:00",
-   "status": "new",
-   "updated_at": "2026-12-06T12:26:43+00:00",
+   "status": "review",
+   "updated_at": "2026-12-06T12:26:45+00:00",
    "history": [
     {
      "at": "2026-12-06T12:26:43+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-06T12:26:45+00:00",
+     "status": "review",
+     "note": "score 88"
     }
-   ]
+   ],
+   "score": 88,
+   "reasons": [
+    "Matched: Integration, Web API, Version control, Quality, Communication skills",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Interpersonal"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Mern Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Oriol Infotech,\n\nI am writing to apply for the Mern Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in Integration, Web API, Version control matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "5d7186112860": {
    "id": "5d7186112860",
@@ -18414,15 +18433,32 @@
    "emails": [],
    "description": "**OmTech** is looking for a passionate, proactive, and driven **Full Stack Developer** to join our team and contribute to the development of scalable SaaS and AI-powered solutions. We are looking for someone who enjoys building products from end to end, solving complex technical challenges, and taking ownership while working independently in a fast-paced environment.\n\n**Position**\n\nFull Stack Developer (Contract)\n\n**Experience**\n\n0–3 Years\n\n**Location**\n\nRemote / Flexible\n\n**Compensation**\n\nCompensation starting from 10,000 rupees per month *(based on skills and experience)*\n\n**Required Skills**\n\n* Django / Python\n* Experience working with LLMs\n* React.js / React Native\n* HTML, CSS & JavaScript\n* Supabase / PostgreSQL\n* Authentication & Authorization Systems\n* API Integrations & Backend Architecture\n* End-to-End SaaS Product Development\n* Scalable System Design & Data Security Best Practices\n* Strong understanding of Git and collaborative version control workflows\n* Experience using modern AI-assisted development tools (such as GitHub Copilot, Cursor, Claude Code, ChatGPT, Windsurf, or similar) to improve development productivity\n\n**Additional Requirements**\n\n* Experience working with LLMs and a basic understanding of AI-powered applications.\n* Ability to work autonomously with minimal supervision and proactively drive tasks to completion.\n* Strong problem-solving mindset with the ability to take ownership of features from design to deployment.\n* Excellent communication and collaboration skills in a remote work environment.\n\n**Preferred Experience**\n\n* AI-integrated platforms\n* AWS cloud deployments\n* Multi-user SaaS dashboards\n* Performance optimization and production deployments\n* CI/CD pipelines and DevOps best practices\n\n**Who We're Looking For**\n\nWe're looking for developers who are passionate about building impactful products, enjoy learning new technologies, and can independently solve technical challenges. The ideal candidate is proactive, takes ownership of their work, embraces AI-powered development workflows, and is comfortable working across the full stack to deliver production-ready software.\n\nPay: From ₹10,000.00 per month\n\nBenefits:\n\n* Flexible schedule\n* Paid sick time\n* Paid time off\n* Work from home\n\nWork Location: Remote",
    "found_at": "2026-12-06T12:26:43+00:00",
-   "status": "new",
-   "updated_at": "2026-12-06T12:26:43+00:00",
+   "status": "review",
+   "updated_at": "2026-12-06T12:26:45+00:00",
    "history": [
     {
      "at": "2026-12-06T12:26:43+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-06T12:26:45+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: across, api, applications., architecture, authentication",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at OM Tech,\n\nI am writing to apply for the Full Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in across, api, applications. matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   }
  },
  "runs": [
