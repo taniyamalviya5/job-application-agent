@@ -18474,15 +18474,37 @@
    "emails": [],
    "description": "**Role Overview:**\n\nWe are looking for an experienced Full Stack Software Engineer to design, develop, and scale high performance distributed applications using Node.js and React.js. The role involves building secure, responsive front-end interfaces and robust back-end services on AWS cloud infrastructure. You will collaborate with cross functional teams to optimize system architecture, performance, and scalability. The ideal candidate brings strong coding standards, cloud expertise, and a passion for building reliable, scalable platforms.\n\n  \n\n**Key Responsibilities:**\n\n* Design and develop large scale distributed services\n* Experience developing front ends that interact with the back end such as routing, state management, authentication, performance, etc.\n* Analyze and improve the efficiency, scalability, stability, and security of the platform as a whole.\n* Design and Develop effective RESTful services and APIs.\n* Collaborate with key internal partners to determine how to scale & implement front-end UIs.\n* Organize technical documentation\n* Write high-quality, maintainable, and scalable code\n* Take initiatives in developing and maintaining integrations of best practices within the back end.\n* Able to create unit testing and integration testing script for developers • Help identify systemic issues, performance bottlenecks and work on design/architect improvements\n* Perform code reviews and define characteristics of high-quality coding standards.\n* Ensure responsiveness of applications across all platforms and devices\n* Integration of user-facing elements with server-side logic\n* Building reusable code and libraries for future use\n* Optimization of the application for maximum speed and scalability\n* Implementation of security and data protection\n* Design and implementation of data storage solutions.\n\n  \n\n**Key Skills Required:** Minimum 5 years experience in the following tech stacks/similar\n\n* Front end ReactJs, ES6, Typescript, CSS 3\n* Database MySQL, PostgreSQL\n* Backend - NodeJS, ES6, Typescript, Serverless\n* AWS CDK, S3, Cognito, Route53, Lambda, EKS.\n\n  \n\n**a) Domain Expertise:**\n\n* Experience in Real estate domain or CRM is an added advantage\n* Experience in Agile Development preferred b) Individual Skills:\n* Strong communication skills\n* Ability to work within a fast-paced, collaborative environment & handling multiple projects\n* Interested in learning new technologies, creative, open-minded and a great team player\n\n  \n\n**Qualifications:**\n\n• 5+ years of post-academic experience in software engineering role\n\n• 5+ years of proficiency in building full stack applications using NodeJS & ReactJS\n\n• Experience with continuous software integration and deployment\n\n• Experience with AWS Cloud Infrastructure\n\n• Proficient understanding of code versioning tools (GIT), Lint tools (ESLINT, SonarLint)\n\n• Proficient understanding of security principles\n\n• Good Understanding of the Architecture / AWS Services\n\n• Experience on data segregation / partioning.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: Full Stack, Fullstack Development, Javascript, Architecture",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Serverless",
+    "Elastic Search",
+    "CSS",
+    "Microservices"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Fullstack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Projectsforce India,\n\nI am writing to apply for the Fullstack Developer role. I am a Senior Software Engineer, 7+ years, and my background in Full Stack, Fullstack Development, Javascript matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "ad32226fdc37": {
    "id": "ad32226fdc37",
@@ -18498,15 +18520,37 @@
    "emails": [],
    "description": "About Techdome\n\nTechdome is an AI product-driven engineering organization building production-grade technology solutions across FinTech, Healthcare, AI, and SaaS. Our products include JustInterview.ai (AI-powered hiring platform) and Sparrow (API testing platform). We focus on engineering excellence, innovation, and building secure, scalable digital solutions. Role Overview\n\nWe are looking for an experienced Principal Engineer with strong hands-on expertise in Node.js, React.js, Next.js, TypeScript, and PostgreSQL to drive technical excellence and contribute to the development of secure, scalable, and high-performance applications.\n\nThe ideal candidate should have experience designing and building production-grade systems, particularly in Healthcare, FinTech, Payments, or other security-sensitive domains. The role requires strong technical leadership, sound architectural judgment, and the ability to remain hands-on while guiding engineering teams. Key Responsibilities\n\n* Drive technical design and development of scalable, secure, and high-performance full-stack applications.\n* Make key technical decisions related to system design, technology selection, and application architecture.\n* Develop and maintain backend services using Node.js and frontend applications using React.js and Next.js.\n* Design efficient APIs, service integrations, and database structures using PostgreSQL.\n* Establish and promote engineering standards, coding practices, and development guidelines.\n* Incorporate security, privacy, and compliance requirements into application development.\n* Define and implement cloud-based solutions using Azure, AWS, or GCP.\n* Work with microservices, distributed systems, and event-driven architectures.\n* Lead technical discussions, design reviews, and code reviews.\n* Mentor engineers and support their technical growth.\n* Collaborate with clients, product teams, and business stakeholders to translate requirements into technical solutions.\n* Troubleshoot complex technical issues and ensure production reliability and performance.\n\nRequired Skills\n\n* 6+ years of professional software engineering experience, including technical ownership of production systems.\n* Strong expertise in Node.js, React.js, Next.js, TypeScript, and PostgreSQL.\n* Strong understanding of system design, microservices, distributed systems, and database architecture.\n* Hands-on experience with cloud platforms such as Azure, AWS, or GCP (Azure preferred).\n* Experience designing secure applications and implementing authentication, authorization, access controls, audit logging, and data encryption.\n* Understanding of compliance frameworks such as HIPAA, SOC 2, PCI-DSS, or GDPR.\n* Experience working in Healthcare, FinTech, Payments, Insurance, or other security-sensitive domains.\n* Strong technical leadership, problem-solving, and communication skills.\n\nGood to Have\n\n* Experience building high-scale production systems supporting 100,000+ users.\n* Knowledge of Kubernetes, containerization, and CI/CD pipelines.\n* Experience with event-driven architecture and high-availability systems.\n* Exposure to payment gateway integrations such as Stripe, Braintree, or Adyen.\n* Familiarity with AI coding tools such as Cursor, Claude Code, or GitHub Copilot.\n\nWhy Join Techdome\n\n* Work with an independent and profitable engineering organization.\n* Take ownership of impactful, production-grade engineering projects.\n* Work across FinTech, Healthcare, AI, and SaaS domains.\n* Collaborate with global teams across India, Dubai, and the US.\n* Opportunity to influence technical direction and engineering excellence.\n\nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: Backend, Application development, Healthcare, System",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Coding",
+    "HIPAA",
+    "SOC",
+    "Auditing"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Principal Engineer (MERN Stack) - Taniya Malviya",
+    "body": "Dear Hiring Team at Techdome Solutions,\n\nI am writing to apply for the Principal Engineer (MERN Stack) role. I am a Senior Software Engineer, 7+ years, and my background in Backend, Application development, Healthcare matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "ff0a1fcf1ca1": {
    "id": "ff0a1fcf1ca1",
@@ -18522,15 +18566,37 @@
    "emails": [],
    "description": "We are hiring a visionary Technology Development Manager to guide our engineering R&D and digital transformation practices. In this strategic leadership role, you will oversee the conceptualization, architecture, and delivery of advanced technical products. You will align emerging technologies with business objectives, establish DevOps excellence, lead architectural redesigns, and foster a culture of engineering innovation. This position is ideal for an experienced technical architect looking to step into executive technology management.\n\n### Responsibilities\n\n* Formulate and execute a cohesive technology development roadmap in alignment with corporate and client strategies.\n* Lead a talented team of architects, developers, and DevOps engineers to design and deliver high-performance cloud solutions.\n* Pioneer the adoption of cutting-edge technologies (such as cloud-native microservices, serverless frameworks, and AI integration).\n* Manage R&D budgets, resource allocation matrix, and technological partner integrations.\n* Establish standard DevOps pipelines (CI/CD, automated security scanning, Infrastructure as Code) across all development pipelines.\n* Engage with executive client stakeholders to pitch new technical innovations, handle scope details, and report delivery milestones.\n\n### Requirements\n\n* 10+ years of professional technology experience, with a solid background in software engineering, cloud architecture, and technical team management.\n* Demonstrated success in leading and launching commercial software products or executing enterprise digital transformations.\n* Strong understanding of modern software architectures (microservices, event-driven, hybrid cloud deployments) and DevOps practices.\n* Exceptional client-facing, communication, and team-building skills with a highly collaborative leadership style.\n* Certifications in Cloud Architecture (AWS/Azure/GCP) or Agile Project Management (PMP, PMI-ACP, SAFe) are highly regarded.\n\n### Qualifications\n\n* B.Tech/B.E. in Computer Science/IT or equivalent, MBA is a plus\n\n### Key Skills\n\n* Technology Roadmap\n* DevOps Strategy\n* Software Architecture\n* Agile Delivery\n* R&D Management\n* Cloud Architectures\n* Stakeholder Management\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: Team building, Stakeholder management, IT services, Technology Development",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Consulting",
+    "Resource",
+    "Technology",
+    "PMP"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Technology Development Manager - Taniya Malviya",
+    "body": "Dear Hiring Team at Sapical Consulting Services,\n\nI am writing to apply for the Technology Development Manager role. I am a Senior Software Engineer, 7+ years, and my background in Team building, Stakeholder management, IT services matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "6bf753d632f0": {
    "id": "6bf753d632f0",
@@ -18546,15 +18612,37 @@
    "emails": [],
    "description": "### Job Summary\n\nWe are looking for an OutSystems Senior Developer and Technical Lead to drive enterprise-grade low-code applications. In this role, you will design the front-end, core services, and database layers of OutSystems Reactive Web and Mobile applications. You will establish modular development standards, lead code reviews, architect integrations with external REST/SOAP APIs, and oversee seamless deployments across development, staging, and production environments.\n\n### Responsibilities\n\n* Lead the end-to-end design, development, and deployment of enterprise application suites on the OutSystems low-code platform.\n* Architect highly modular OutSystems applications adhering to the 4-Layer Architecture (4LA) guidelines.\n* Develop custom integrations using REST/SOAP web services, external database links, and OutSystems Integration Builder.\n* Extend OutSystems capability with custom JavaScript, advanced CSS, and integration with standard relational databases (SQL Server/Oracle).\n* Conduct code quality reviews, enforce best practices in SQL queries, and manage LifeTime deployment pipelines.\n* Provide technical mentorship to junior developers and lead daily standups with project managers.\n\n### Requirements\n\n* 5+ years of software development experience, with at least 3+ years of dedicated experience building complex applications in OutSystems.\n* OutSystems Certified Professional Developer or Certified Technical Lead credential is highly preferred.\n* Strong proficiency in relational database design, SQL querying, indexing, and store procedures optimization.\n* Solid understanding of frontend technologies (HTML, CSS, JS) to build responsive, customized OutSystems widgets.\n* Experience in agile development frameworks and leading small-to-medium development squads.\n\n### Qualifications\n\n* B.Tech / B.E. in Computer Science or MCA\n\n### Key Skills\n\n* OutSystems Reactive Web\n* OutSystems Service Studio\n* SQL Server / Oracle\n* REST/SOAP Integration\n* OutSystems Architecture\n* JavaScript\n* HTML5 CSS3\n\n### Job Type\n\nHybrid\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: IT services, Mobile applications, Application, Design development",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "HTML",
+    "Senior",
+    "Science",
+    "CSS"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for OutSystems Senior Developer & Technical Lead - Taniya Malviya",
+    "body": "Dear Hiring Team at Sapical Consulting Services,\n\nI am writing to apply for the OutSystems Senior Developer & Technical Lead role. I am a Senior Software Engineer, 7+ years, and my background in IT services, Mobile applications, Application matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "c953dc2659e0": {
    "id": "c953dc2659e0",
@@ -18570,15 +18658,32 @@
    "emails": [],
    "description": "**Senior SDET / QA Engineer – Agentic AI Platform**\n\nWe are looking for an experienced **Senior SDET / QA Engineer** with strong expertise in test automation, API testing, and AI validation to ensure the quality and reliability of enterprise Agentic AI applications.\n\nThe ideal candidate should have hands-on experience in UI and API automation, microservices testing, Generative AI, LLM testing, and RAG workflow validation.\n\n**Key Responsibilities**\n\n* Develop and execute automated test scripts for UI, APIs, microservices, and integrations.\n* Own end-to-end test planning, quality strategy, and release readiness.\n* Validate AI agents, prompts, RAG workflows, tool invocation, and guardrails.\n* Perform functional, integration, regression, API, and database testing.\n* Evaluate LLM outputs for accuracy, hallucinations, relevance, groundedness, safety, and bias.\n* Build and maintain automation and regression test suites.\n* Integrate automated testing into CI/CD pipelines.\n* Identify defects, perform root cause analysis, and coordinate with development teams.\n\n**Required Skills**\n\n* 5+ years of experience in Software Testing / QA / SDET.\n* 3+ years of experience in test automation using Python, Java, JavaScript, or TypeScript.\n* Strong experience in API testing, microservices, and enterprise applications.\n* Hands-on experience with Playwright, Cypress, Selenium, REST Assured, Postman, pytest, JUnit, or TestNG.\n* Experience with CI/CD pipeline integration.\n* Strong knowledge of SQL, data validation, and defect management.\n* Understanding of cloud-native architecture, containers, monitoring, and observability.\n* Knowledge of Generative AI, prompt testing, and AI/ML model evaluation.\n\n**Good-to-Have Skills**\n\n* Experience testing Generative AI, Conversational AI, or Agentic AI applications.\n* Knowledge of RAG, Vector Search, Embeddings, Prompt Engineering, Guardrails, and AI Orchestration.\n* Experience building LLM evaluation frameworks, AI scorecards, and prompt regression tests.\n* Exposure to Healthcare, Insurance, Pharmacy, or Financial Services domains.\n* Knowledge of HIPAA, PHI, data privacy, security, and Responsible AI.\n* Exposure to Azure, AWS, GCP, Docker, and Kubernetes.\n\n**Preferred Candidate Profile**\n\nCandidates with hands-on experience in enterprise applications, cloud-native platforms, distributed systems, and AI-enabled products will be preferred.\n\nExperience in evaluating LLM outputs for hallucinations, safety, relevance, groundedness, and bias will be an added advantage.\n\nPay: ₹70,000.00 - ₹130,000.00 per month\n\nExperience:\n\n* QA/QC: 5 years (Preferred)\n\nWork Location: Remote",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "review",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: added, agents, api, apis, applications",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Senior SDET / QA Engineer – Agentic AI Platform - Taniya Malviya",
+    "body": "Dear Hiring Team at Induansh Private Limited,\n\nI am writing to apply for the Senior SDET / QA Engineer – Agentic AI Platform role. I am a Senior Software Engineer, 7+ years, and my background in added, agents, api matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "038349ec94de": {
    "id": "038349ec94de",
@@ -18594,15 +18699,36 @@
    "emails": [],
    "description": "Join phData , a remote-first data and AI consultancy company with employees across the United States, Latin America, and India. We partner with industry leaders, including Snowflake, AWS, Anthropic, Glean, and dbt, to solve the complex data and AI challenges that slow large enterprises.\n\nWere growing fast, and we give our people real ownership over their work. We hire top performers and trust them to deliver results.\n\n**Why phData**\n\n* Snowflake Implementation Partner of the Year - 7 consecutive years , and 2026 Snowflake AI Partner of the Year\n* AWS Premier Tier Services Partner - the highest tier of recognition in the AWS Partner Network\n* 2025 Fivetran Partner of the Year (4th consecutive year)\n* 2025 dbt Labs Partner of the Year (3x winner) with Visionary partner status\n* 2026 KNIME Customer Excellence Partner of the Year\n* Preferred Partner in the Anthropic Claude Partner Network\n* #1 Partner in Snowflake Advanced Certifications\n* 600+ Expert Cloud Certifications (Sigma, AWS, Azure, Dataiku, and more)\n* Recognized as an award-winning workplace in the US , India and LATAM\n\n**Senior Data Engineer**\n\nData Engineering\n\n**About the Role**\n\nYou build production data solutions for clients, and you own complex engineering workstreams from development through deployment. When a workstream is yours and it slips quietly, the client finds out before the team does, and that is your miss. You work directly with client stakeholders and with engineers across time zones, and you are expected to contribute to design decisions, not just implement them. AI-first engineering is how you do the work, not a line on a slide.\n\n**About You**\n\nYou are a hands-on data engineer. The traits below arent aspirational; they describe who you already are:\n\n* Youve found a bug in your own code after it shipped, and you told the team before anyone else noticed.\n* Youve argued against a design in review, been overruled, and then made it work anyway.\n* **Owned workstreams:** You treat a complex workstream as yours, including the parts nobody assigned. You find the blocker before it finds the schedule.\n* **AI in your daily work:** You use AI in your own coding, testing, and troubleshooting, and you know where it fails.\n* **Distributed by default:** You work well across time zones, and you write things down so a handoff doesnt depend on a call.\n\nIf none of that landed, this probably isnt your role, and thats fine. If more than a couple did, keep reading.\n\n**What Youll Own**\n\n* Participate in discovery sessions to understand business goals, technical requirements, and solution constraints, and translate client needs into scalable, production-ready Data AI solutions.\n* Serve as a senior technical contributor throughout client engagements.\n* Contribute recommendations on architecture, tooling, implementation approaches, and technical trade-offs.\n* Develop technical documentation, implementation plans, data models, and engineering standards.\n* Build and deliver enterprise Data AI solutions from development through production deployment, owning complex engineering workstreams.\n* Identify technical risks early, troubleshoot issues, and remove implementation blockers.\n* Use AI across the software delivery lifecycle to improve engineering productivity, code quality, documentation, testing, troubleshooting, and client outcomes.\n* Mentor engineers through technical coaching, code reviews, and development best practices, and contribute to hiring, onboarding, and technical enablement.\n\n**The Table Stakes**\n\nSkills and experience below get you in the room; the traits above are what get you the job.\n\n**Experience**\n\n* 5+ years in Data Engineering, Software Engineering, or related technical consulting roles.\n* Proven experience building and delivering enterprise Data AI solutions into production in cloud environments.\n* Demonstrated experience delivering with AI across the software delivery lifecycle, including engineering productivity, code quality, testing, documentation, troubleshooting, and client outcomes.\n* Consulting experience contributing to technical discovery, solution design, engineering delivery, and client-facing engagements.\n\n**Technical and functional skills**\n\n* Hands-on experience with many of these cloud and data platforms: Snowflake, Databricks, Google BigQuery, AWS, Microsoft Azure, Google Cloud Platform.\n* Hands-on experience with data engineering technologies: Python, SQL, Java and/or Scala, Spark, Kafka, Airflow, dbt, Fivetran, Matillion, or similar.\n* Experience with modern engineering practices: CI/CD, Infrastructure as Code, observability, and monitoring.\n* Experience using AI in day-to-day engineering and solution delivery with tools such as Anthropic Claude, OpenAI, GitHub Copilot, Microsoft Copilot, Google Gemini, Snowflake Cortex AI, AWS Bedrock, LangChain, LangGraph, or similar enterprise AI platforms and frameworks.\n\n**Preferred (helps you stand out, not required)**\n\n* Industry certifications across Snowflake, AWS, Azure, GCP, Anthropic, and/or Databricks.\n* Contributions to technical communities through speaking, writing, open source, or internal enablement.\n\nBenefits at phData\n\n* Remote-First Workplace\n* Medical Insurance for Self Family\n* Medical Insurance for Parents\n* Term Life Personal Accident\n* Wellness Allowance\n* Broadband Reimbursement\n* Continuous learning and growth opportunities to enhance your skills and expertise\n* Other benefits include paid certifications, professional development allowance, and bonuses for creating company-approved content\n\nphData celebrates diversity and is committed to creating an inclusive environment for all employees. Our approach helps us to build a winning team that represents a variety of backgrounds, perspectives, and abilities. So, regardless of how your diversity expresses itself, you can find a home here at phData. We are proud to be an equal opportunity employer. We prohibit discrimination and harassment of any kind based on race, color, religion, national origin, sex (including pregnancy), sexual orientation, gender identity, gender expression, age, veteran status, genetic information, disability, or other applicable legally protected characteristics. If you would like to request an accommodation due to a disability, please contact us at People Operations.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "review",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: Code Quality, Data Engineering, Artificial Intelligence, Quality, Engineering",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Data modeling",
+    "Bigquery",
+    "Airflow"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr Data Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at phData,\n\nI am writing to apply for the Sr Data Engineer role. I am a Senior Software Engineer, 7+ years, and my background in Code Quality, Data Engineering, Artificial Intelligence matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "84eb440e2946": {
    "id": "84eb440e2946",
@@ -18618,15 +18744,38 @@
    "emails": [],
    "description": "About the Role\n\nWe are looking for an ERPNext Developer to join our engineering team. You will build, customize, and maintain ERPNext modules for clients and internal projects using the Frappe Framework.\n\nKey Responsibilities\n\n- Design and develop custom DocTypes, workflows, and reports in ERPNext  \n- Write Python-based server scripts and REST API integrations  \n- Build client-side features using JavaScript and Frappes form builder  \n- Translate business requirements into technical solutions  \n- Review code, write unit tests, and maintain documentation  \n- Participate in deployments (bench, nginx, supervisor)\n\nRequired Skills\n\n- Proficiency in Python and the Frappe Framework  \n- Solid understanding of ERPNext modules (HR, Accounts, Manufacturing, etc.)  \n- JavaScript / jQuery for frontend customizations  \n- MariaDB / SQL for data queries and optimization  \n- Version control with Git\n\nGood to Have\n\n- REST API development experience  \n- Docker and Linux server administration  \n- Understanding of ERPNext deployment pipelines\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 38"
     }
-   ]
+   ],
+   "score": 38,
+   "reasons": [
+    "Matched: Javascript, Workflow, Version control",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "SQL",
+    "Mariadb",
+    "jQuery",
+    "Manufacturing",
+    "Docker"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for ERPNext Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Hybrowlabs Technologies,\n\nI am writing to apply for the ERPNext Developer role. I am a Senior Software Engineer, 7+ years, and my background in Javascript, Workflow, Version control matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "d8607cf7f44c": {
    "id": "d8607cf7f44c",
@@ -18642,15 +18791,39 @@
    "emails": [],
    "description": "Carnera is an AI-first product engineering company helping innovative, US-based enterprises build, modernize, and transform their technology. We combine strong engineering fundamentals with AI-native ways of working to solve complex technical and business problems and turn ideas into scalable, high-quality products.\n\nWe believe the future of software engineering isn't about AI replacing engineers-it's about engineers who know how to use AI to think better, build faster, and solve problems that weren't practical before. At Carnera, AI is becoming part of how we design, develop, test, and deliver software every day.\n\n### Job Summary\n\nYou'll work closely with our engineering teams and clients to build modern enterprise applications, contribute to architectural decisions, and use AI-powered tools to improve how you design, develop, test, and ship software.\n\nWe're looking for engineers who don't just know how to write code, but are excited about how software engineering is evolving, and want to be part of that future.\n\n### Skills\n\n* Primary Skills - Node.js, JavaScript, TypeScript, AWS DynamoDB, React.js, System Design, REST\n* Secondary Skills - MySQL or PostgreSQL, Redis or Amazon ElastiCache, S3, SNS, ECS, EC2.\n\n### Qualifications\n\n* 5-7 years of strong programming experience in full stack development and cloud technologies.\n* At least 5 years of relevant hands-on experience with Node.js, JavaScript, or TypeScript.\n* Strong problem-solving skills with solid knowledge of data structures and algorithms.\n* Good understanding of commonly used software design patterns and architectural principles.\n* Hands-on experience developing backend services using Node.js and TypeScript.\n* Experience developing RESTful APIs and microservice-based applications.\n* Hands-on experience building frontend applications using React, HTML, CSS, and JavaScript.\n* Experience designing DynamoDB tables, partition keys, sort keys, secondary indexes, and application access patterns.\n* Experience developing applications using AWS services such as ECS, Lambda, S3, SQS, API Gateway, and CloudWatch.\n* Experience building scalable, secure, and highly available cloud-native applications.\n* Experience with automated testing frameworks such as Jest, Mocha, React Testing Library, Cypress, or Playwright.\n* Experience with CI/CD and containerization tools such as Docker and Jenkins.\n* Experience using Git-based source-control and development workflows.\n* Good understanding of application monitoring, debugging, and production-support practices.\n* Strong communication and collaboration skills.\n\n### Preferred Skills\n\n* Troubleshoot and resolve complex customer-facing and production issues across frontend and backend systems.\n* Proactively identify and address issues related to application performance, stability, scalability, security, and extensibility.\n* Design, develop, and maintain scalable backend services and RESTful APIs using Node.js and TypeScript.\n* Develop responsive, reusable, and maintainable frontend applications using React.\n* Design and implement efficient data models and access patterns using Amazon DynamoDB.\n* Build cloud-native and event-driven applications using AWS services such as ECS, Lambda, S3, SQS, API Gateway, and CloudWatch.\n* Develop asynchronous processing workflows and integrations using queues and serverless services.\n* Define application architecture and relationships between services, components, and subsystems.\n\nAt Carnera, we hire smart, curious, and ambitious individuals. Even if you don't meet every single requirement, we'd still love to hear from you; we value potential as much as experience.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 25"
     }
-   ]
+   ],
+   "score": 25,
+   "reasons": [
+    "Matched: Architecture, AWS IAM",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Algorithms",
+    "Containerization",
+    "Cs",
+    "Cypress",
+    "CSS",
+    "Gateways"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Senior MERN Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Carnera Technologies,\n\nI am writing to apply for the Senior MERN Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in Architecture, AWS IAM matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "979b904ea8e2": {
    "id": "979b904ea8e2",
@@ -18666,15 +18839,38 @@
    "emails": [],
    "description": "**Frontend Engineer**    \n\nWorldwide/Remote\n\n  \n   \n  **Responsibilities**    \n\n* Creating trustworthy user experiences by building interfaces of complex applications\n* Close cooperation with the UI/UX design team and product managers\n\n  \n   \n  **Minimum Requirements**    \n\n* 4+ years production software engineering experience with Javascript React/Angular frameworks\n* Familiar with modern trends and best practices in front-end architecture, product and design lifecycles.\n* Experience designing and implementing UI components to existing applications\n\n  \n   \n  **Nice to haves**    \n\n* You've worked in front-end teams in the fintech or blockchain industries\n* Experience working with WebSockets\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 38"
     }
-   ]
+   ],
+   "score": 38,
+   "reasons": [
+    "Matched: UX Design, Software engineering, Angular",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Blockchain",
+    "UI",
+    "UX",
+    "React.js",
+    "Front end"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Frontend Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Margex,\n\nI am writing to apply for the Frontend Engineer role. I am a Senior Software Engineer, 7+ years, and my background in UX Design, Software engineering, Angular matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "7e54bd1b7920": {
    "id": "7e54bd1b7920",
@@ -18690,15 +18886,38 @@
    "emails": [],
    "description": "* Design, develop, and maintain high-quality web applications using React.js.\n  \n* Collaborate with cross-functional teams to identify and prioritize project requirements.\n  \n* Develop and implement new features and functionalities in existing applications.\n  \n* Troubleshoot and resolve technical issues efficiently.\n  \n* Participate in code reviews and contribute to improving overall code quality.\n  \n* Stay updated with the latest trends and technologies in React.js development.\n  \n\n  \n\n### Disclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 38"
     }
-   ]
+   ],
+   "score": 38,
+   "reasons": [
+    "Matched: Javascript, Tools, Application",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Hooks",
+    "Coding",
+    "SAS",
+    "Cs",
+    "CSS"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for React.js Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Tekzee,\n\nI am writing to apply for the React.js Developer role. I am a Senior Software Engineer, 7+ years, and my background in Javascript, Tools, Application matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "06784629ee41": {
    "id": "06784629ee41",
@@ -18714,15 +18933,39 @@
    "emails": [],
    "description": "* Develop high-quality, scalable, and efficient software applications using PHP.\n  \n* Collaborate with cross-functional teams to identify and prioritize project requirements.\n  \n* Design, develop, and test software applications to meet business needs.\n  \n* Troubleshoot and resolve technical issues efficiently.\n  \n* Participate in code reviews and contribute to improving overall code quality.\n  \n* Stay updated with the latest trends and technologies in PHP development.\n  \n\n  \n\n### Disclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 25"
     }
-   ]
+   ],
+   "score": 25,
+   "reasons": [
+    "Matched: Javascript Frameworks, Javascript",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Coding",
+    "OOPS",
+    "Cs",
+    "CSS",
+    "Program",
+    "PHP Programming"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for PHP Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Tekzee,\n\nI am writing to apply for the PHP Developer role. I am a Senior Software Engineer, 7+ years, and my background in Javascript Frameworks, Javascript matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "006b3e266c61": {
    "id": "006b3e266c61",
@@ -18738,15 +18981,39 @@
    "emails": [],
    "description": "### Job Summary\n\nWe are seeking a Senior Java Backend Developer with rich experience in Microservices architectures, Spring Boot, and Apache Kafka. You will design, build, and deploy highly scalable, event-driven microservices to process high-throughput transaction flows. The ideal candidate has deep expertise in Spring Boot, Spring Cloud, Hibernate, RESTful API design, relational/non-relational databases, and message brokers like Apache Kafka for real-time asynchronous stream processing.\n\n### Responsibilities\n\n* Design and build modular microservices using Java 17+, Spring Boot, Spring Cloud, and Spring Security.\n* Develop event-driven messaging and real-time streaming architectures using Apache Kafka topics, producers, and consumers.\n* Create and optimize high-throughput REST APIs, documenting endpoints using Swagger/OpenAPI specifications.\n* Configure data access layers with Hibernate/JPA and write optimized SQL queries for relational databases like PostgreSQL.\n* Package applications into Docker containers and support Kubernetes cluster orchestration for cloud environments.\n* Implement distributed tracing, logging, and performance monitoring utilizing ELK Stack, Prometheus, or Grafana.\n\n### Requirements\n\n* 4+ years of professional backend development experience with Java, Spring Boot, and microservices architecture.\n* Hands-on experience setting up, configuring, and working with Apache Kafka message brokers and event-driven patterns.\n* Strong knowledge of API security standards (OAuth2, JWT, OIDC) and microservices pattern implementations (API Gateway, Circuit Breaker).\n* Familiarity with containerization (Docker) and Continuous Integration/Continuous Deployment (CI/CD) pipelines.\n* Solid troubleshooting skills, unit testing proficiency (JUnit, Mockito), and agile development team experience.\n\n### Qualifications\n\n* Job Type: Hybrid\n* Education: B.Tech / B.E. in Computer Science or equivalent\n* Experience: 4 - 8 years\n\n### Key Skills\n\n* Spring Boot\n* Microservices\n* Apache Kafka\n* REST APIs\n* Hibernate / JPA\n* PostgreSQL / MySQL\n* Docker Kubernetes\n* Spring Cloud\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 12"
     }
-   ]
+   ],
+   "score": 12,
+   "reasons": [
+    "Matched: IT services",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Postgresql",
+    "JPA",
+    "Senior",
+    "Science",
+    "Spring Boot",
+    "Computer"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Senior Java Developer (Microservices, Spring Boot & Kafka) - Taniya Malviya",
+    "body": "Dear Hiring Team at Sapical Consulting Services,\n\nI am writing to apply for the Senior Java Developer (Microservices, Spring Boot & Kafka) role. I am a Senior Software Engineer, 7+ years, and my background in IT services matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "a06231a2dbe4": {
    "id": "a06231a2dbe4",
@@ -18762,15 +19029,38 @@
    "emails": [],
    "description": "### Job Summary\n\nWe are seeking an experienced MERN Stack Developer with 3 to 5 years of full-stack engineering expertise to join our delivery center in Indore, Madhya Pradesh under a hybrid work arrangement. In this role, you will build responsive web applications, design performant Node.js/Express microservices, and optimize MongoDB data schemas.\n\n### Responsibilities\n\n* Develop dynamic, high-performance web applications using MongoDB, Express.js, React.js, and Node.js.\n* Design and implement RESTful API services with comprehensive validation, security headers, and authentication (JWT/OAuth).\n* Build modular React components with TypeScript and clean state management (Redux Toolkit or Zustand).\n* Model, index, and query MongoDB document collections for high throughput and rapid query response times.\n* Collaborate in daily agile standups, code reviews, and sprint retrospectives with Indore engineering squads.\n* Write unit tests and automate integration tests across both frontend and backend layers.\n\n### Requirements\n\n* 3 to 5 years of commercial software development experience across the complete MERN stack.\n* Proficiency with TypeScript in both React (frontend) and Node.js (backend) environments.\n* Strong understanding of asynchronous programming, event loop mechanics, and NoSQL data structures.\n* Hybrid availability to work from our Indore, Madhya Pradesh office as required by project schedules.\n* Solid fundamentals in Git version control, branch management, and CI/CD basics.\n\n### Education\n\nB.Tech / B.E. in Computer Science, MCA, or relevant discipline\n\n### Location\n\nIndore, Madhya Pradesh\n\n### Job Type\n\nHybrid\n\n### Key Skills\n\n* MongoDB\n* Express.js\n* React.js\n* Node.js\n* TypeScript\n* RESTful APIs\n* Redux / Zustand\n* Tailwind CSS\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 38"
     }
-   ]
+   ],
+   "score": 38,
+   "reasons": [
+    "Matched: GIT, Backend, Version control",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Consulting",
+    "Science",
+    "Data",
+    "Data structures",
+    "Computer"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for MERN Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Sapical Consulting Services,\n\nI am writing to apply for the MERN Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in GIT, Backend, Version control matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "b737d697c6df": {
    "id": "b737d697c6df",
@@ -18786,15 +19076,32 @@
    "emails": [],
    "description": "**Job Summary**\n\nAs a Full Stack Developer, you’ll contribute to software and application development across front-end and back-end systems. You’ll help build, improve and maintain reliable applications, working with colleagues to turn requirements into practical technical solutions.\n\nResponsibilities\n\n* Build and maintain backend services and APIs in Node.js and TypeScript.\n* Build the web app in React and TypeScript, turning designs and mock-ups into working screens.\n* Write and maintain Python code for data processing, calculations, statistics and forecasting.\n* Connect to advertising platform APIs (Google Ads, Microsoft Advertising, Meta, LinkedIn) to read performance data and, where approved, publish changes.\n* Integrate large language models (for example Anthropic Claude or OpenAI) with tool calling. Control their cost through caching, sending compact data and spending limits.\n* Design PostgreSQL tables and queries. Keep each customer's data separate and secure.\n* Write automated tests that prove the numbers are correct, not just that the code runs.\n* Review and direct AI-generated code (Cursor, Claude Code) and check it before it ships.\n* Deploy safely through a reviewed process, and monitor speed, errors and running costs.\n* Find and remove unused or duplicate code, with proof that nothing depends on it.\n\nMarketing understanding\n\nYou don't need to be a marketer, but you need to understand the data you are working with:\n\n* How paid advertising accounts are organised: account, campaign, ad group, keyword, ad.\n* Common measures and how they are calculated: impressions, clicks, cost, conversions, click rate, cost per conversion, return on ad spend.\n* Why rates must be calculated from totals, not averaged.\n* Why date ranges, time zones and currencies must match before comparing numbers.\n* Basic ideas such as search terms, bidding strategies, budgets and pacing, and ad copy testing.\n* Experience with Google Ads, Google Analytics or a similar marketing tool is a strong plus.\n\nTech stack\n\nArea\n\nTools\n\nBackend\n\nNode.js, TypeScript, Express, Zod, Jest\n\nFrontend\n\nReact 18, TypeScript, Vite, Tailwind CSS, shadcn/ui\n\nData and calculations\n\nPython 3\n\nDatabase\n\nPostgreSQL on Supabase, including row-level security\n\nAI\n\nLarge language model APIs (Anthropic Claude): tool calling, prompt caching, token cost tracking\n\nIntegrations\n\nAdvertising platform APIs (Google Ads, Microsoft Advertising, Meta, LinkedIn)\n\nHosting and code\n\nRailway, Vercel, GitHub\n\nAI coding tools\n\nCursor, Claude Code\n\nMust-have skills\n\n* 5+ years building production web software, including 3+ years with TypeScript and Node.js.\n* Strong Python for data work: aggregation, statistics, and careful handling of totals and rates.\n* React and TypeScript on the frontend.\n* Solid PostgreSQL: data modelling, query performance and access control.\n* Has built at least one feature on a large language model API, and understands how tokens, caching and context size affect cost.\n* Writes good automated tests and is comfortable in an unfamiliar codebase.\n* Explains technical decisions in plain English to non-technical people.\n\nNice to have\n\n* Hands-on experience with the Google Ads API or another advertising or analytics API.\n* Experience in a marketing technology, analytics or agency setting.\n* Has built bulk-edit or approval workflows (preview, batch publish, undo).\n* Experience running untrusted code safely in a sandbox.\n* Background in forecasting or statistics.\n* Early-stage startup experience as one of the first engineers.\n\nHow we work\n\n* Fix and simplify what exists before building something new.\n* One clear place in the code for each job, with no duplicates.\n* Numbers come from tested code, never from the AI model.\n* Be honest about what is proven, what is assumed and what is untested.\n* Changes go through review and approval before they reach production.\n\nWork Location: Remote",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "review",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: across, analytics, api, apis, app",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Rimora,\n\nI am writing to apply for the Full Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in across, analytics, api matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "db3492373c3b": {
    "id": "db3492373c3b",
@@ -18810,15 +19117,32 @@
    "emails": [],
    "description": "**Job Summary:**\n\nThe React Frontend Engineer is responsible to develop and support corporate websites and business applications by building React Frontend technology-based UI/UX components and integrate with Sitecore backend services in association with Group Leader and team members to provide the Bank with efficient and cost-effective way to handle CMS/Custom Vendor applications. Develop frontend solutions based on business requirements, document solutions as per SDLC process. The Jobholder also provides support for application software and systems including applications administration in non-production environment as applicable.\n\n**Ideal Candidate should have:**\n\n* A University degree in Computer Science and/or equivalent experience.\n* Hands-on agile development methodology\n* Experience of minimum 4 - 7 years of frontend development for Sitecore CMS based solutions\n* Strong hands-on frontend development experience with a Sitecore headless module.\n* Should have an excellent understanding of CSS/HTML, JavaScript and ES6\n* Should have proven working experience in NodeJS and GraphQL\n* Should have experience in Sitecore JSS with React, Node JS\n* Should have working experience on SXA, Cortex, JSS, multi-site, multi-lingual, Sitecore Analytics personalization features\n* Implement React best practices in relation Sitecore JSS as and when required\n* Strong experience with Tailwind CSS\n* Should have exposure to cloud platforms (Azure/AWS)\n* Should have excellent working experience on GIT Hub / GIT Lab branching strategies and standard practices.\n* Should be a team player with the ability to work very effectively in a collaborative and team-oriented manner.\n* Should be confident, pro-active with positive attitude and zeal to learn quickly.\n* Must be a fluent communicator with strong interpersonal and negotiation skills, open to accept challenges\n* Must be detail oriented and able to multitask.\n* Fluent in oral and written English, working knowledge of Arabic is a plus\n\n**Key Responsibilities:**\n\n* Develop Excellent React Sitecore CMS based UI/UX to meet business requirements\n* Design state of the art UI/UX components and to ensure customer requirements are met\n* Knowledge and ability to apply OOD and impact to the application development process\n* Strong Experience with a JavaScript web framework like React preferred\n* Experience with responsive page layout - Tailwind CSS is a must\n* Knowledgeable of cross browser support issues, debugging and testing techniques\n* Issues detection, resolution and management.\n* Document solutions as per SDLC documents, flowcharts, manuals\n* Build proof of concept examples. Interface with other systems as per requirement\n* Document, log, track and report issues on a daily basis.\n* Document unit test cases get them validated\n* Document change implementation details for release with all the source code, configurations, export of formulae and workflow.\n* Handover knowledge to other members/teams on the project to ensure backup plan\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "review",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: also, analytics, application, applications, applications.",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for React Frontend Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Datacube Consultancy & Solutions,\n\nI am writing to apply for the React Frontend Engineer role. I am a Senior Software Engineer, 7+ years, and my background in also, analytics, application matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "644b5671ff8b": {
    "id": "644b5671ff8b",
@@ -18834,15 +19158,34 @@
    "emails": [],
    "description": "We are looking for an experienced AEM Full Stack Developer with strong expertise in Adobe Experience Manager (AEM), particularly AEM Guides, along with Java backend development and frontend technologies. The ideal candidate should have a proactive mindset, take ownership of deliverables, and be enthusiastic about exploring emerging technologies such as Python, AWS, and AI/GenAI.\n\n  \n  **Key Responsibilities**    \n\n* Develop, customize, and maintain applications using Adobe Experience Manager (AEM).\n* Work extensively with AEM Guides to develop and manage structured content solutions.\n* Build and maintain backend services using Java.\n* Develop and integrate REST APIs and third-party services.\n* Work with JavaScript frameworks to support frontend development.\n* Collaborate with cross-functional teams to deliver scalable and efficient solutions.\n* Take ownership of assigned tasks and ensure timely delivery.\n* Explore opportunities to leverage Python, AWS, and AI/GenAI technologies.\n\n **Required Skills**    \n\n* 5-7 years of hands-on experience in Adobe Experience Manager (AEM).\n* Minimum 3 years of experience working with AEM Guides.\n* Strong expertise in Java backend development.\n* Good understanding of REST APIs and system integrations.\n* Hands-on experience with JavaScript and related frameworks.\n* Strong problem-solving and debugging skills.\n* Ability to work independently in a remote environment.\n\n **Good to Have**    \n\n* Knowledge of Python.\n* Exposure to AWS cloud services.\n* Familiarity with AI/ML and Generative AI technologies.\n* Proactive mindset with strong ownership and communication skills.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "review",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "review",
+     "note": "score 88"
     }
-   ]
+   ],
+   "score": 88,
+   "reasons": [
+    "Matched: Integration, Management, Healthcare, Backend, Communication skills",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Adobe"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for AEM Full Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Techdome Solutions,\n\nI am writing to apply for the AEM Full Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in Integration, Management, Healthcare matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "633d60d7ba3a": {
    "id": "633d60d7ba3a",
@@ -18858,15 +19201,37 @@
    "emails": [],
    "description": "Role details\n\nExperience C4C 7+ years and BTP 1-2 years\n\nNote The candidate should be completely Technical About the role\n\nSAP C4C Technical Consultant SAP BTP Full Stack Developer\n\nWe are looking for a hands-on consultant to build and maintain SAP Cloud for Customer (C4C) extensions using SAP Cloud Applications Studio and develop full stack applications on SAP BTP. You will work directly with customers and functional teams from requirements through go-live and production support.\n\nKey responsibilities\n\n- Develop custom business objects, extend standard objects, write ABSL business logic, and enhance C4C screens using the Studio UI Designer. Test and deploy solutions and patches across tenants.\n\n- Build BTP applications using SAP CAP with Node.js or Java, CDS, OData, SAP HANA Cloud, and SAPUI5 or Fiori elements.\n\n- Integrate C4C and BTP applications with SAP and third-party systems using OData, SOAP, or REST APIs. Configure communication arrangements, destinations, and secure access as needed.\n\n- Deploy applications to Cloud Foundry using MTA, Git, and CI/CD. Troubleshoot production issues across both platforms.\n\n- Run customer workshops and demos, recommend when to use standard configuration, a Studio extension, or a BTP application, and support user acceptance testing.\n\nRequired experience: Hands-on production delivery in both SAP Cloud Applications Studio (SDK/PDI) and SAP BTP full stack development, with experience in integrations, application security, and customer-facing delivery.\n\nPreferred: Experience with SAP Integration Suite, SAP S/4HANA integrations, or SAP Cloud Connector.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: Full Stack, Javascript, Cloud Foundry, Application",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "SAP",
+    "SAP C4c",
+    "Cap",
+    "Foundry"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for SAP C4C Technical Consultant & SAP BTP Full Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Aviintech Business Solutions,\n\nI am writing to apply for the SAP C4C Technical Consultant & SAP BTP Full Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in Full Stack, Javascript, Cloud Foundry matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "994544446c3c": {
    "id": "994544446c3c",
@@ -18882,15 +19247,36 @@
    "emails": [],
    "description": "\", type : \"Remote\", currency : \"USD\", budgetRange : \"$115k - $145k/yr\",description:\"Develop high-performance web applications using React 18, TypeScript, Tailwind CSS, Node.js, and PostgreSQL for global SaaS platforms.\", responsibilities : [ \"Build responsive, accessible frontend UIs using React, Next.js, and Tailwind CSS.\",\"Develop secure, scalable Node.js microservice APIs with Express/NestJS and Prisma.\",\"Optimize web vital metrics, state management (Zustand/TanStack Query), and server rendering.\"],requirements:[\"5+ years professional full-stack development experience in TypeScript ecosystems.\",\"Strong mastery of React, Node.js, RESTful/GraphQL APIs, and relational databases.\",\"Passion for clean code, automated testing (Jest/Playwright), and CI/CD workflows.\"\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-07T14:02:26+00:00",
-   "status": "new",
-   "updated_at": "2026-12-07T14:02:26+00:00",
+   "status": "review",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-07T14:02:26+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: Clean Code, Rest, Development, Node, Express",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "SAAS",
+    "Coding",
+    "Jest"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr Full Stack React & Node.js Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Sapical Consulting Services,\n\nI am writing to apply for the Sr Full Stack React & Node.js Developer role. I am a Senior Software Engineer, 7+ years, and my background in Clean Code, Rest, Development matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "e144b085ea60": {
    "id": "e144b085ea60",
@@ -18908,15 +19294,32 @@
    ],
    "description": "Employee\n\nRegular\n\nApply Now\n\nJob Description\n\nAccomplished Tech Visionary:\n\nElevate your expertise to new heights at 3Pillar, the premier destination for trailblazing senior software engineers like yourself. Picture collaborating with industry leaders, spearheading transformative projects that redefine urban living, establishing new media channels for enterprise companies, or driving innovation in healthcare. Our mission is to revolutionize the tech landscape, and your skills are integral to achieving this ambitious goal.\n\nYour role extends beyond the realm of code composition; you will architect transformative solutions that reshape entire industries. Join us and spearhead the charge toward a tech future that transcends the ordinary.\n\n**Key Responsibilities:**\n\n  \n\n* Facilitate effective communication with client project stakeholders regarding project status and recommendations.\n  \n* Craft client code that is not just efficient but also performant, testable, scalable, secure, and of the highest quality.\n  \n* Actively participate in accurate planning and estimation efforts, utilizing project methods and tools.\n  \n* Proficiently gather requirements and organize/present developed features for clients.\n  \n* Execute complex activities within the current methodology and quality standards, showcasing success across diverse engagements.\n  \n* Promote client success across the team by collaborating with engineers, designers, and managers to understand user pain points, anticipate potential problems, and iterate on solutions that drive client success.\n  \n* Engage in agile software development, including daily stand-ups, sprint planning, team retrospectives, and other governance activities.\n  \n* Actively participate in the Engineering Practice community, mentoring others through Communities of Practice (CoPs) or on project teams and supporting the growth of technical capabilities.\n  \n* Independently drive project delivery within defined architecture, demonstrating autonomy and accountability in all stages from conceptualization to deployment.\n  \n\n**Minimum Qualifications:**\n\n**Skills and experience - Full Stack Developer**\n\nRequired\n\n  \n\n* 5+ years shipping production web applications full stack: .NET (C#) or Node.js (TypeScript) backend, TypeScript frontend.\n  \n* Built LLM-backed features in production: model API calls behind an interface, structured output with validation and retries, tool calling or retrieval.\n  \n* Tests model-dependent code: fixtures, malformed-output handling, regression cases.\n  \n* SQL Server or Azure SQL: migrations, versioned records, query basics.\n  \n* Message-broker integration: idempotent consumers, retries, dead-letter handling.\n  \n* Component-based frontend from a design system, accessible and mobile-tested.\n  \n* REST APIs, OpenID Connect authentication, CI/CD, feature flags.\n  \n\nPreferred\n\n  \n\n* Azure: App Service or Container Apps, Azure SQL, Service Bus, Key Vault, Application Insights.\n  \n* Azure OpenAI and Azure AI Search, or equivalents.\n  \n* Document generation or PDF rendering.\n  \n* Third-party integrations with webhooks: e-signature, payments, messaging.\n  \n* Semantic Kernel,Microsoft.Extensions.AI, Vercel AI SDK, or LangChain.js.\n  \n* Multi-tenant application code.\n  \n\n**What is it like working for 3Pillar Global?**\n\nAt 3Pillar, we offer a world of opportunity:\n\n  \n\n* Imagine a *flexible work environment* – whether it's the office, your home, or a blend of both. From interviews to onboarding, we embody a remote-first approach.\n  \n* You will be part of a *global team*, learning from top talent around the world and across cultures, speaking English everyday. Our global workforce enables our team to leverage global resources to accomplish our work in efficient and effective teams.\n  \n* We’re *big on your well-being* – as a company, we spend a whole trimester in our annual cycle focused on wellbeing. Whether it is taking advantage of fitness offerings, mental health plans (country-dependent), or simply leveraging generous time off, we want all of our team members operating at their best.\n  \n* Our professional services model enables us to *accelerate career growth* and development opportunities - across projects, offerings, and industries.\n  \n* *We are an equal opportunity employer.* It goes without saying that we live by values like Intrinsic Dignity and Open Collaboration to create cutting-edge technology AND reinforce our commitment to diversity - globally and locally.\n  \n\nJoin us and be a part of a global tech community! Check out our Linkedin site and Careers page to learn more about what it’s like to be part of our #oneteam!\n\nJob Snapshot\n\nUpdated Date\n\n30-11-2026\n\nJob ID\n\nJob\\_350\n\nDepartment\n\nEngineering & Architecture\n\nLocation\n\nIndia - Remote, India - Remote, India\n\nExperience\n\n8 - 14 Years\n\nWorker Type\n\nEmployee\n\nWorker Sub Type\n\nRegular\n\nJob Description\n\nAccomplished Tech Visionary:\n\nElevate your expertise to new heights at 3Pillar, the premier destination for trailblazing senior software engineers like yourself. Picture collaborating with industry leaders, spearheading transformative projects that redefine urban living, establishing new media channels for enterprise companies, or driving innovation in healthcare. Our mission is to revolutionize the tech landscape, and your skills are integral to achieving this ambitious goal.\n\nYour role extends beyond the realm of code composition; you will architect transformative solutions that reshape entire industries. Join us and spearhead the charge toward a tech future that transcends the ordinary.\n\n**Key Responsibilities:**\n\n  \n\n* Facilitate effective communication with client project stakeholders regarding project status and recommendations.\n  \n* Craft client code that is not just efficient but also performant, testable, scalable, secure, and of the highest quality.\n  \n* Actively participate in accurate planning and estimation efforts, utilizing project methods and tools.\n  \n* Proficiently gather requirements and organize/present developed features for clients.\n  \n* Execute complex activities within the current methodology and quality standards, showcasing success across diverse engagements.\n  \n* Promote client success across the team by collaborating with engineers, designers, and managers to understand user pain points, anticipate potential problems, and iterate on solutions that drive client success.\n  \n* Engage in agile software development, including daily stand-ups, sprint planning, team retrospectives, and other governance activities.\n  \n* Actively participate in the Engineering Practice community, mentoring others through Communities of Practice (CoPs) or on project teams and supporting the growth of technical capabilities.\n  \n* Independently drive project delivery within defined architecture, demonstrating autonomy and accountability in all stages from conceptualization to deployment.\n  \n\n**Minimum Qualifications:**\n\n**Skills and experience - Full Stack Developer**\n\nRequired\n\n  \n\n* 5+ years shipping production web applications full stack: .NET (C#) or Node.js (TypeScript) backend, TypeScript frontend.\n  \n* Built LLM-backed features in production: model API calls behind an interface, structured output with validation and retries, tool calling or retrieval.\n  \n* Tests model-dependent code: fixtures, malformed-output handling, regression cases.\n  \n* SQL Server or Azure SQL: migrations, versioned records, query basics.\n  \n* Message-broker integration: idempotent consumers, retries, dead-letter handling.\n  \n* Component-based frontend from a design system, accessible and mobile-tested.\n  \n* REST APIs, OpenID Connect authentication, CI/CD, feature flags.\n  \n\nPreferred\n\n  \n\n* Azure: App Service or Container Apps, Azure SQL, Service Bus, Key Vault, Application Insights.\n  \n* Azure OpenAI and Azure AI Search, or equivalents.\n  \n* Document generation or PDF rendering.\n  \n* Third-party integrations with webhooks: e-signature, payments, messaging.\n  \n* Semantic Kernel,Micr",
    "found_at": "2026-12-08T14:49:24+00:00",
-   "status": "new",
-   "updated_at": "2026-12-08T14:49:24+00:00",
+   "status": "review",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-08T14:49:24+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: accessible, across, also, anticipate, api",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "sample@3pillarglobal.com",
+    "subject": "Application for Technical Lead (NodeJs, .Net, Azure) Req_202 - Taniya Malviya",
+    "body": "Dear Hiring Team at 3Pillar Global,\n\nI am writing to apply for the Technical Lead (NodeJs, .Net, Azure) Req_202 role. I am a Senior Software Engineer, 7+ years, and my background in accessible, across, also matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "04ee74a4c48f": {
    "id": "04ee74a4c48f",
@@ -18932,15 +19335,32 @@
    "emails": [],
    "description": "Hubops Private Limited is an enterprise IT services, digital transformation, and technology consulting firm. We partner with domestic and global businesses to build scalable web applications, modern digital platforms, and custom software solutions.\n\n**Role Overview:**\n\nWe are looking for a hands-on **Associate Software Engineer** with 1–2 years of full-stack development experience and strong expertise in **Next.js**. You will take ownership of building, optimizing, and maintaining modern web applications from end to end working across frontend interfaces, backend APIs, databases, and cloud deployments.\n\n**Key Responsibilities:**\n\n* **Full-Stack Development:** Design, develop, and maintain responsive, high-performance web applications using Next.js, React, TypeScript/JavaScript, and Node.js.\n* **Backend & API Integration:** Build and integrate RESTful/GraphQL APIs, third-party services, authentication flows, and headless CMS platforms (e.g., Sanity).\n* **Database & Media Management:** Design schemas, write efficient queries, and manage cloud storage and asset pipelines (e.g., Cloudinary, SQL/NoSQL databases).\n* **Performance & SEO Optimization:** Implement SSR, SSG, ISR, and Core Web Vitals best practices to ensure fast load times and strong search visibility.\n* **Code Quality & Deployment:** Write clean, modular, and maintainable code; manage version control via Git/GitHub; and handle CI/CD deployments.\n* **Cross-Functional Collaboration:** Work closely with product leads, designers, and senior engineers to translate business requirements into production-ready features on schedule.\n\n**Required Skills & Qualifications:**\n\n* **Experience:** 1–2 years of proven professional experience in full-stack web development.\n* **Core Stack:** Strong proficiency in **Next.js** (App Router & Pages Router), **React.js**, **TypeScript/JavaScript (ES6+)**, and **Node.js**.\n* **Styling & UI:** Solid experience with modern CSS frameworks such as Tailwind CSS, component libraries, and responsive UI implementation.\n* **Backend & Databases:** Practical experience working with databases (PostgreSQL, MongoDB, or MySQL), ORMs (Prisma/Drizzle), and API security/authentication (NextAuth/JWT/OAuth).\n* **Tools & Workflow:** Proficiency with Git, GitHub workflows, and cloud hosting platforms (Vercel, AWS, or Zoho Catalyst).\n* **Mindset:** Strong problem-solving skills, attention to detail, and ability to work independently in a fast-paced consulting environment.\n\nPay: ₹10,000.00 - ₹15,000.00 per month\n\nBenefits:\n\n* Paid sick time\n* Paid time off\n\nApplication Question(s):\n\n* Explain the difference between Server-Side Rendering (SSR), Static Site Generation (SSG), and Incremental Static Regeneration (ISR) in Next.js, and describe a real project where you chose one over the others.\n* Briefly describe a full-stack application you built or maintained in the last 1–2 years, including your tech stack, database choice, authentication setup, and one major technical challenge you solved.\n* Have you worked with headless CMS platforms (such as Sanity or Strapi) and media pipelines (like Cloudinary) alongside Next.js? Share how you handled caching and data fetching.\n* How do you diagnose and fix slow page loads or poor Core Web Vitals scores in a Next.js application?\n* What is your current notice period (or earliest joining date), current CTC, and expected CTC?\n\nWork Location: Remote",
    "found_at": "2026-12-08T14:49:24+00:00",
-   "status": "new",
-   "updated_at": "2026-12-08T14:49:24+00:00",
+   "status": "review",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-08T14:49:24+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: across, api, apis, app, application",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Associate Software Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at The Hub Ops,\n\nI am writing to apply for the Associate Software Engineer role. I am a Senior Software Engineer, 7+ years, and my background in across, api, apis matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "0b91f2ef7544": {
    "id": "0b91f2ef7544",
@@ -18956,15 +19376,36 @@
    "emails": [],
    "description": "Role - Nextflow Engineer\n\n**Data Ingestion and Workflow Development**\n\n* Build automated ingestion workflows from instruments, LIMS, HPC and cloud storage with checksum (md5sum, SHA), metadata and schema validation; catalogue datasets for discoverability.\n* Design, develop, benchmark and deploy scalable Nextflow DSL2 workflows across AWS and HPC, using reusable modules/subworkflows, Git, CI/CD and automated testing best practices.\n* Integrate pipelines with AWS S3, Batch, EC2, ECR and IAM across multi-account environments (dev, pre-production, production).\n\n**Pipeline Optimisation and Monitoring**\n\n* Monitor production workflows via Seqera Platform/Nextflow Tower, AWS Batch and SLURM; troubleshoot failures across workflow, container, compute and storage layers.\n* Optimise pipelines for runtime, cost and throughput, including instance sizing, Spot compute and retry strategies; evaluate Seqera Fusion and Wave where applicable.\n\n**Bioinformatics Data Processing**\n\n* Develop and support NGS workflows across RNA-seq, single-cell, WGS/WES and other modalities, including accelerated workflows using Illumina DRAGEN.\n* Support high-content imaging and Cell Painting workflows (CellProfiler, Cellpose) and integrate QC/downstream analysis tools (Cell Ranger, STAR, RNA-SeQC, MultiQC, DESeq2, Bioconductor).\n\n**Containers, Security and Validation**\n\n* Build and maintain Docker and Singularity/Apptainer containers, including multi-architecture AMD64/ARM64 images; manage distribution via private registries (ECR, Harbor or equivalent).\n* Scan and remediate container CVEs (AWS Inspector2, Wiz or equivalent) across OS packages, Python/R libraries and Java dependencies; manage pipeline secrets and credentials per organisational policy.\n* Perform automated, integration and scientific regression testing to validate that security or dependency changes do not affect pipeline outputs.\n\n**Production Support and Access**\n\n* Troubleshoot production pipeline failures spanning Nextflow, Seqera, AWS Batch, S3, ECR, IAM and HPC; support IAM roles, cross-account access and environment-specific permissions.\n* Identify recurring BAU issues and implement engineering or automation improvements.\n\n**Engineering, Collaboration and Knowledge Management**\n\n* Review pull requests and contribute to engineering standards across shared repositories.\n* Work with scientists, Product Owners, vendors and internal teams (DataOps, DevOps, PAAS, Federation) to translate requirements into production solutions; communicate methods clearly to non-technical stakeholders.\n* Manage enhancements and BAU in JIRA (Agile/Scrum/Kanban); maintain KBAs, runbooks and Confluence documentation.\n\n**Mandatory Skills**\n\n* **Workflow Engineering:**   Nextflow DSL2 (modules, subworkflows, configuration, resource management, debugging, nf-test or equivalent).\n* **Cloud and HPC:**   AWS S3, Lambda, Athena, Batch, EC2, ECR, IAM (multi-account); Linux/HPC with SLURM or equivalent.\n* **Containers:**   Docker (multi-stage, multi-arch buildx/manifest lists, registry management); Singularity/Apptainer for HPC.\n* **Container Security:**   CVE scanning and remediation (AWS Inspector2, ECR, Wiz); OS and dependency patching.\n* **Software Engineering:**   Git/GitHub, code review, CI/CD (GitHub Actions or equivalent), structured release practices.\n* **Bioinformatics:**   Production NGS experience (DNA/RNA-seq, single-cell, CRISPR, WGS/WES); tools including DRAGEN, Cell Ranger, STAR, samtools, bedtools, IGV and databases such as NCBI/PubMed.\n* **Coding:**   Python, Bash; R/Bioconductor (DESeq2, tximport, BiocParallel or equivalent).\n* **Production Support:**   Independent diagnosis of failures across pipeline code, containers and cloud/HPC infrastructure.\n* **Communication:**   Able to explain complex methods to non-technical audiences.\n\n**Preferred Skills**\n\n* Seqera Platform/Tower, Fusion and Wave\n* Illumina DRAGEN and accelerated bioinformatics\n* CellProfiler, Cellpose and Cell Painting/high-content imaging\n* R/Bioconductor depth; RShiny or Jupyter\n* LIMS/API integration (SOAP or REST)\n* Snakemake or other workflow management systems\n* Cloud cost and runtime optimisation\n* Agile (SCRUM, Kanban, SAFe); cross-functional team experience spanning computational and wet-lab science\n\n**Educational Requirements**\n\nDegree in biological sciences, biological engineering, bioinformatics, a pharmaceutical scientific discipline or equivalent field, with demonstrable bioinformatics experience. Practical production experience is valued alongside formal qualifications.\n\n  \n  \nDisclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-08T14:49:24+00:00",
-   "status": "new",
-   "updated_at": "2026-12-08T14:49:24+00:00",
+   "status": "review",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-08T14:49:24+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: Integration, Architecture, Cloud, AWS, Tools",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Data processing",
+    "Coding",
+    "Debugging"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Nextflow Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at TESTQ Technologies,\n\nI am writing to apply for the Nextflow Engineer role. I am a Senior Software Engineer, 7+ years, and my background in Integration, Architecture, Cloud matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "fd9f609302d2": {
    "id": "fd9f609302d2",
@@ -18980,15 +19421,37 @@
    "emails": [],
    "description": "**Job Summary**    \n\nWe are hiring a seasoned Senior Technical Program Manager / Solution Architect for a fully remote India-based role. In this leadership position, you will bridge enterprise software architecture and delivery governance - translating high-level business objectives into resilient architectural blueprints while leading cross-functional engineering squads through seamless agile execution.\n\n  \n   \n  **Responsibilities**    \n\n* Define end-to-end solution architectures, non-functional requirements (NFRs), and system design specifications for enterprise platforms.\n* Lead technical program management across multiple agile release trains, ensuring milestone alignment, risk mitigation, and on-time delivery.\n* Serve as the primary technical liaison between C-suite stakeholders, product management, and offshore development teams.\n* Conduct architectural reviews, evaluate cloud services (AWS/Azure), and enforce security and data governance standards.\n* Establish release management frameworks, engineering KPI tracking, and dependency resolution mechanisms.\n* Mentor lead engineers, scrum masters, and technical leads to maintain elite delivery craftsmanship.\n\n  \n   \n  **Requirements**    \n\n* 7 to 10 years of progressive experience combining technical solution architecture and enterprise program management.\n* Proven track record designing scalable cloud-native architectures (microservices, API gateways, event streams).\n* Strong command of Agile frameworks (Scrum, Kanban, SAFe) and enterprise tooling (Jira, Confluence, Lucidchart).\n* Remote position based in India with exceptional written and verbal executive communication skills.\n* Application instruction: Send your CV, current CTC, notice period, and earliest joining date.\n\n  \n   \n  **Qualifications**    \n\n* B.Tech / B.E. in Computer Science or related field; PMP / TOGAF / Cloud Certifications preferred\n\n  \n   \n  **Job Type**    \n\nFull-time remote India engagement\n\n  \n   \n  **Key Skills**    \n\n* Solution Architecture\n* Technical Program Management\n* Cloud Architecture (AWS / Azure)\n* Agile Delivery (Scrum / SAFe)\n* Stakeholder Management\n* System Design\n* Microservices\n* Risk Governance\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-08T14:49:24+00:00",
-   "status": "new",
-   "updated_at": "2026-12-08T14:49:24+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-08T14:49:24+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: Architecture, Enterprise, AWS, Management",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Program",
+    "Governance",
+    "Certified",
+    "Data"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr Technical Program Manager / Solution Architect - Taniya Malviya",
+    "body": "Dear Hiring Team at Sapical Consulting Services,\n\nI am writing to apply for the Sr Technical Program Manager / Solution Architect role. I am a Senior Software Engineer, 7+ years, and my background in Architecture, Enterprise, AWS matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "b665c99044a4": {
    "id": "b665c99044a4",
@@ -19004,15 +19467,37 @@
    "emails": [],
    "description": "**Job Summary :**\n\nWe are looking for a highly skilled and experienced Full Stack Developer with strong expertise in React.js for frontend development and Python for backend development. The ideal candidate should have hands-on experience building scalable web applications and working across the full software development lifecycle.   \n   \n  **Key Responsibilities :**\n\n**Front-End Development :**\n\n- Develop responsive web interfaces using React.js, HTML, CSS, and JavaScript.   \n   \n\n- Work with UI/UX designers to implement intuitive and modern user experiences.\n\n- Use component-based architecture and state management (Hooks/Redux).\n\n- Ensure cross-browser and mobile responsiveness.\n\n**Back-End & Middleware :**\n\n- Build robust RESTful APIs using Python (preferably FastAPI, Flask, or Django).   \n   \n\n- Integrate frontend with backend services and third-party APIs.\n\n- Handle authentication/authorization (JWT, OAuth).\n\n- Write clean, scalable, and testable backend code.\n\n**Dev & Integration :**\n\n- Collaborate with DevOps for deployment and CI/CD pipelines.   \n   \n\n- Use Docker or similar tools for local containerized development.\n\n- Version control using Git.\n\n**Required Skills :**\n\n- Strong proficiency in React.js, JavaScript (ES6+), HTML5, and CSS3   \n   \n\n- Solid experience in Python backend development\n\n- REST API design and integration\n\n- Familiarity with database concepts and basic SQL\n\n- Experience with tools like Git, Postman, VS Code, etc.\n\n**Good to Have :**\n\n- Knowledge of FastAPI, Flask, or Django   \n   \n\n- Experience with Docker, CI/CD\n\n- Familiarity with Material UI, Tailwind CSS, or similar libraries\n\n- Exposure to cloud platforms like AWS, GCP, or Azure\n\n- Understanding of Agile/Scrum methodologies",
    "found_at": "2026-12-08T14:49:24+00:00",
-   "status": "new",
-   "updated_at": "2026-12-08T14:49:24+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-08T14:49:24+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: Full Stack, Development Life Cycle, Software development life cycle, Javascript",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "SQL",
+    "Cs",
+    "CSS",
+    "Microsoft"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full Stack Developer - Python/React.js - Taniya Malviya",
+    "body": "Dear Hiring Team at Forward Eye Technologies,\n\nI am writing to apply for the Full Stack Developer - Python/React.js role. I am a Senior Software Engineer, 7+ years, and my background in Full Stack, Development Life Cycle, Software development life cycle matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "c8b431e5f08a": {
    "id": "c8b431e5f08a",
@@ -19028,15 +19513,37 @@
    "emails": [],
    "description": "**Job Roles Backend Development:**\n\n* Design, develop, and maintain robust backend systems using Python and Django, ensuring scalability and performance\n* Collaborate with engineering team members to implement machine learning models and AI algorithms that generate actionable insights\n* Ensure data security, compliance, and integrity across all integrations\n* Partner with the Analytics Engineer to optimize data pipelines and processing frameworks\n* Frontend Development: Build and enhance user-friendly, data-rich\n* Develop frontend components using HTML, CSS, JavaScript, and frameworks such as React\n* System Integration & Maintenance: Work extensively with RESTful and JSON-based APIs to enable seamless data exchange across platforms\n* Manage cloud services and deployment environments (AWS experience preferred)\n* Support system integration with HubSpot and other third-party platforms\n* Collaboration & Reporting: Engage with business stakeholders, including AI and engineering teams, to understand and implement project requirements\n* Offer technical insights to improve product functionality and development roadmap\n* Actively participate in Agile processes such as sprint planning and code reviews\n* Strong programming fundamentals with 2+ years experience in Node.js, Vue.js, and JavaScript Strong data engineering background - experience with data pipelines, ETL processes, and large-scale data systems\n* Excellent communication and writing skills - this is non-negotiable Proficient in Jira and ticketing systems Highly organized, fast learner, and collaborative team player\n* Experience with Firebase, RESTful APIs, and Git Bachelor's in CS/Engineering or equivalent experience",
    "found_at": "2026-12-08T14:49:24+00:00",
-   "status": "new",
-   "updated_at": "2026-12-08T14:49:24+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-08T14:49:24+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: Web designing, Web technologies, Full Stack, Angular",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "HTML",
+    "Agile",
+    "React.js",
+    "Java"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Gun Marine Services (GMS),\n\nI am writing to apply for the Full Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in Web designing, Web technologies, Full Stack matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "3ac9296f8a83": {
    "id": "3ac9296f8a83",
@@ -19052,15 +19559,38 @@
    "emails": [],
    "description": "* Design, develop, and test software applications using various programming languages and technologies.\n* Collaborate with cross-functional teams to identify and prioritize project requirements.\n* Develop high-quality, scalable, and efficient code that meets industry standards.\n* Troubleshoot and resolve technical issues efficiently.\n* Participate in code reviews and contribute to improving overall code quality.\n* Stay updated with the latest trends and technologies in full-stack development.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-08T14:49:24+00:00",
-   "status": "new",
-   "updated_at": "2026-12-08T14:49:24+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-08T14:49:27+00:00",
    "history": [
     {
      "at": "2026-12-08T14:49:24+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-08T14:49:27+00:00",
+     "status": "low_match",
+     "note": "score 38"
     }
-   ]
+   ],
+   "score": 38,
+   "reasons": [
+    "Matched: Full Stack, Fullstack Development, Javascript",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "C#",
+    "Boot",
+    "Cs",
+    "Spring Boot",
+    "CSS"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full-Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Mavip Group,\n\nI am writing to apply for the Full-Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in Full Stack, Fullstack Development, Javascript matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "80ca5eab27bf": {
    "id": "80ca5eab27bf",
