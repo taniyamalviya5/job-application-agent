@@ -20859,6 +20859,25 @@
     "follow_up_due": 0
    },
    "pruned": 0
+  },
+  {
+   "command": "run",
+   "at": "2026-12-09T17:13:40+00:00",
+   "ai": false,
+   "new_jobs": 12,
+   "scored": {
+    "review": 11,
+    "low_match": 7
+   },
+   "send": {
+    "sent": 0,
+    "failed": 0
+   },
+   "track": {
+    "replied": 0,
+    "follow_up_due": 0
+   },
+   "pruned": 0
   }
  ]
 }
