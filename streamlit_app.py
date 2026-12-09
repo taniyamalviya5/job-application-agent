@@ -10,6 +10,8 @@ import hmac
 
 import pandas as pd
 import streamlit as st
+from starlette.responses import JSONResponse
+
 
 from jobagent import store as S
 from jobagent.config import load_config, secret
@@ -21,6 +23,10 @@ LABELS = {S.NEW: "New", S.REVIEW: "To review", S.APPROVED: "Approved (queued)", 
           S.APPLIED_MANUALLY: "Applied on website", S.REPLIED: "Replied", S.LOW_MATCH: "Low match",
           S.REJECTED: "Skipped", S.FAILED: "Failed"}
 
+
+# ------------------------------------------------------------------ API endpoints
+async def user_details(request):
+    return JSONResponse({"user": "details"})
 
 # ------------------------------------------------------------------ login gate
 def check_password() -> bool:
