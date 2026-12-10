@@ -20397,15 +20397,34 @@
    "emails": [],
    "description": "**Project Role :** AI Native Software Engineer  \n **Project Role Description :** Build and ship production-ready software using AI as a core part of the engineering lifecycle. Apply AI-native practices to develop and validate solutions, maintain quality and compliance, and continuously improve how software is built and operated.  \n  \n**Must have skills :**.Net Full Stack Development  \n  \n**Good to have skills:**NA  \nMinimum **2** year(s) of experience is required  \n  \n**Educational Qualification:**15 years full time education  \n  \nWe are seeking a dynamic Mid-Level Application Architects / Senior Developers with a strong focus on hands-on development and practical solution design. The ideal candidate will have robust experience in .NET Core, MVC, and Python, with working knowledge of front-end technologies like React or Angular, and a foundational understanding of AI integration. This role emphasizes active coding, solution implementation, and collaboration across application development, infrastructure, and integration in multi-cloud environments (AWS, Azure, Google Cloud) to deliver scalable, secure enterprise applications. AI Powered Tech Talent  \nKey Responsibilities:   \n Hands-On Coding: Actively develop, test, and deploy application-heavy solutions, write clean, efficient code in any of the programming languages like .NET Core (C#, ASP.NET), and Python for backend systems, and contributing to front-end development using React or Angular.   \n Solution Design: Partner with senior architects to design scalable, cloud-native application architectures, focusing on performance, maintainability, and integration in multi-cloud environments.   \n Integration Development: Build and maintain integrations using APIs, microservices, and event-driven patterns (e.g., REST, GraphQL, Kafka, or message queues).   \n Multi-Cloud Implementation: Develop and deploy applications across AWS, Azure, and Google Cloud, ensuring portability and optimization for cost and performance.   \n AI Integration: Implement practical AI features (e.g., automation, basic analytics) using cloud-based AI services or frameworks like TensorFlow or PyTorch.   \n Infrastructure Support: Collaborate with DevOps teams to implement containerized solutions (Docker, Kubernetes) and CI/CD pipelines, with hands-on use of IaC tools like Terraform or BiCep.   \n Performance & Security Optimization: Ensure applications meet performance and security standards through code reviews, testing, and adherence to best practices.   \n Team Collaboration: Work closely with developers, product managers, and infrastructure teams to translate requirements into technical implementations, providing hands-on support and mentorship.   \n Continuous Learning: Stay updated on full-stack development trends, cloud technologies, and AI advancements to contribute to innovative solutions.  \n  \nQualifications & Skills:   \n Experience: 5 to 12 years of hands-on experience in full-stack development, with at least 2 years in a lead developer or junior architect role focusing on application-heavy systems.   \n Demonstrated experience building and deploying solutions in multi-cloud environments (AWS, Azure, Google Cloud).   \n Strong proficiency in .NET, and Python for backend development.   \n Hands-on experience with front-end frameworks like React, Angular, or similar.   \n Basic exposure to AI/ML integration, such as using cloud AI services (e.g., Azure Open AI, Azure Foundry, AWS SageMaker,) or simple ML frameworks.   \n Practical experience with integration patterns (e.g., REST APIs, message queues) and microservices architecture.   \n Familiarity with infrastructure tools like Docker, Kubernetes, and IaC (e.g., Terraform, BiCep).  \n Experience with cloud-native services (e.g., Azure Functions, LogicApps, ServiceBus etc.).   \n Working knowledge of DevOps practices, including CI/CD pipelines and monitoring tools.   \n Understanding of secure coding practices and basic enterprise security standards (e.g., IAM, encryption).   \n  \nSoft Skills:   \n Strong debugging and problem-solving skills with a hands-on mindset.   \n Clear communication to collaborate with technical and non-technical stakeholders.   \n Ability to juggle hands-on coding with architectural design contributions.   \n Eagerness to learn and adapt to new tools, frameworks, and cloud technologies.  \n  \nEducation:   \n Bachelor s degree in computer science, Engineering, or a related field.   \n Certifications like Azure Developer Associate, Azure AI Fundamentals or similar are a plus.  \n  \n**Qualification**  \n15 years full time education",
    "found_at": "2026-12-10T18:47:35+00:00",
-   "status": "new",
-   "updated_at": "2026-12-10T18:47:35+00:00",
+   "status": "review",
+   "updated_at": "2026-12-10T18:47:38+00:00",
    "history": [
     {
      "at": "2026-12-10T18:47:35+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-10T18:47:38+00:00",
+     "status": "review",
+     "note": "score 88"
     }
-   ]
+   ],
+   "score": 88,
+   "reasons": [
+    "Matched: Application development, Integration, Application Architectures, Backend, Application",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Microsoft Azure"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for AI Native Software Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Accenture,\n\nI am writing to apply for the AI Native Software Engineer role. I am a Senior Software Engineer, 7+ years, and my background in Application development, Integration, Application Architectures matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "88b5757dc10b": {
    "id": "88b5757dc10b",
@@ -20421,15 +20440,32 @@
    "emails": [],
    "description": "**Who are we?**\n\nSmarsh empowers its customers to manage risk and unleash intelligence in their digital communications. Our growing community of over 6500 organizations in regulated industries counts on Smarsh every day to help them spot compliance, legal or reputational risks in 80+ communication channels before those risks become regulatory fines or headlines. Relentless innovation has fueled our journey to consistent leadership recognition from analysts like Gartner and Forrester, and our sustained, aggressive growth has landed Smarsh in the annual Inc. 5000 list of fastest-growing American companies since 2008.\n\n**About the Role**\n\nWe're looking for a full time Software Engineer to join the Engineering & Integration (E&I) team, the group responsible for building and maintaining Smarsh's custom development and internal platforms. In this role, you'll work independently and asynchronously as part of a distributed team, collaborating closely with peers, with oversight from senior developers and an architect, translating business requirements into technical tasks and delivering features across our custom platform and applications built on our stack, including Python, SQL, AWS, HTML, CSS, and JavaScript (Svelte or React). You'll also help cover Service Requests and incidents during non-US hours, keeping work moving while leadership and architects are offline.\n\n### **What You'll Build**\n\nYou'll build and support our internal platform and the applications that run on it.\n\n**The Platform (SMITH Apps)**\n\n* A custom platform for hosting and running applications built by Smarsh. It provides authentication, role based access control (RBAC), and administrative tools for user and granular permission management. It also handles application, audit, and infrastructure logging.\n* Platform engineering work that keeps it secure, reliable, and easy for teams to build on.\n\n**The Applications**\n\n* A usage and telemetry application (AURA) that powers financials and month end processing.\n* A custom AI platform, and a Renewals Management application built on it.\n* Internal tools such as custom dashboards, a holiday calendar, and data utilities like a JSON to CSV converter.\n* A high volume of requests for new applications from teams across Smarsh, including product provisioning, finance, sales, and customer service. You'll regularly build new applications end to end while maintaining the ones already in production.\n\n### **What You Will Do**\n\n**Engineering & Delivery**\n\n* Translate **business requirements** into **technical tasks** and design solutions across the stack, including **Python** services, **SQL** and data work, **AWS** infrastructure, and front end development using **HTML**, **CSS**, and **JavaScript (Svelte or React)**.\n* Deliver features **end to end**, making technical decisions **independently** while recognizing when a decision carries enough risk, ambiguity, or impact to warrant **clarity or sign off** from senior team members.\n* Own **testing and documentation** for your work, including test coverage, deployment runbooks, and Confluence documentation.\n* Use **AI coding tools** (Claude, Claude Code, ChatGPT, Ollama, or similar) as a core part of your development workflow, contributing to the team's **AI native development** practices.\n\n**Support & Asynchronous Work**\n\n* Cover **Service Requests and incidents** during **non-US hours**, triaging, resolving, or escalating issues so they keep moving while the US based team is offline.\n* Work tickets **independently** while leadership and architects are not online, and continue to **deliver effectively** against agreed priorities.\n* Keep your ticketed work clearly **tracked and updated daily**, so progress, blockers, and decisions are visible to the team at any time.\n* **Document everything**, including decisions, findings, open questions, and handoff notes, so guidance and support can be provided **asynchronously**.\n\n**Collaboration & Quality**\n\n* Participate in **code and design reviews**, giving **substantive and meaningful feedback** to peers and receiving the same level of feedback on your own work with openness.\n* **Collaborate closely** with peer engineers in your time zone, working through problems together, reviewing each other's work, and sharing context so the team delivers as a unit during non-US hours.\n* **Ask questions** early and **share your ideas**, even when they challenge the current approach.\n* Contribute to **design decisions** within your team's established patterns, and follow **Git/GitHub** based workflows including PRs and branch protection.\n* Build and consume **REST APIs** and **integrations** connecting internal platforms and third party systems.\n\n### **What We Are Looking For**\n\n**Required**\n\n* At least **4 years of professional software engineering experience**, with demonstrated ability to work independently on complex, well defined problems.\n* Proficiency in **Python** and **SQL**, with the ability to design and build features across a **full stack**.\n* Working knowledge of **AWS** services (Lambda, API Gateway, DynamoDB, SQS, EC2, etc.).\n* Experience with frontend development fundamentals (**HTML**, **CSS**, **JavaScript**) and a modern JavaScript framework such as **Svelte or React**.\n* Experience delivering and supporting applications and features long term, owning them in production well beyond initial release, rather than only project based or consulting delivery.\n* Fluency with AI coding tools (Claude, Claude Code, ChatGPT, Ollama, or similar) as part of a modern, AI native development workflow.\n* Comfort with **Git/GitHub** based source control and collaborative development workflows.\n* Comfort working in **Agile** methodologies such as **Kanban** and **Scrum**.\n* Strong troubleshooting skills, with the ability to diagnose and work through issues across applications, integrations, data, and AWS infrastructure in support of incidents.\n* Strong **written communication skills**, with the ability to explain technical work, decisions, and status clearly for an asynchronous audience.\n* Ability to work during non-US hours, covering Service Requests and incidents while the US based team is offline.\n\n**How You Work**\n\n* Driven by the desire to deliver with excellence, holding yourself to a high bar for quality, completeness, and follow through.\n* Proven track record of **documenting everything** and keeping your ticketed work clearly tracked and up to date **daily**.\n* Able to work **independently** and **asynchronously** with a **distributed team**, delivering effectively when leadership and architects are not online.\n* Able to make decisions **independently** with limited day to day supervision, while recognizing when a decision carries enough risk, ambiguity, or impact to warrant clarity or sign off from senior team members.\n* A **collaborative approach** to working with peer engineers, balancing independent ownership with shared problem solving.\n* Able to give and receive substantive, **meaningful feedback** on code and design.\n* Comfortable asking questions and sharing your ideas.\n\n**Preferred**\n\n* Experience contributing to microservices architectures.\n* Familiarity with integration patterns and best practices.\n* Experience with RESTful and SOAP web services.\n* Familiarity with integrating with Salesforce (via APIs, connected apps, or middleware), rather than native Apex/Salesforce platform development.\n* Familiarity with common SaaS platforms (Salesforce, NetSuite, BambooHR, or similar) as integration endpoints.\n\n**About our culture**\n\nSmarsh hires lifelong learners with a passion for innovating with purpose, humility and humor. Collaboration is at the heart of everything we do. We work closely with the most popular communications platforms and the world’s leading cloud infrastructure platforms. We use the latest in AI/ML technology to help our customers break new ground at scale. We are a global organization that values diversity, and we believe that providing opportunit",
    "found_at": "2026-12-10T18:47:35+00:00",
-   "status": "new",
-   "updated_at": "2026-12-10T18:47:35+00:00",
+   "status": "review",
+   "updated_at": "2026-12-10T18:47:38+00:00",
    "history": [
     {
      "at": "2026-12-10T18:47:35+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-10T18:47:38+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: across, also, application, applications, authentication",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Software Engineer II - Taniya Malviya",
+    "body": "Dear Hiring Team at Smarsh,\n\nI am writing to apply for the Software Engineer II role. I am a Senior Software Engineer, 7+ years, and my background in across, also, application matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "a1e3bf73b9d7": {
    "id": "a1e3bf73b9d7",
@@ -20445,15 +20481,32 @@
    "emails": [],
    "description": "**Role Overview**\n\n  \n\nWe are looking for an experienced Azure Cloud Engineer (L4) to join our Cloud Infrastructure Support team as a senior technical resource and thought leader. The individual will be responsible for managing highly complex technical issues, driving critical incident resolution, handling customer escalations, and providing expert-level technical guidance to the wider Azure support team.\n\nThis is primarily a Cloud Support and Operations role, focused on customer incidents, service requests, changes, troubleshooting, and operational excellence. The ideal candidate must possess deep expertise in Microsoft Azure and Terraform, excellent customer-facing and communication skills, and the ability to lead technical discussions and mentor other engineers.\n\n  \n\n**Key Responsibilities**\n\n1. Advanced Technical Support & Incident Management\n\n* Own and drive resolution of highly complex Azure infrastructure and cloud service incidents.\n* Act as the highest-level technical escalation point within the support team.\n* Lead critical incident troubleshooting, root cause analysis (RCA), and problem management.\n* Handle complex customer changes, ensuring technical accuracy, risk assessment, and minimal service disruption.\nProactively identify recurring issues and recommend permanent corrective actions.  \n\n  \n\n2. Technical Leadership & Thought Leadership\n\n* Serve as a technical subject matter expert and thought leader for the Azure support team.\n* Provide technical guidance, mentoring, and knowledge transfer to junior and mid-level engineers.\n* Lead technical reviews, troubleshooting sessions, and complex customer engagements.\n* Develop and maintain technical documentation, troubleshooting guides, and operational best practices.\nDrive continuous improvement in the team's technical capabilities and service delivery.  \n\n  \n\n3. Azure & Infrastructure as Code Expertise\n\n* Demonstrate expert-level knowledge of Microsoft Azure architecture, infrastructure, networking, security, compute, storage, monitoring, and governance.\n* Possess strong hands-on expertise in Terraform, including troubleshooting, state management, modules, and infrastructure provisioning.\n* Troubleshoot complex Azure infrastructure and Terraform-related issues in customer environments.\nProvide technical guidance on cloud infrastructure optimization, resilience, security, and operational best practices.  \n\n  \n\n4. Customer Engagement & Escalation Management\n\n* Independently manage complex customer escalations and technical discussions.\n* Communicate effectively with customers, technical stakeholders, and leadership during critical incidents.\n* Provide clear technical updates, impact assessments, and resolution plans.\nBuild customer confidence through ownership, accountability, and timely communication.  \n\n  \n\n5. AIOps & Operational Excellence\n\n* Actively contribute to AIOps initiatives, identifying opportunities to automate repetitive support activities and improve incident management.\n* Leverage AI-driven tools and intelligent monitoring to improve troubleshooting and operational efficiency.\nIdentify opportunities to reduce recurring incidents, improve service quality, and enhance support processes.  \n\n  \n\n**Required Skills & Qualifications**\n\n* 10+ years of overall IT experience, with at least 6–8 years of hands-on experience in Microsoft Azure.\n* Expert-level knowledge of Azure infrastructure and cloud operations.\n* Strong hands-on experience with Terraform and Infrastructure as Code.\n* Multiple active Microsoft Azure certifications, preferably including Azure Solutions Architect Expert (AZ-305), Azure Administrator Associate (AZ-104) and Network Engineer Associate (AZ-700), along with relevant Azure specialty certifications.\n* Proven experience handling P1/P2 incidents, complex technical escalations, and customer-facing support engagements.\n* Strong understanding of Azure networking, security, compute, storage, identity, monitoring, and governance.\n* Experience with Azure Monitor, Log Analytics, Microsoft Entra ID, and troubleshooting complex cloud environments.\n* Exposure to AIOps, AI-assisted troubleshooting, and operational automation.\n* Excellent verbal and written communication skills, with the ability to explain complex technical issues to both technical and non-technical stakeholders.\n* Basic hands-on experience administering and troubleshooting **Windows Server and Linux** operating systems within cloud environments.\n* Basic understanding of relational database technologies, including **Microsoft SQL Server, MySQL, and PostgreSQL** , with the ability to perform initial troubleshooting and determine when escalation to a database specialist is required.\n* Ability to investigate common database-related issues, including **service availability, connectivity, authentication, permissions, disk capacity, resource utilization, and basic performance problems** .\n\n  \n\n**What Success Looks Like**\n\n* Acts as a trusted technical authority for the Azure support team.Independently drives resolution of the most complex customer issues and escalations.Improves team technical capabilities through mentoring and knowledge sharing.Demonstrates strong ownership of customer incidents, changes, and service delivery.Drives meaningful AIOps adoption and operational improvements.Consistently delivers high-quality technical outcomes and builds customer confidence.Role Clarification: This is a senior Cloud Support / Managed Services position, not a primary DevOps or software development role. The focus is on Azure infrastructure support, complex troubleshooting, incident and change management, customer engagement, and technical leadership. Terraform expertise is essential for supporting and troubleshooting customer infrastructure, rather than primarily building CI/CD pipelines or developing DevOps platforms.\n\n  \n\n**About Rackspace**\n\nRackspace is the operator of the full enterprise AI stack, bringing together infrastructure, applications, data and AI platforms across private and public cloud environments. Through our Build | Operate | Innovate model, we deliver the engineering expertise, infrastructure and continuous operations enterprises need to deploy and operate AI reliably, reduce complexity and realize measurable value. Building on more than 25 years of experience operating complex enterprise technology, we help customers manage AI performance and costs while maintaining control over their data, technology choices and where their AI runs. Our vendor-neutral, model-agnostic capabilities give customers the flexibility to evolve as technology changes. Learn more at www.rackspace.com .\n\n  \n\n**Life at Rackspace**\n\nThough we're all different, Rackers share a common goal: to be a valued member of a winning team on an inspiring mission. We bring our whole selves to work every day and embrace the belief that unique perspectives fuel innovation and help us better serve our customers and communities around the globe.\n\nWe welcome you to apply and want you to know that we're committed to providing equal employment opportunities without regard to age, color, disability, gender reassignment or identity or expression, genetic information, marital or civil partner status, pregnancy or maternity status, military or veteran status, nationality, ethnic or national origin, race, religion or belief, sexual orientation or any other legally protected characteristic. If you have a disability or special need that requires accommodation, please let us know.",
    "found_at": "2026-12-10T18:47:35+00:00",
-   "status": "new",
-   "updated_at": "2026-12-10T18:47:35+00:00",
+   "status": "review",
+   "updated_at": "2026-12-10T18:47:38+00:00",
    "history": [
     {
      "at": "2026-12-10T18:47:35+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-10T18:47:38+00:00",
+     "status": "review",
+     "note": "score 60"
     }
-   ]
+   ],
+   "score": 60,
+   "reasons": [
+    "Matched: architecture, best, cloud, code, communication.",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Azure Cloud Engineer IV (EMEA shift) - Taniya Malviya",
+    "body": "Dear Hiring Team at Rackspace Technology,\n\nI am writing to apply for the Azure Cloud Engineer IV (EMEA shift) role. I am a Senior Software Engineer, 7+ years, and my background in architecture, best, cloud matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "ddc2b03302e6": {
    "id": "ddc2b03302e6",
@@ -20471,15 +20524,32 @@
    ],
    "description": "**About Us**\n\nOur leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P, we're dedicated to breaking down barriers to global business and creating opportunities for everyone, everywhere.\n\nOur diverse, remote-first teams are essential to our success. We empower our Dream Team members with flexibility and resources, fostering an environment where innovation thrives and every contribution is valued and celebrated.\n\nThe work you do here will positively impact lives around the world. We stand by our promise: Opportunity Made Possible. In addition to competitive compensation and benefits, we invite you to join us in expanding your skills and helping to reshape the future of work.\n\nAt G-P, we assist organizations in building exceptional global teams in days, not months—streamlining the hiring, onboarding, and management process to unlock growth potential for all.\n\n**What you will do:**\n\n* Lead AI Agent Strategy: Architect and drive the technical evolution of our customer-facing AI agents, ensuring they deliver intuitive, intelligent, and highly reliable interactions.\n* Innovate with Super Agents: Spearhead the development of \"Super Agents\"—complex, multi-agent systems capable of reasoning, planning, and executing multi-step tasks across our platform.\n* Workflow Automation: Design and implement robust frameworks to automate complex business workflows that agents can reliably execute, reducing manual overhead and increasing operational efficiency.\n* Collaborate: Work closely with product managers, data scientists, and cross-functional engineering teams to translate business needs into scalable agentic solutions.\n* Technical Leadership: Provide hands-on technical guidance, set best practices for LLM integration, prompt engineering, and agent orchestration, while safeguarding scalability, security, and performance.\n* Mentorship: Mentor senior engineers on AI/ML best practices, agentic design patterns, and the integration of emerging AI technologies into production systems.\n\n**What we are looking for:**\n\n* 12+ years of experience in architecting and developing highly scalable enterprise-level services, platforms, or products.\n* Deep expertise in building and deploying large-scale distributed enterprise applications.\n* Extensive experience with AI/ML frameworks (e.g., PyTorch, TensorFlow) and proven experience deploying LLMs and agentic architectures in production environments.\n* Strong understanding of agent orchestration patterns, chain-of-thought prompting, and automated workflow design.\n* Proficiency in modern backend stacks (Java, Node.js, Python, Golang) and experience with scalable database technologies (SQL and NoSQL).\n* Experience with cloud architectures and serverless ecosystems (AWS/GCP/Azure).\n* Excellent communication skills, with the ability to articulate complex technical and AI-driven concepts to both technical and non-technical stakeholders.\n* Startup or high-growth environment experience is highly desirable.\n\nOur ranges are established using objective market benchmarking data for this level of work. Final placement within the range is determined by gender-neutral criteria, including the candidate's relevant skills, experience, and specific qualifications for the role.\n\nActual compensation for this position may vary and will depend on multiple factors such as relevant qualifications, experience, education, and geographic location. For Full-Time Regular Employees, this position is also eligible for additional compensation as follows:\n\n  \n\n* Sales Roles: This position is eligible for a commission structure in addition to base salary.\n* Non-Sales Roles: This position is eligible for an annual bonus which is paid dependent on various factors, including and without limitation, individual and company performance in addition to base salary.\n\n**Benefits**\n\nG-P values its employees and offers excellent benefits and perks including generous paid parental leave, flexible time off, spending accounts, medical insurance, dental insurance, vision insurance, sabbatical after 5 years and more.\n\n  \n\n*Individuals residing, or applying to work, in the****United States: California or Philadelphia****,****Pennsylvania,****please review the following additional information:*  \n  \n*G-P will consider qualified applicants with arrest or conviction records in accordance with the California Fair Chance Act, Los Angeles City Fair Chance Act Ordinance, Los Angeles County Fair Chance Act Ordinance, and San Francisco Fair Chance Act Ordinance. Los Angeles applicants can review additional information regarding the Los Angeles City Fair Chance Act here:**Fair Chance Initiative for Hiring Ordinance**, and Philadelphia applicants can review information pertaining to Philadelphia's Fair Criminal Record Screening Standards Ordinance here:**Fair Chance Poster**. Any consideration of a candidate's background check with arrest or conviction records will include an individualized assessment based on the factors required by applicable law, including the candidate's specific record and the duties and requirements of the specific job.*\n\n**G-P. Global Made Possible.**\n\n*G-P is a proud Equal Opportunity Employer, and we are committed to building and maintaining a diverse, equitable and inclusive culture that celebrates authenticity. We prohibit discrimination and harassment against employees or applicants on the basis of race, color, creed, religion, national origin, ancestry, citizenship status, age, sex or gender (including pregnancy, childbirth, and pregnancy-related conditions), gender identity or expression (including transgender status), sexual orientation, marital status, military service and veteran status, physical or mental disability, genetic information, or any other legally protected status.*\n\n*G-P also is committed to providing reasonable accommodations to individuals with disabilities. Individuals with disabilities are encouraged to apply for these positions. If you need an accommodation due to a disability during the interview process, please contact us at* *careers@g-p.com.*",
    "found_at": "2026-12-10T18:47:35+00:00",
-   "status": "new",
-   "updated_at": "2026-12-10T18:47:35+00:00",
+   "status": "review",
+   "updated_at": "2026-12-10T18:47:38+00:00",
    "history": [
     {
      "at": "2026-12-10T18:47:35+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-10T18:47:38+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: across, agent, agents, applications., automated",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "careers@g-p.com",
+    "subject": "Application for Principal Software Engineer - AI Platform - Taniya Malviya",
+    "body": "Dear Hiring Team at G-P,\n\nI am writing to apply for the Principal Software Engineer - AI Platform role. I am a Senior Software Engineer, 7+ years, and my background in across, agent, agents matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "57cc909b276e": {
    "id": "57cc909b276e",
@@ -20495,15 +20565,36 @@
    "emails": [],
    "description": "**Role Overview**\n\nWe are looking for an experienced **AI Developer** with 5-7 years of relevant experience in AI/ML development, Generative AI, Azure AI services, and MLOps.\n\nThe candidate will work on an Azure-based enterprise portal integrating React, Power BI, and AI-powered capabilities to automate business processes.\n\nThe role involves developing new AI-enabled features, enhancing existing applications, integrating LLMs, implementing document intelligence solutions, and managing machine learning workflows using Azure services.\n\nThe ideal candidate should have strong Python programming skills, hands-on experience with Azure AI Document Intelligence, Azure Machine Learning, LLMs, prompt engineering, and ML model deployment.\n\n**Key Responsibilities**\n\n* Work with IT teams, project managers, and technical leads to understand business requirements and translate them into technical specifications.\n* Design, develop, test, and deploy AI-powered application features aligned with approved architecture and platform standards.\n* Develop and integrate Large Language Models (LLMs) for summarisation, text classification, document understanding, and business process automation.\n* Implement prompt engineering techniques to improve model accuracy, reliability, and performance.\n* Develop document intelligence solutions using Azure AI Document Intelligence to extract structured information from invoices, forms, contracts, and other unstructured documents.\n* Build, train, evaluate, and optimise machine learning models using Scikit-learn, XGBoost, PyTorch, or equivalent frameworks.\n* Develop and maintain MLOps pipelines using Azure Machine Learning, MLflow, and CI/CD tools.\n* Manage model training, model registry, deployment, monitoring, and lifecycle management.\n* Use Azure ML Studio and Automated ML for model development and deployment.\n* Develop event-driven AI workflows using Azure Functions and integrate them with other Azure services.\n* Work with Python libraries such as NumPy, Pandas, Scikit-learn, and Matplotlib.\n* Integrate AI applications with SQL databases, NoSQL databases, and enterprise data lakes.\n* Use Azure DevOps for source control, testing, continuous integration, and deployment of AI workflows.\n* Enhance existing applications and support AI solutions deployed in production.\n* Prepare technical documentation, user stories, test cases, and test execution reports.\n* Collaborate with project architects and technical leads to obtain approval for technical solutions and deliverables.\n\n**Mandatory Skills Experience** **Overall Experience**\n\n* 5-7 years of relevant experience as an AI Developer.\n* Strong hands-on experience in AI/ML application development.\n* Experience developing and supporting enterprise AI solutions.\n\n**Large Language Models Prompt Engineering**\n\n* Experience working with transformer-based models such as GPT and BERT.\n* Understanding of Large Language Models (LLMs) and their practical applications.\n* Strong prompt engineering skills.\n* Experience implementing summarisation, text classification, and document understanding use cases.\n* Ability to optimise prompts for accuracy and reliable outputs.\n\n**Azure AI Document Intelligence**\n\n* Hands-on experience with Azure AI Document Intelligence.\n* Experience extracting structured data from unstructured documents.\n* Experience processing invoices, forms, contracts, and other business documents.\n* Knowledge of document processing, data extraction, and validation workflows.\n\n**Machine Learning Model Development**\n\n* Strong understanding of machine learning algorithms and model development.\n* Experience with model evaluation metrics and hyperparameter tuning.\n* Hands-on experience with Scikit-learn, XGBoost, or PyTorch.\n* Experience training, testing, evaluating, and optimising ML models.\n\n**MLOps Azure Machine Learning**\n\n* Experience building and managing ML pipelines.\n* Hands-on experience with Azure Machine Learning and MLflow.\n* Knowledge of Azure ML Studio and Automated ML.\n* Experience with model registry, model deployment, and endpoint management.\n* Understanding of model monitoring and lifecycle management.\n* Experience implementing CI/CD for machine learning workflows.\n\n**Python Data Technologies**\n\n* Strong Python programming skills.\n* Experience with NumPy, Pandas, Scikit-learn, and Matplotlib.\n* Experience working with SQL and NoSQL databases.\n* Knowledge of integrating data lakes with AI/ML pipelines.\n\n**Azure Development DevOps**\n\n* Experience with Azure Functions and serverless AI workflows.\n* Knowledge of event-driven processing and real-time inference.\n* Experience integrating AI solutions with other Azure services.\n* Hands-on experience with Azure DevOps, Git, version control, testing, and CI/CD pipelines.\n\nDISCLAMER: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-10T18:47:35+00:00",
-   "status": "new",
-   "updated_at": "2026-12-10T18:47:35+00:00",
+   "status": "review",
+   "updated_at": "2026-12-10T18:47:38+00:00",
    "history": [
     {
      "at": "2026-12-10T18:47:35+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-10T18:47:38+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: Architecture, Business process, Development, Application, Azure Machine Learning",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Ml",
+    "Microsoft Azure",
+    "Algorithms"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for AI Developer II (Azure AI / LLMs / MLOps) - Taniya Malviya",
+    "body": "Dear Hiring Team at Papigen,\n\nI am writing to apply for the AI Developer II (Azure AI / LLMs / MLOps) role. I am a Senior Software Engineer, 7+ years, and my background in Architecture, Business process, Development matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "172aeeadb180": {
    "id": "172aeeadb180",
@@ -20519,15 +20610,39 @@
    "emails": [],
    "description": "Join our dynamic team for a unique opportunity to contribute to the development of an international marketplace application from its grassroots stage.\n\nWe are offering a 6-month full-time contract position, providing you with a chance to witness your work evolve and eventually make a significant impact on the mainstream market.\n\nAlthough were starting with a slight delay, this role promises a stimulating and collaborative environment where your expertise in software development will be crucial.\n\n* Design, develop, test, and maintain software applications based on business requirements.\n* Write clean, efficient, scalable, and maintainable code using relevant programming languages.\n* Develop and implement new software features and functionalities.\n* Collaborate with UI/UX designers, product managers, and development teams.\n* Identify, troubleshoot, and resolve software bugs and technical issues.\n* Perform code reviews and ensure adherence to coding standards and best practices.\n\nDISCLAMER: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-10T18:47:35+00:00",
-   "status": "new",
-   "updated_at": "2026-12-10T18:47:35+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-10T18:47:38+00:00",
    "history": [
     {
      "at": "2026-12-10T18:47:35+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-10T18:47:38+00:00",
+     "status": "low_match",
+     "note": "score 12"
     }
-   ]
+   ],
+   "score": 12,
+   "reasons": [
+    "Matched: Javascript",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "SQL",
+    "ASP.Net",
+    "C#",
+    "Boot",
+    "OOPS",
+    "Cs"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Software Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Computelib,\n\nI am writing to apply for the Software Developer role. I am a Senior Software Engineer, 7+ years, and my background in Javascript matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "e46dd4f3edac": {
    "id": "e46dd4f3edac",
@@ -20543,15 +20658,36 @@
    "emails": [],
    "description": "**Job Summary**    \n\nPrinciple AI Lead C4 System Architect (Client: ) [Location: Remote (EST) or Los Angeles CA and New York NY (resource must be onsite at any one of the locations, two days a week in office)]\n\nThis role is now open for remote work but the candidate should be comfortable working in EST time.\n\n  \n   \n  **Must Have Skills**    \n\n* C4 Architecture System Design\n* AI/ML Integration\n* Understanding of digital broadcast/visual media production operations\n\n  \n   \n  **Job Description**    \n\n* Experience: 8+ years of professional software engineering experience with at least 2+ years in a technical leadership or principal-level capacity.\n* AI/ML Integration: Proven experience building agentic workflows, prompt engineering, integrating LLMs/VLMs into production systems, and utilizing AI evaluation frameworks.\n* Cloud Infrastructure: Deep, hands-on expertise with AWS, Azure, and/or GCP serverless architectures.\n* Backend Engineering: Expert-level Python proficiency. Experience building high-throughput APIs using FastAPI, managing database migrations, and handling async/multiprocessing workflows.\n* DevOps SDLC: Knowledge of Terraform IaC and CI/CD pipelines (e.g. GHA).\n* Domain Knowledge: Strong domain understanding of digital broadcast production operations and with Visual media workflows is highly desirable.\n* Architecture: Strong expertise with the C4 architecture model , enterprise integration patterns and multimodel AI Orchestration.\n\n  \n   \n  **Job Responsibilities**    \n\nServes as the primary technical decision-maker and lead architect across enterprise AI initiatives, multimodal systems, and distributed workflow platforms. Responsible for end-to-end technical leadership, defining and maintaining system architecture using the C4 model, directing delivery teams, and guiding the development of production-grade agentic AI harnesses, backend microservices, and cloud infrastructure.\n\n  \n   \n  **Core Responsibilities**    \n\n* **System Architecture C4 Modeling:**  Define and maintain C4 model architecture diagrams (Context, Container, Component, Code) for distributed workflows. Oversee architectural reviews and code quality standards for standard microservices and non-deterministic AI agent outputs.\n* **Agentic AI Multimodal System Design:**  Build and manage agentic AI harnesses from scratch (tool use, multi-step chaining, reasoning, RAG, sandboxing, state management). Integrate LLMs, VLMs, and specialized APIs for automated asset manipulation and enterprise workflow automation.\n* **Backend Distributed Systems:**  Design scalable, high-throughput backend microservices using Python and FastAPI on cloud serverless infrastructure. Architect distributed event-driven workflows using cloud message queues, streams, and event buses (e.g., AWS EventBridge, SQS, DynamoDB Streams)\n* **AI Evaluation, Safety Quality:**  Establish AI evaluation frameworks (offline regression evals, rubric scoring, AI-as-judge) and deterministic guardrails/content filters to prevent drift and hallucination.\n* **Team Leadership:**  Direct delivery engineering teams and align technical strategy and execution roadmaps with client leadership.\n\nPlease feel free to reach out in case you need any additional details.\n\nDISCLAMER: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-10T18:47:35+00:00",
-   "status": "new",
-   "updated_at": "2026-12-10T18:47:35+00:00",
+   "status": "review",
+   "updated_at": "2026-12-10T18:47:38+00:00",
    "history": [
     {
      "at": "2026-12-10T18:47:35+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-10T18:47:38+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: System architecture, Integration, Architecture, Cloud, Enterprise",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Distribution",
+    "Coding",
+    "Microsoft Azure"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Principle AI Lead & C4 System Architect - Taniya Malviya",
+    "body": "Dear Hiring Team at Highbrow Technologies,\n\nI am writing to apply for the Principle AI Lead & C4 System Architect role. I am a Senior Software Engineer, 7+ years, and my background in System architecture, Integration, Architecture matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "8d6ed8dcc4d5": {
    "id": "8d6ed8dcc4d5",
@@ -20567,15 +20703,37 @@
    "emails": [],
    "description": "**Job Summary**    \n\nAt Twilio, we re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n\nJoin the team as Twilio s next Software Engineer, Twilio Flex.\n\nThis position is needed to help Twilo develop and deliver new capabilities in the Twilio Flex platform. You will be a member of a scrum team who will design, implement, own and operate their microservices end to end in the cloud. You will play a key role in setting up and building out the Flex engineering capacity and capability in the Bengaluru office and build a center of excellence for Flex business unit. Additionally, you will have the opportunity to influence roadmap priorities, propose innovative solutions that will enable Twilio to achieve its goal of being the world s most trusted customer engagement platform.\n\n  \n   \n  **Responsibilities**    \n\n* Build and maintain highly scalable, distributed systems with a strong focus on reliability and performance\n* Design, develop, test, and deploy Flex platform services on AWS, following microservices architecture principles\n* Own your services end-to-end, respond to incidents, participate in on-call rotation, and drive RCAs\n* Write automated unit and integration tests; contribute to CI/CD pipelines and deployment tooling\n* Refactor and reduce technical debt; uphold engineering standards across code reviews and design discussions\n* Collaborate with product and engineering peers to influence roadmap priorities and propose architectural solutions\n* Document systems and contribute to runbooks, design docs, and operational playbooks\n* Rapidly acquire new skills in a fast-paced environment with evolving infrastructure and business requirements\n\n  \n   \n  **Qualifications**    \n\nTwilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasnt followed a traditional path, dont let that stop you from considering Twilio. We are always looking for people who will bring something new to the table!\n\n  \n   \n  **Required**    \n\n* Bachelor s or Master s degree in Computer Science or related industry experience.\n* 3-5 years of experience developing highly-available, secure, native cloud enterprise SaaS applications in Java.\n* Experience with AWS, GCP or other public cloud infrastructure platforms.\n* Experience building highly scalable, real time, distributed systems based on microservices architecture.\n* Experience with container technologies - Docker/Kubernetes.\n* Experience with REST API design and implementation.\n* Experience with SQL/NoSQL databases and caches.\n* Experience implementing modern automated testing and CI/CD pipelines.\n* Translate system designs into software implementations.\n* Champion of good engineering habits: development and test techniques, security, automation.\n* Expertise in solving complex production issues.\n* Positive attitude and aptitude to learn and execute quickly in a small team.\n* Iterative development and deployment, Scrum and Agile methodologies.\n* Communicate clearly and concisely, orally and in writing.\n\n  \n   \n  **Desired**    \n\n* Experience with streaming systems such as Kafka, Flink, Spark\n* Deploying cloud applications in a multi region environment.\n* Ability to influence and build effective working relationships with all levels of the organization.\n* Experience with Contact Center and Customer Engagement solutions.\n\n  \n   \n  **Location**    \n\nThis role will be remote, and based in India - Karnataka, Tamil Nadu, Telangana State, Maharashtra and New Delhi.\n\n  \n   \n  **Travel**    \n\nWe prioritize connection and opportunities to build relationships with our customers and each other. For this role, you may be required to travel occasionally to participate in project or team in-person meetings.\n\nDISCLAMER: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-10T18:47:35+00:00",
-   "status": "new",
-   "updated_at": "2026-12-10T18:47:35+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-10T18:47:38+00:00",
    "history": [
     {
      "at": "2026-12-10T18:47:35+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-10T18:47:38+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: Cloud Infrastructure, CI Cd Pipeline, Architecture, Application",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Container",
+    "Craft",
+    "Agile methodology",
+    "L2"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Software Engineer (L2) - Taniya Malviya",
+    "body": "Dear Hiring Team at Twilio,\n\nI am writing to apply for the Software Engineer (L2) role. I am a Senior Software Engineer, 7+ years, and my background in Cloud Infrastructure, CI Cd Pipeline, Architecture matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "3817f3836e6f": {
    "id": "3817f3836e6f",
@@ -20591,15 +20749,36 @@
    "emails": [],
    "description": "**About The Role**    \n  \n  \n **Project Role :**Application Developer  \n  \n  \n **Project Role Description :**Design, build and configure applications to meet business process and application requirements.   \n  \n  \n**Must have skills :**Java Full Stack Development  \n  \n  \n **Good to have skills :**Microsoft SQL Server Reporting Services  \nMinimum   \n  \n**3** year(s) of experience is required  \n  \n  \n **Educational Qualification :**15 years full time education  \n  \n  \n  \n**Summary**:As an Application Developer, you will engage in the design, construction, and configuration of applications tailored to fulfill specific business processes and application requirements. Your typical day will involve collaborating with team members to understand project needs, developing innovative solutions, and ensuring that applications are optimized for performance and usability. You will also participate in testing and debugging processes to deliver high-quality applications that meet user expectations and business goals.   \n  \nRoles & Responsibilities:- Expected to perform independently and become an SME.\n- Required active participation/contribution in team discussions.\n- Contribute in providing solutions to work related problems.\n- Assist in the documentation of application specifications and user guides.\n- Collaborate with cross-functional teams to gather requirements and provide technical insights.   \n    \n  Professional & Technical   \n    \n  **Skills:**\n- Must To Have   \n    \n  **Skills:**\n- Proficiency in Java Full Stack Development.\n- Good To Have   \n    \n  **Skills:**\n- Experience with Microsoft SQL Server Reporting Services.\n- Strong understanding of front-end technologies such as HTML, CSS, and JavaScript.\n- Experience with back-end frameworks and technologies, including Spring and Hibernate.\n- Familiarity with RESTful APIs and web services integration.   \n    \n  Additional Information:\n- The candidate should have minimum 3 years of experience in Java Full Stack Development.\n- This position is based at our Indore office.\n- A 15 years full time education is required.  \n    \n  **Qualification** 15 years full time education",
    "found_at": "2026-12-10T18:47:35+00:00",
-   "status": "new",
-   "updated_at": "2026-12-10T18:47:35+00:00",
+   "status": "review",
+   "updated_at": "2026-12-10T18:47:38+00:00",
    "history": [
     {
      "at": "2026-12-10T18:47:35+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-10T18:47:38+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: Business process, Application development, Business Requirements, Rest, Construction",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "HTML",
+    "SQL",
+    "Front"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Application Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Accenture,\n\nI am writing to apply for the Application Developer role. I am a Senior Software Engineer, 7+ years, and my background in Business process, Application development, Business Requirements matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "f9d86c2ed0d2": {
    "id": "f9d86c2ed0d2",
@@ -20615,15 +20794,32 @@
    "emails": [],
    "description": "**Job Description – DICOM/ PACS Quality Engineer**\n\n**Position:** **DICOM/ PACS Quality Engineer**\n\n**Experience:** 6–10 Years (Preferred)\n\n**Role Type:** Full-Time\n\n**Technical Stack:** React, Node.js, Express.js, Cosmos DB, DICOM/ PACS/ FHIR/ Device integration\n\n**Job Summary:** We are looking for an experienced **DICOM/ PACS Quality Engineer** with strong expertise in UI and API automation testing. The candidate should be capable of independently designing, developing, and executing automation scripts for web applications and backend APIs.\n\nThe ideal candidate should have hands-on experience testing applications built using React, Node.js/Express, and Cosmos DB. Experience leveraging AI tools such as ChatGPT, GitHub Copilot, or similar AI assistants to quickly generate, optimize, and maintain automation scripts will be an added advantage.\n\n**Key Responsibilities**\n\n* Design, develop, and maintain automated test scripts for UI and API testing.\n* Perform UI automation testing for React-based web applications.\n* Develop and execute API automation scripts for Node.js/Express backend services.\n* Validate API responses, request payloads, status codes, authentication, and error handling.\n* Perform database validation using Cosmos DB, including data integrity and CRUD operations.\n* Identify, report, track, and verify defects throughout the testing lifecycle.\n* Integrate automated test scripts into CI/CD pipelines.\n* Perform regression, functional, integration, and end-to-end testing.\n* Collaborate with developers and project managers to understand requirements and define test scenarios.\n* Use AI-powered tools to accelerate automation script development, debugging, and test case generation.\n\n**Required Technical Skills**\n\n**UI Automation**\n\n* Hands-on experience with Playwright, Selenium, or Cypress.\n* Experience automating React-based web applications.\n* Ability to develop reusable automation frameworks.\n* Experience with cross-browser testing.\n\n**API Automation**\n\n* Strong experience with REST API automation.\n* Hands-on experience with Postman, REST Assured, Playwright API, or similar tools.\n* Experience validating API responses, headers, authentication, and error scenarios.\n* Ability to develop automated API test suites.\n\n**Database Testing**\n\n* Experience with Cosmos DB or similar NoSQL databases.\n* Ability to validate database records, queries, and data consistency.\n* Understanding of CRUD operations and database integration testing.\n\n**Technology Understanding**\n\n* Basic understanding of React applications.\n* Familiarity with Node.js and Express.js backend architecture.\n* Understanding of frontend and backend integration.\n\n**AI-Assisted Automation**\n\n* Experience using ChatGPT, GitHub Copilot, or similar AI tools.\n* Ability to quickly generate automation scripts using AI assistance.\n* Ability to review, debug, optimize, and validate AI-generated scripts.\n* Experience using AI to generate test cases, test data, and edge-case scenarios.\n\n**Good to Have**\n\n* Experience with CI/CD tools such as Azure DevOps or GitHub Actions.\n* Experience with DICOM/ PACS/ FHIR/ Device integration.\n* Familiarity with Git and version control.\n* Experience with performance and load testing.\n* Knowledge of Agile/Scrum methodologies.\n* Experience testing AI-powered applications or LLM-based solutions.\n\n**Expected Candidate Profile**\n\n* Strong hands-on automation experience across UI and API testing.\n* Ability to work independently with minimal supervision.\n* Capable of quickly understanding application workflows and creating automation scripts.\n* Strong analytical and problem-solving skills.\n* Comfortable using AI tools to improve testing productivity.\n* Focused on automation coverage, quality, and faster release cycles.\n\n**Key Evaluation Criteria**\n\n* Practical UI automation experience.\n* Ability to independently write API automation scripts.\n* Understanding of React and Node.js/Express applications.\n* Database validation experience, preferably Cosmos DB.\n* Practical experience using AI tools to generate and debug automation scripts.\n\nPay: ₹2,000,000.00 - ₹3,000,000.00 per year\n\nBenefits:\n\n* Paid time off\n* Work from home\n\nEducation:\n\n* Master's (Required)\n\nExperience:\n\n* Playwright: 5 years (Required)\n* Postman: 5 years (Required)\n* integration testing (FHIR/ DICOM/ PACS/ Device): 3 years (Required)\n* Cosmos DB: 1 year (Preferred)\n* Healthcare: 3 years (Required)\n* DICOM/ PACS: 1 year (Required)\n\nWork Location: Remote",
    "found_at": "2026-12-10T18:47:35+00:00",
-   "status": "new",
-   "updated_at": "2026-12-10T18:47:35+00:00",
+   "status": "review",
+   "updated_at": "2026-12-10T18:47:38+00:00",
    "history": [
     {
      "at": "2026-12-10T18:47:35+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-10T18:47:38+00:00",
+     "status": "review",
+     "note": "score 90"
     }
-   ]
+   ],
+   "score": 90,
+   "reasons": [
+    "Matched: added, api, applications, applications., authentication",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for DICOM/ PACS Quality Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at BigR.io,\n\nI am writing to apply for the DICOM/ PACS Quality Engineer role. I am a Senior Software Engineer, 7+ years, and my background in added, api, applications matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "726784c45ff1": {
    "id": "726784c45ff1",
@@ -20641,15 +20837,32 @@
    ],
    "description": "**About Us**\n\nOur leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P, we're dedicated to breaking down barriers to global business and creating opportunities for everyone, everywhere.\n\nOur diverse, remote-first teams are essential to our success. We empower our Dream Team members with flexibility and resources, fostering an environment where innovation thrives and every contribution is valued and celebrated.\n\nThe work you do here will positively impact lives around the world. We stand by our promise: Opportunity Made Possible. In addition to competitive compensation and benefits, we invite you to join us in expanding your skills and helping to reshape the future of work.\n\nAt G-P, we assist organizations in building exceptional global teams in days, not months—streamlining the hiring, onboarding, and management process to unlock growth potential for all.\n\n**About The Position:**\n\nAs the **Data Architect for the G-P Data Platform**, you will be responsible for defining and driving the execution of our target-state, Databricks-native architecture across our data platform. This role balances strategic technical leadership with hands-on technical execution, ensuring our engineering investments align directly with customer expectations and our long-term technology vision.\n\nReporting into the **Architecture team**, you will work in close partnership with Product Management, Cloud Operations, Business Operations, and cross-functional engineering squads. You will act as a trusted technical advocate and mentor, driving platform consistency, lowering total cost of ownership (TCO), and further enhancing our world-class data analytics and reporting capabilities.\n\n**What You Will Do:**\n---------------------\n\n* **Target-State Architecture:** Design and drive the execution of a scalable, cloud-native target-state architecture across the end-to-end software platform.\n* **Ingestion architecture:** Define architectural patterns for scalable automated data ingestion\n* **Hands-on Execution & PoCs:** Deliver hands-on proof-of-concepts (PoCs) alongside engineering teams using SQL, PySpark, Serverless Python or other platform languages to validate design decisions.\n* **Governance & Consistency:** Drive architecture consistency across all platform components to harmonize integration, maximize component reuse, and eliminate technical debt. Act as an SME for data governance designs and implementation.\n* **Security & Compliance:** Define and enforce data platform security standards and infrastructure security to prevent platform and data breaches.\n* **Product & Business Alignment:** Partner with Product Management to define our application analytics strategy and gain a deep business understanding of aligned domain areas.\n* **Technology Innovation:** Serve as the strategic sounding board for validating and introducing new technologies, open-source solutions, and 3rd-party applications.\n* **System Reliability:** Ensure system and infrastructure architecture design results in high availability, low latency, and minimal service outages as a core measure of success.\n* **Engineering Excellence:** Evangelize architectural best practices, educate engineering teams, and advocate for continuous improvement and developer enablement.\n* **AIDLC Contribution:** Contribute to our AI-Powered agentic development capabilities as they relate to the data platform, data transformation and analytics.\n\n**What We Are Looking For:**\n----------------------------\n\n### **Minimum Requirements:**\n\n* **Data Architecture Experience:** Extensive data architecture background driving architectural and design decisions in Cloud data platforms within software-centric organizations. Strong Data Modeling and Governance experience.\n* **Data Platforms:** Strong Databricks experience (or another lakehouse platform based on Spark)\n* **Technical Proficiency:** Proven hands-on capability with the modern data stack and a history of building/designing complex technical solutions. Expertise in developing solutions with SQL and PySpark.\n* **AI Skills:** Experience with using agentic AI in the SDLC for efficiency gains, and using GenAI in data workloads as a tool for data analysis.\n* **Data Design Skills:** Proven ability to design data schemas for analytics and reporting consumption.\n* **Analytical & Data Skills:** Demonstrated ability to structure and process qualitative/quantitative data to evaluate Total Cost of Ownership (TCO) and make sound technology trade-off decisions.\n* **Communication & Leadership:** Effective communicator with a proven ability to explain complex technical concepts and gain buy-in for architectural strategies across cross-functional teams.\n* **Problem Solving:** Ability to thrive in unstructured or ambiguous environments, conceptualizing and designing creative solutions to complex technical challenges.\n* **Cloud & Domain Expertise:** Focused experience in one or more of the following: Security and Access Control, Cloud Operations & Infrastructure, or 3rd-Party Integrations.\n* **Industry Experience:** Minimum of 15 years in the software industry, with a minimum of 3 years in an architecture position\n\n### **Preferred Qualifications:**\n\n* **Cloud Platforms:** Hands-on experience architecting on major public cloud platforms (AWS, GCP, or Azure).\n* **Serverless:** Experience with developing and supporting serverless workloads on a public cloud platform.\n* **Security Standards:** Deep knowledge of modern infrastructure security protocols, data privacy compliance, and access control frameworks.\n* **Developer Enablement:** Track record of active involvement in developer enablement, engineering mentorship, and promoting continuous integration/continuous delivery (CI/CD) best practices.\n\nOur ranges are established using objective market benchmarking data for this level of work. Final placement within the range is determined by gender-neutral criteria, including the candidate's relevant skills, experience, and specific qualifications for the role.\n\nActual compensation for this position may vary and will depend on multiple factors such as relevant qualifications, experience, education, and geographic location. For Full-Time Regular Employees, this position is also eligible for additional compensation as follows:\n\n  \n\n* Sales Roles: This position is eligible for a commission structure in addition to base salary.\n* Non-Sales Roles: This position is eligible for an annual bonus which is paid dependent on various factors, including and without limitation, individual and company performance in addition to base salary.\n\n**Benefits**\n\nG-P values its employees and offers excellent benefits and perks including generous paid parental leave, flexible time off, spending accounts, medical insurance, dental insurance, vision insurance, sabbatical after 5 years and more.\n\n  \n\n*Individuals residing, or applying to work, in the****United States: California or Philadelphia****,****Pennsylvania,****please review the following additional information:*  \n  \n*G-P will consider qualified applicants with arrest or conviction records in accordance with the California Fair Chance Act, Los Angeles City Fair Chance Act Ordinance, Los Angeles County Fair Chance Act Ordinance, and San Francisco Fair Chance Act Ordinance. Los Angeles applicants can review additional information regarding the Los Angeles City Fair Chance Act here:**Fair Chance Initiative for Hiring Ordinance**, and Philadelphia applicants can review information pertaining to Philadelphia's Fair Criminal Record Screening Standards Ordinance here:**Fair Chance Poster**. Any consideration of a candidate's background check with arrest or conviction records will include an individualized assessment based on the factors required by applicable law, including the candidate's specific record and the duties and requirements of the specific job.*\n\n**G-",
    "found_at": "2026-12-10T18:47:35+00:00",
-   "status": "new",
-   "updated_at": "2026-12-10T18:47:35+00:00",
+   "status": "review",
+   "updated_at": "2026-12-10T18:47:38+00:00",
    "history": [
     {
      "at": "2026-12-10T18:47:35+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-10T18:47:38+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: across, analytics, application, architectural, architecture",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "careers@g-p.com",
+    "subject": "Application for Software Architect - Data Platform - Taniya Malviya",
+    "body": "Dear Hiring Team at G-P,\n\nI am writing to apply for the Software Architect - Data Platform role. I am a Senior Software Engineer, 7+ years, and my background in across, analytics, application matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "a335c961c889": {
    "id": "a335c961c889",
@@ -20665,15 +20878,35 @@
    "emails": [],
    "description": "The Frontend Engineer (Next.js) role involves building and maintaining responsive, scalable web applications using modern javascript and next.js frameworks. This position is ideal for a motivated developer with a strong foundation in frontend development and a passion for creating user-friendly digital experiences.\n\n  \n  \n**Roles and Responsibilities**  \n\n* Develop and maintain dynamic, high-performance web applications using Next.js and modern javascript.\n* Collaborate with product and backend teams to implement frontend features and ensure seamless integration.\n* Optimize application performance, load times, and user experience across devices and browsers.\n* Write clean, reusable, and well-documented code that follows best practices and code standards.\n* Contribute to the design and implementation of responsive user interfaces using css and state management tools.\n* Participate in code reviews, debugging, and ongoing improvement of existing frontend systems.\n\n  \n  \n**Job Requirements**  \n\n* Proven experience with javascript and next.js in a real-world development environment.\n* Solid understanding of frontend architecture, component design, and state management.\n* Experience with responsive design and cross-browser compatibility.\n* Ability to work independently in a remote setup with strong time management and self-direction.\n* Familiarity with common frontend tools such as tailwind css, react, and vite.\n* Strong problem-solving skills and attention to detail in code quality and functionality.\n\nDISCLAMER: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-10T18:47:35+00:00",
-   "status": "new",
-   "updated_at": "2026-12-10T18:47:35+00:00",
+   "status": "review",
+   "updated_at": "2026-12-10T18:47:38+00:00",
    "history": [
     {
      "at": "2026-12-10T18:47:35+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-10T18:47:38+00:00",
+     "status": "review",
+     "note": "score 75"
     }
-   ]
+   ],
+   "score": 75,
+   "reasons": [
+    "Matched: Frontend Development, Nextjs, Architecture, Responsive Design, Development",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Coding",
+    "Debugging"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Frontend Engineer (Next.js) - Taniya Malviya",
+    "body": "Dear Hiring Team at Powai Flats,\n\nI am writing to apply for the Frontend Engineer (Next.js) role. I am a Senior Software Engineer, 7+ years, and my background in Frontend Development, Nextjs, Architecture matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   }
  },
  "runs": [
