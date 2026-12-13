@@ -22198,6 +22198,25 @@
     "follow_up_due": 0
    },
    "pruned": 0
+  },
+  {
+   "command": "run",
+   "at": "2026-12-13T18:17:32+00:00",
+   "ai": false,
+   "new_jobs": 4,
+   "scored": {
+    "review": 3,
+    "low_match": 1
+   },
+   "send": {
+    "sent": 0,
+    "failed": 0
+   },
+   "track": {
+    "replied": 0,
+    "follow_up_due": 0
+   },
+   "pruned": 0
   }
  ]
 }
