@@ -21645,6 +21645,246 @@
     "subject": "Application for Contract Full-Stack Web Application Developer – WordPress & Microsoft Azure - Taniya Malviya",
     "body": "Dear Hiring Team at UNICARE HEALTH SERVICES,\n\nI am writing to apply for the Contract Full-Stack Web Application Developer – WordPress & Microsoft Azure role. I am a Senior Software Engineer, 7+ years, and my background in accessible, api, app matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
    }
+  },
+  "8b12638da95c": {
+   "id": "8b12638da95c",
+   "site": "indeed",
+   "title": "Senior DevSecOps Engineer",
+   "company": "BitCot Technologies",
+   "location": "MP, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=37e8f6b337b2e830",
+   "apply_url": "https://in.indeed.com/viewjob?jk=37e8f6b337b2e830",
+   "date_posted": "2026-12-14",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "**Senior DevSecOps Engineer**\n\n**Location:** Indore, India  \n**Work Mode:** On-site  \n**Experience:** 10+ Years  \n**Employment Type:** Full-Time\n\nJob Overview:\n\nWe are looking for an experienced, hands-on **Senior DevSecOps Engineer** to join our client's Cybersecurity team. The ideal candidate will have strong expertise in DevSecOps, Application Security, AWS Security, and CI/CD pipeline automation.\n\nThe candidate will be responsible for designing and implementing security automation within existing development workflows, strengthening application and cloud security, and improving vulnerability detection, tracking, and remediation.\n\nWe are looking for someone who has independently established and implemented DevSecOps practices rather than simply managing existing security tools.\n\nKey Responsibilities:\n\n* Design and implement automated security scanning and risk-based security gates across the Software Development Lifecycle (SDLC).\n* Integrate security tools into CI/CD pipelines using GitHub Actions or comparable platforms.\n* Implement SAST, Software Composition Analysis (SCA), and secrets detection.\n* Collaborate with Development and DevOps teams to integrate security controls without disrupting development workflows.\n* Implement and manage AWS security controls, including IAM, secrets management, deployment permissions, and environment separation.\n* Integrate vulnerability and penetration-testing findings into Jira or equivalent platforms.\n* Coordinate vulnerability triage, remediation tracking, and verification with Engineering and Cybersecurity teams.\n* Identify and reduce false positives while improving actionable security findings.\n* Implement Infrastructure as Code (IaC) security controls and scanning.\n* Develop automation scripts using Python, Bash, PowerShell, or similar languages.\n* Establish security metrics to measure coverage, vulnerabilities, and remediation progress.\n\nRequired Skills & Qualifications:\n\n* 10+ years of relevant hands-on experience in DevOps or Software Engineering.\n* Minimum 5+ years of experience in Application Security Engineering or DevSecOps.\n* Strong hands-on experience designing and implementing DevSecOps practices from scratch.\n* Expertise in GitHub and GitHub Actions or similar CI/CD platforms.\n* Practical experience with SAST, SCA, and secrets detection tools.\n* Strong AWS security knowledge, including IAM, secrets management, and cloud security configurations.\n* Experience with vulnerability management, penetration-testing findings, and remediation processes.\n* Proficiency in Python, Bash, PowerShell, or similar scripting languages.\n* Ability to work independently and collaborate with Engineering and Cybersecurity teams.\n\nPreferred Skills\n\n* Experience with Wiz / Wiz Code, SonarQube, and Jira.\n* Hands-on experience with Terraform or other Infrastructure as Code (IaC) tools.\n* Knowledge of container security and API security testing.\n* Familiarity with Burp Suite, OWASP ZAP, OWASP Testing Guide, or PTES.\n* Understanding of software supply-chain security and SBOM.\n* Exposure to Post-Quantum Cryptography (PQC) and Cryptographic Bill of Materials (CBOM).\n\nIdeal Candidate Profile:\n\nWe are looking for someone who can independently take ownership of DevSecOps security implementations, from planning and design through implementation, testing, documentation, and operational handoff.\n\n**Important:** This is a strictly on-site opportunity. Candidates must be currently based in Madhya Pradesh and willing to work from the respective office.\n\nPay: ₹1,800,000.00 - ₹2,500,000.00 per year\n\nBenefits:\n\n* Health insurance\n* Provident Fund\n\nWork Location: In person",
+   "found_at": "2026-12-14T19:55:31+00:00",
+   "status": "new",
+   "updated_at": "2026-12-14T19:55:31+00:00",
+   "history": [
+    {
+     "at": "2026-12-14T19:55:31+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "4da2d55aeebf": {
+   "id": "4da2d55aeebf",
+   "site": "indeed",
+   "title": "Senior DevSecOps Engineer",
+   "company": "Bitcot Technologies pvt ltd",
+   "location": "MP, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=3c258aff42bfa787",
+   "apply_url": "https://in.indeed.com/viewjob?jk=3c258aff42bfa787",
+   "date_posted": "2026-12-14",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "Senior DevSecOps Engineer\n\n**Company:** Bitcot  \n**Location:** Indore, Madhya Pradesh  \n**Job Type:** Contract  \n**Experience:** 10+ Years\n\nJob Overview\n\nBitcot is looking for an experienced Senior DevSecOps Engineer to strengthen security across our software development lifecycle (SDLC).\n\nThe ideal candidate will have strong hands-on experience in DevSecOps, Application Security, AWS, CI/CD pipelines, GitHub Actions, and automated security scanning tools.\n\nThe candidate should be capable of working independently with cybersecurity, software engineering, and DevOps teams to identify vulnerabilities and implement secure development practices.\n\nKey Responsibilities\n\n* Integrate automated security scanning tools and security checks into CI/CD pipelines.\n* Implement security controls across the software development lifecycle.\n* Work closely with Software Engineering and DevOps teams.\n* Assess existing DevSecOps practices and identify security gaps.\n* Perform application security assessments and vulnerability analysis.\n* Support vulnerability remediation and risk prioritization.\n* Improve secure coding and security-by-design practices.\n* Establish security standards, processes, and metrics.\n* Provide actionable security recommendations.\n\nRequired Qualifications\n\n* 10+ years of relevant experience in DevOps / Software Development.\n* 5+ years of experience in DevSecOps / Application Security.\n* Strong hands-on experience with AWS Security and IAM.\n* Expertise in CI/CD pipelines and GitHub Actions.\n* Hands-on experience with SAST, SCA, and Secrets Detection.\n* Experience in Vulnerability Management and Security Automation.\n* Proficiency in Python, Bash, or PowerShell scripting.\n* Excellent English communication skills.\n* Stable employment history with no frequent job changes.\n\nGood to Have\n\n* Terraform / Infrastructure as Code.\n* Wiz / Wiz Code / SonarQube.\n* Jira, Burp Suite, OWASP ZAP.\n* Container Security and API Security.\n\nAdditional Requirements\n\n* Ability to work with US business hours and provide the required overlap.\n* Strong communication and collaboration skills.\n* Ability to work independently and coordinate with cross-functional teams.\n\n**Interested candidates can apply with their updated resume.**\n\nPay: ₹1.00 - ₹2.00 per year\n\nWork Location: In person",
+   "found_at": "2026-12-14T19:55:31+00:00",
+   "status": "new",
+   "updated_at": "2026-12-14T19:55:31+00:00",
+   "history": [
+    {
+     "at": "2026-12-14T19:55:31+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "222b53b46e22": {
+   "id": "222b53b46e22",
+   "site": "indeed",
+   "title": "Head of AI & Engineering",
+   "company": "E-Commerce Collections",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=d009876b970455a6",
+   "apply_url": "https://in.indeed.com/viewjob?jk=d009876b970455a6",
+   "date_posted": "2026-12-14",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "**ABOUT US**  \nSimplified Startup is a premium US partner that builds, launches and grows businesses for founders and owner-operated US companies. One partner. Every step. We deliver Website Development, Digital Marketing, AI Automation, Sales and Lead Generation, Branding and Growth, Business Consulting, Talent and Staffing, and Bookkeeping and Accounting.\n\nWe are part of a small portfolio that also runs ecommerce brands and healthcare practice operations, so we use what we sell every day. We are a lean remote team, and AI agents already do a growing share of our work.\n\n**THE ROLE**  \nOur Founder has a big vision for how AI will run businesses, carried by three flagship platforms:\n\n* HiveOS – the operating system our ventures run on\n* AI digital workers – doing real jobs across sales, marketing, operations and delivery\n* An AI-run smart office – a \"Jarvis\" for the modern company that ties it all together\n\nYou will own that vision in product terms: what we build, in what order, and why. This is a CTO-track role for a builder who thinks in products. You will set the product and technical direction and design the architecture yourself, because the role includes senior architect responsibilities. You will also lead the developers and DevOps team so the vision actually ships.\n\nYou'll work directly with the Founder on vision, with the General Manager on delivery, and with the Head of Marketing & Sales so that what we build reaches customers.\n\n**Reports to:** General Manager (delivery); works directly with the Founder (product vision)\n\nTeam: AI agents and DevOps, and web development (about five people today), plus contractors. The team grows as the products grow.\n\n**RESPONSIBILITIES**\n\n**Product vision and strategy**\n\n* Turn the Founder's ideas into a clear product strategy and roadmap for HiveOS, the digital workers and the smart office: who it's for, what problem it solves, and what ships each quarter.\n* Write product specs a team can build from, and say no to work that doesn't move the vision forward.\n* Spot where our internal platforms can become products we sell, and shape them for the market.\n* Stay ahead of AI: evaluate new models and tools, and decide what we adopt, build or skip.\n\n**Architecture and platform**\n\n* Own the architecture of HiveOS and the digital-worker platform: data, agents, integrations, security and cost.\n* Bring every automation in the company onto HiveOS, so work is visible, measured and reusable.\n* Design for reliability and scale from day one: evaluations, monitoring, guardrails, human approval steps and cost per task.\n\n**Agentic development**\n\n* Design, build and ship production AI agents, from prototype to unattended production. You'll build some yourself and some through the team.\n* Integrate large language models (Anthropic Claude, OpenAI and others) with tools, APIs and business systems, including MCP servers, retrieval (RAG) and multi-agent workflows.\n\n**Business systems, web and infrastructure**\n\n* Set standards for CRM and ERP integrations, websites and web apps, cloud, CI/CD, backups, uptime and incident response.\n* Own access control, secrets and least-privilege permissions. Keep healthcare (HIPAA) and other sensitive data out of tools where it doesn't belong.\n\n**Leadership**\n\n* Lead, mentor and hire developers, DevOps engineers and contractors, working with our current web and DevOps leads. Review code, prompts and designs.\n* Build a team that senior engineers want to join, and grow it as the products succeed.\n* Own the engineering budget, including model, cloud and tool costs, and report on it monthly.\n\n**MUST HAVE**\n\n* 8+ years building software, including product or technical leadership where you set the direction rather than only delivering it.\n* A track record of taking at least one product or platform from idea to real users, and the judgment to explain what you would do differently.\n* Production experience with AI agents or LLM applications that real businesses depend on: what they do, how they're monitored and what they cost.\n* Strong systems architecture: data models, APIs, integrations, cloud, security and cost at scale.\n* Hands-on strength in Python, or Node.js and TypeScript, plus relational databases such as Postgres.\n* Ability to explain a technical vision simply to founders, customers and engineers, and to inspire strong people to join.\n* Clear written communication: your specs, reviews and updates keep a remote team aligned.\n* Able to work US Eastern hours every working day, with a reliable home setup: fast internet plus a backup connection and backup power.\n\n**STRONG PLUS**\n\n* Founder, co-founder or early-stage CTO experience.\n* Built a platform used by many businesses or teams (multi-tenant SaaS).\n* Experience with voice assistants, smart devices or workplace automation.\n* Agent frameworks and tooling such as LangGraph, CrewAI or AutoGen, MCP, and evaluation tools such as LangSmith or Langfuse.\n\n**TOOL STACK**\n\n* AI: Anthropic Claude, OpenAI, MCP, vector databases, evaluation and observability tools\n* Platform: Python, Node.js, TypeScript, Postgres, Docker, AWS / Google Cloud / Azure, GitHub Actions, Cloudflare\n* Business systems: HubSpot, Zoho, Odoo, QuickBooks, Shopify, Google Workspace, Notion, Zapier, Make, n8n\n\n**WHAT SUCCESS LOOKS LIKE IN YOUR FIRST 90 DAYS**\n\n* **Day 30:** You've aligned with the Founder on the vision, mapped every system, agent and project, and written a one-page vision for each flagship platform. A first HiveOS roadmap is agreed with the Founder and General Manager.\n* **Day 60:** The HiveOS architecture is published. The first digital worker runs on it in production with monitoring. Team structure, engineering standards and the hiring plan are agreed.\n* **Day 90:** Two or more digital workers are doing real work for our ventures, and company automations report into HiveOS. You present a quarterly product roadmap and engineering budget to the Founder. (You'll set the final Day 90 targets with the General Manager in your first week.)\n\n**WORKING HOURS**  \n9 AM – 5 PM US Eastern, Monday to Friday\n\n* 6:30 PM – 2:30 AM IST from March to November (US daylight saving time)\n* 7:30 PM – 3:30 AM IST the rest of the year\n\n**HIRING PROCESS**  \n1. Screening call with HR (30 minutes).  \n2. Product vision exercise (30 minutes): how you would turn one of our flagship platforms into a first roadmap.  \n3. Technical deep dive: the architecture of a system you built, then a short design exercise.  \n4. Interview with the General Manager, then a final conversation with the Founder.\n\nSimplified Startup is an equal opportunity employer. We hire on skill, results and character.\n\nPay: ₹50,000.00 - ₹70,000.00 per month\n\nBenefits:\n\n* Work from home\n\nEducation:\n\n* Bachelor's (Preferred)\n\nExperience:\n\n* Software development: 8 years (Required)\n\nLanguage:\n\n* English (Required)\n\nShift availability:\n\n* Night Shift (Required)\n\nWork Location: Remote",
+   "found_at": "2026-12-14T19:55:31+00:00",
+   "status": "new",
+   "updated_at": "2026-12-14T19:55:31+00:00",
+   "history": [
+    {
+     "at": "2026-12-14T19:55:31+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "7f8a558aa6c1": {
+   "id": "7f8a558aa6c1",
+   "site": "indeed",
+   "title": "Manager/Senior Manager, Forward Deployed Engineering",
+   "company": "Databricks",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=4f130011e9d93fd1",
+   "apply_url": "https://www.databricks.com/company/careers/professional-services-operations/manager-senior-manager-forward-deployed-engineering-8741936002",
+   "date_posted": "2026-12-14",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "CSQ427R331\n\n**About the Team**\n------------------\n\nDatabricks' Forward Deployed Engineering (FDE) organization is a highly specialized, customer-facing engineering team. We work with our most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions. We deliver impactful business solutions built on the Databricks Data Intelligence Platform while enabling our team to push their curiosity across the latest trends in AI, data engineering, and enterprise application architecture.\n\n**Role Description**\n--------------------\n\nAs a **Manager or Leader, Forward Deployed Engineering**, you will hire, develop, and lead a team of Forward Deployed Engineers who build production-grade solutions for our most strategic customers. You will set the technical bar for your team, participate in architecture and design decisions as a hands-on engineering leader, and ensure your team delivers transformational outcomes on the Databricks platform.\n\nThis role sits at the intersection of engineering leadership, customer delivery, and talent development. You will be responsible for building a team of exceptional software engineers who thrive in customer-facing environments, driving delivery excellence across engagements, and partnering with cross-functional stakeholders to scale impact.\n\n**The Impact You Will Have**\n----------------------------\n\n* **Build an Elite Team**: Hire and develop world-class Forward Deployed Engineers, applying the new FDE hiring bar — prioritizing grounded software engineering experience, top education, top company pedigree, standout builds, and entrepreneurial drive. Every candidate is assessed on five elements, with software engineering at the core.\n* **Technical Leadership**: Participate in key architecture and design decisions as a hands-on engineering manager. Guide your team in delivering production-grade systems spanning data engineering, AI/GenAI applications, and custom software — ensuring solutions are secure, scalable, and aligned with customer needs and Databricks best practices.\n* **Delivery Excellence**: Oversee end-to-end customer engagements — from scoping and architecture through build and deployment — ensuring projects are delivered to specification with exceptional quality and customer empathy. Act as the first point of escalation for customers and drive rapid resolution of technical and business issues.\n* **Develop Builders**: Provide technical guidance, career development, and mentoring to team members. Foster an AI-first, builder-first culture where engineers own outcomes, ship production software, and continuously raise the bar.\n* **Drive Strategic Impact**: Partner with Engagement Managers, Sales, Product, and Field Engineering leadership to prioritize work, scope delivery, and create reusable assets, accelerators, and frameworks that scale impact across accounts and influence the Databricks product roadmap.\n* **Customer Partnership**: Build and leverage deep customer relationships throughout the sales and delivery process. Ensure your team embeds with customer teams, engaging stakeholders from technical ICs to senior executives to deeply understand challenges and deliver measurable business impact.\n* **Grow the Organization**: Provide input to improve internal processes, service offerings, and the FDE operating model. Champion the new FDE profile — engineers who can build production software, with AI, directly for customers.\n\n**What We Look For**\n--------------------\n\n**Must Have**\n\n* 12+ years of industry experience in software engineering, data engineering, or technical leadership\n* 4+ years of experience leading and managing a technical team of software engineers, data engineers, or architects\n* 6+ years of successful experience in a customer-facing delivery or consulting role\n* **Strong software engineering foundation**: Demonstrated hands-on experience building production software systems. Data-engineering-only backgrounds do not meet this bar — we need leaders who have built software, not just pipelines.\n* Proficiency in programming languages such as Python, Java, JavaScript/TypeScript, or similar\n* Experience building or overseeing production systems that combine data, AI, and applications, designed for reliability, security, and scale\n* Deep experience with at least one major cloud ecosystem (AWS, Azure, or GCP) and the ability to design architectures integrated with cloud storage, networking, and identity systems\n* Proven ability to hire and develop high-performing engineering teams, with a track record of raising the talent bar\n* Strong abilities to manage multiple engagements simultaneously while delivering extremely high levels of customer satisfaction\n* Excellent communication and influence skills — proven track record of engaging a broad stakeholder range, from technical ICs to senior executives, translating complex concepts into actionable solutions, and defending technical decisions under pressure\n* Proven documentation skills along with strong project management experience\n\n**About Databricks**\n\nDatabricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn, X, YouTube, and Instagram.\n  \n  \n**Benefits**  \n  \nAt Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees.\n\n**Our Commitment to Diversity and Inclusion**\n\nAt Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.\n\n**Compliance**\n\n**If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.**",
+   "found_at": "2026-12-14T19:55:31+00:00",
+   "status": "new",
+   "updated_at": "2026-12-14T19:55:31+00:00",
+   "history": [
+    {
+     "at": "2026-12-14T19:55:31+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "d9f516da185d": {
+   "id": "d9f516da185d",
+   "site": "naukri",
+   "title": "Domain Expert, CSE (Computer Science)",
+   "company": "Zenv Quantum",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-domain-expert-cse-computer-science-zenv-quantum-remote-1-to-4-years-141226505315",
+   "apply_url": "https://zenv.ai/careers/jobs/domain-expert-cse-computer-science",
+   "date_posted": "2026-12-14",
+   "experience": "1-4 Yrs",
+   "skills": "Data structures, DNS, Open, System, CSE, GIT, Version control, Computer",
+   "emails": [],
+   "description": "AI can now produce code, circuits and documents in seconds, but a student who cannot tell a sound design from a plausible one stops learning. We want people who have shipped real work to help the next generation get the fundamentals right, so they can use AI as a tool and not lean on it as a crutch.\n\n- Fundamentals first: data structures, system design, testing, debugging, security, version control, deployment\n\n- Ownership: every student owns the project end to end, not a slice of it\n\n- Evidence: every claim a student makes is backed by a deliverable they built and can explain\n\nWhat you ll do\n\n* You guide, review and score. You do not lecture and you do not do the studentswork for them.\n* Study the project you are assigned: client, problem statement, deliverables, acceptance criteria\n* Join a short daily or alternate-day check-in with your teams, remotely or on site, and unblock them\n* Ask the questions that expose weak fundamentals: why this design, what breaks, how is it tested, how is it deployed\n* Review code, designs, test evidence and documentation as students upload them\n* Check that every team member has done every task and uploaded the deliverables under their own name\n* Score each teams deliverables against the rubric at the end of every sprint, with written feedback\n* Hold students to a working, deployed, demo-ready result in the final sprint\n* Flag teams that are falling behind to the ZenV programme team early, not at the sprint end\n* Help students use AI tools well: verify output, understand it, and explain it in their own words\n\nWhat we re looking for\n\n* Professionals who have built and delivered projects end to end, communicate clearly, and want to help young engineers get started well.\n* Working engineers, architects, tech leads, product builders, consultants or founders with hands- on delivery experience\n* Freelancers and consultants with a flexible schedule\n* Professionals with a full-time job who can give an hour a day, remotely or in person\n* Recently retired professionals who want to stay close to the craft\n* Anyone for whom guiding young engineers is a passion, not a side duty\n\nSkills and qualifications\n\n* Real working experience building projects and delivering the end-to-end output: design, build, test, deploy, support\n* Hands-on depth in software engineering: backend, frontend, databases, APIs, cloud or applied AI\n* Clear spoken and written English; comfortable explaining ideas to students in simple words\n* Patience and genuine interest in how young engineers think and learn\n* Reliable internet and a quiet place to work, if you work remotely\n\nGood to have\n\n* Experience with agile delivery, Git, CI/CD and cloud deployment\n* Experience reviewing other peoples work and giving direct, kind feedback\n* Prior experience as a trainer, team lead, interviewer or open-source maintainer\n* Telugu or Hindi, which helps with students on site\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-14T19:55:31+00:00",
+   "status": "new",
+   "updated_at": "2026-12-14T19:55:31+00:00",
+   "history": [
+    {
+     "at": "2026-12-14T19:55:31+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "1df776cf74f2": {
+   "id": "1df776cf74f2",
+   "site": "naukri",
+   "title": "Cloud Site Reliability Engineer",
+   "company": "Replicon",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-cloud-site-reliability-engineer-replicon-software-india-pvt-ltd-remote-4-to-8-years-141226505312",
+   "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25397&siteid=5259&PageType=JobDetails&jobid=622669#jobDetails=623287_5259",
+   "date_posted": "2026-12-14",
+   "experience": "4-8 Yrs",
+   "skills": "Load testing, Site Reliability Engineering, Management, Operational excellence, Site, Incident management, Incident, Postgresql",
+   "emails": [],
+   "description": "Position Responsibilities:   \n   \n  **Site Reliability Platform Engineering\n\n* Design, build, and maintain the infrastructure and tooling that underpins Delteks SaaS platforms\n* at scale.\n* Drive reliability improvements across the full stack, spanning application-level resilience patterns through to infrastructure-level fault tolerance.\n* Uphold and extend our IaC-first engineering culture, where all infrastructure changes are made through code and shipped to production via fully automated CI\\\\/CD pipelines.\n* Build and improve CI\\\\/CD pipelines to support safe, frequent deployments with automated rollback capabilities.\n* Develop internal tooling and automation to reduce toil and increase engineering self-service.    **Observability Performance\n  + Design and maintain comprehensive observability solutions including logging, metrics, tracing, and alerting across our AWS-based infrastructure.\n  + Proactively identify performance bottlenecks and reliability risks before they impact customers.\n  + Conduct capacity planning and load testing to ensure systems can scale to meet demand.    **Incident Management On-Call Support\n    - Participate in and own the on-call rotation, ensuring fair distribution and adequate coverage across the team, and acting as a first responder for production incidents affecting our SaaS\n    - platforms.\n    - Lead incident response: triage, coordinate cross-team resolution, communicate clearly with stakeholders, and drive issues to resolution with a sense of urgency.\n    - Own post-incident reviews, facilitate blameless post-mortems, identify root causes, and ensure action items are tracked and completed.\n    - Take pride in leaving systems better than you found them, consistently reducing the frequency and impact of incidents over time.    **Collaboration Engineering Culture\n      * Partner with software engineering teams to review system designs and architectures with a reliability lens.\n      * Mentor and provide technical guidance to junior engineers on SRE practices, tooling, and operational excellence.\n      * Contribute to a strong team culture, supportive, curious, and focused on doing great work while having fun.    **Technology Stack:\n        + JavaScript \\\\/ Node.js\n        + C# \\\\/ .NET\n        + Python\n        + Docker Kubernetes\n        + PostgreSQL\n        + Amazon Web Services (AWS)\n        + Terraform \",\"**********\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-14T19:55:31+00:00",
+   "status": "new",
+   "updated_at": "2026-12-14T19:55:31+00:00",
+   "history": [
+    {
+     "at": "2026-12-14T19:55:31+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "38d27eb27c4a": {
+   "id": "38d27eb27c4a",
+   "site": "naukri",
+   "title": "Fullstack Developer",
+   "company": "Clumpcoder",
+   "location": "Indore, Chhatrapati Sambhajinagar, India",
+   "job_url": "https://www.naukri.com/job-listings-fullstack-developer-clumpcoder-indore-chhatrapati-sambhajinagar-0-to-4-years-141226019141",
+   "apply_url": "https://www.naukri.com/job-listings-fullstack-developer-clumpcoder-indore-chhatrapati-sambhajinagar-0-to-4-years-141226019141",
+   "date_posted": "2026-12-14",
+   "experience": "0-4 Yrs",
+   "skills": "Node.js, React Native, Python, MongoDB, Javascript, AWS, Typescript, Native",
+   "emails": [],
+   "description": "We are looking for a React Native Developer who is responsible for designing, developing, and maintaining cross-platform mobile applications using React Native. You will be responsible for developing robust and scalable cross-platform mobile applications and delivering high-quality solutions with our team of designers and developers.\n\n  \n\n**Below are the key roles and responsibilities:**\n\n* Develop and maintain cross-platform mobile applications using React Native and TypeScript.\n* Implement efficient state management with Redux, MobX, or Recoil, ensuring optimal data flow.\n* Integrate and consume RESTful APIs, GraphQL, WebSockets, and third-party SDKs.\n* Develop and bridge native modules in Swift/Objective-C (iOS) and Kotlin/Java (Android) for platform-specific functionality.\n* Optimize app performance using tools like Flipper, React DevTools, and native profilers (Xcode/Android Studio).\n* Ensure seamless navigation using frameworks like React Navigation or React Native Navigation.\n* Implement secure authentication and authorization using OAuth, JWT, and biometric authentication (Face ID, Touch ID).\n* Strong knowledge of basic web technologies, including HTML, CSS, Bootstrap, and other foundational web development languages\n* In-depth knowledge of JavaScript and React.js\n* Familiarity with other front-end languages and frameworks like jQuery, Angular, and Vue.js\n* Experience with database platforms like MongoDB, PostgreSQL, Firebase, Redis, and SQLite\n* Working knowledge of Linux, Windows, and other operating systems and/or platforms\n* Knowledge of software development methodologies, testing practices, and Agile development\n* Familiarity with development tools like Reactide, React Site, Code Sandbox, Storybook, and Bit.\n* Develop back-end services. Write clean, efficient code to create scalable back-end services and APIs using Node.js.",
+   "found_at": "2026-12-14T19:55:31+00:00",
+   "status": "new",
+   "updated_at": "2026-12-14T19:55:31+00:00",
+   "history": [
+    {
+     "at": "2026-12-14T19:55:31+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "6a0322ff403c": {
+   "id": "6a0322ff403c",
+   "site": "naukri",
+   "title": "Technical Lead / Senior Full Stack Developer - Python / AngularJS",
+   "company": "Benovymed Healthcare",
+   "location": "Indore, India",
+   "job_url": "https://www.naukri.com/job-listings-technical-lead-senior-full-stack-developer-python-angularjs-benovymed-healthcare-indore-2-to-7-years-141226914485",
+   "apply_url": "https://www.naukri.com/job-listings-technical-lead-senior-full-stack-developer-python-angularjs-benovymed-healthcare-indore-2-to-7-years-141226914485",
+   "date_posted": "2026-12-14",
+   "experience": "2-7 Yrs",
+   "skills": "Development, LAMP, Senior, Technical, Serv, Server, Angularjs, MongoDB",
+   "emails": [],
+   "description": "Role : Technical Lead Sr. Full Stack Developer Full Stack Developer (Backend, Database & Frontend) - Global Digital Health Startup.\n\nRole & Responsibility :  \n  \n- Single-handed hands-on MultiHat Role-on Full Stack Developer (Backend, Database, and Frontend development ) with end-to-end Backend development, DBMS, B2B & B2B2C SaaS Cloud Platform Maintenence, server-side, client-side to build from Scratch a Highly Scalable Digital Health Platform or an E Commerce Platform.  \n  \n- Full Stack Developers will be required to see out a project from conception to final product, requiring good organizational skills and attention to detail.  \n  \n- Their primary responsibilities include designing user interactions on the web portal or app, developing AWS Cloud servers and databases for the web portal and mobile app functionality, and coding for mobile platforms.  \n  \n- Developing front-end web Portal architecture.  \n  \n- Designing user interactions on web pages.  \n  \n- Developing back-end web Portal applications.  \n  \n- Creating servers and databases for functionality.  \n  \n- Ensuring cross-platform optimization for mobile phones.  \n  \n- Ensuring responsiveness of applications.  \n  \n- Working alongside graphic designers for web design features.  \n  \n- Seeing through a project from conception to finished product.  \n  \n- Designing and developing APIs.  \n  \n- Meeting both technical and consumer needs.  \n  \n- Staying abreast of developments in web applications and programming languages.  \n  \n- Testing using the latest Tools.  \n  \n- DevOps Engineering Skillsets added advantage.\n\n- Testing Tools : Appium, Selenium, Robotium, Mockito. Espresso\n\n- Excellent verbal communication skills.\n\nQualification : B. Tech ( EE, CSE, ECE, IT) from reputed Technology Institute.\n\nExperience :  \n  \n- 2 to 8 Years Experience as a Full-stack Developer in web and Mobile application Software Product Engineering Post Education Qualification.  \n  \n- Should have worked single-handedly and as a Team member and as a leader with multi-hat roles & in the team as a Backend developer, Database experienced in QA Testing on web and mobile apps in an early-stage startup company.  \n  \n- Strong organizational and project management skills.  \n  \n- Full-stack development with hands-on as a single-handed and multi-role in early-stage Digital Health Startup preferably or in an Early Stage E-commerce marketplace Tech Startup in any other Industry. Worked from scratch in the Tech Architect, frontend, coding, and Tech product development with at least 6 -50 Mobile apps ( multifunction apps) with at least 10000 to 500,000 Downloads of his Product developed.  \n  \nShould have Skillsets as follows :  \n  \n- Proficiency with fundamental front-end languages such as HTML, CSS, and JavaScript.  \n  \n- Familiarity with JavaScript frameworks such as Angular JS, React, and Amber.  \n  \n- Django, Dynamo DB, LAMP, MEAN stack  \n  \n- AWS ( AWS S3, EC2, Amazon Device Farm), Android, Kotlin, React, react-native Flutter, dart ios, Swift, Google-Firebase.  \n  \n- Should have additional skills No SQL DB, Mongo DB but not mandatory.  \n  \n- Proficiency with server-side languages such as Python, Ruby, Java, PHP, .Net & Tensor flow.  \n  \n- Familiarity with database technology such as MySQL, Oracle, and MongoDB.  \n  \n- You should have worked in a single-handed multi-hat role & responsibility in software product development engineering in a startup preferably in early-stage Digital Health, E-commerce, or any other Industry additionally with multi-hat role hands-on software skills and hands-on single-handed.",
+   "found_at": "2026-12-14T19:55:31+00:00",
+   "status": "new",
+   "updated_at": "2026-12-14T19:55:31+00:00",
+   "history": [
+    {
+     "at": "2026-12-14T19:55:31+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "607af0fbcb04": {
+   "id": "607af0fbcb04",
+   "site": "naukri",
+   "title": "Backend Node.Js Developer - November 2026",
+   "company": "Techinfini",
+   "location": "Indore, India",
+   "job_url": "https://www.naukri.com/job-listings-backend-node-js-developer-november-2026-techinfini-solutions-pvt-ltd-indore-1-to-3-years-141226504369",
+   "apply_url": "https://career.techinfini.in/apply/backend-nodejs-developer-november-2026/",
+   "date_posted": "2026-12-14",
+   "experience": "1-3 Yrs",
+   "skills": "API, Backend Development, Application development, Architecture, App Development, Cache, Requirements, Security",
+   "emails": [],
+   "description": "**About Us**\n\nTechinfini Solutions stands as a leading IT company, celebrating  **18+ years of excellence** , having served clients across  **20+ countries** . Our journey began in 2008, and since then, weve cultivated a reputation for delivering  **high-quality, timely, and cost-effective offshore web and software development services** .\n\nAt Techinfini, we pride ourselves on our ability to turn ideas into reality. With a robust team of  **50+ developers** , weve successfully delivered more than  **5,000 projects** , offering unique and customized solutions tailored to the diverse demands of more than  **500 clients worldwide** . Our clientele encompasses a broad spectrum, including individual entrepreneurs, start-ups, emerging companies, and Fortune 500 companies worldwide.\n\n**About the Role**\n\nWe are looking for a skilled  **Backend Node.js Engineer with 1-3 years of professional experience**  to join our development team.\n\nThe ideal candidate should have strong hands-on experience in  **Node.js, backend application development, REST APIs, databases, third-party integrations, and backend architecture** . The candidate should be comfortable working with modern JavaScript/TypeScript technologies and have a basic understanding of frontend development to effectively collaborate with frontend teams and understand end-to-end application flows.\n\n**Location:**  Indore |  **Full-Time | Onsite**\n\n**Experience:**  1-3 Years\n\n**Preferred:**  Candidates from Indore/local areas, as the selection process includes in-person interviews.\n\n**Key Responsibilities**\n\n1. Develop, maintain, and optimize scalable backend applications using  **Node.js** .\n2. Design and develop secure, high-performance  **RESTful APIs**  and backend services.\n3. Work with frameworks such as  **Express.js, Fastify, or similar Node.js frameworks** .\n4. Design and implement database schemas, queries, relationships, indexes, and data access layers.\n5. Work with databases such as  **MySQL, PostgreSQL, MongoDB** , or similar databases.\n6. Integrate third-party APIs, payment gateways, external services, and other system integrations.\n7. Implement authentication, authorization, API security, validation, logging, and error handling.\n8. Optimize backend applications for performance, scalability, and reliability.\n9. Troubleshoot, debug, and resolve production and application issues.\n10. Write clean, reusable, maintainable, and well-documented code.\n11. Participate in code reviews and follow coding standards and development best practices.\n12. Collaborate with frontend developers, UI/UX designers, QA engineers, and project managers.\n13. Understand business requirements and translate them into effective technical solutions.\n14. Monitor and improve application performance and backend reliability.\n\n**Required Skills** **Backend - Must Have**\n\n1. **1+ years of professional backend development experience** .\n2. Strong proficiency in  **Node.js, JavaScript, and TypeScript** .\n3. Strong experience building  **REST APIs and backend services** .\n4. Good experience with  **Express.js, Fastify, or similar Node.js frameworks** .\n5. Strong understanding of  **asynchronous programming, Promises, async/await, event loop, and Node.js runtime behavior** .\n6. Strong knowledge of database concepts, including:\n7. Database design\n8. SQL queries\n9. Joins\n10. Indexing\n11. Transactions\n12. Query optimization\n13. Relationships\n14. Hands-on experience with at least one relational database such as  **MySQL or PostgreSQL** .\n15. Good understanding of  **MongoDB or other NoSQL databases** .\n16. Experience with authentication and authorization mechanisms such as  **JWT, OAuth, sessions, and role-based access control** .\n17. Understanding of API security, validation, rate limiting, error handling, and logging.\n18. Experience with  **Git and version control** .\n19. Strong debugging and problem-solving skills.\n\n**Frontend - Basic Understanding Required**\n\nThe role is primarily backend-focused, but candidates must have a  **basic understanding of frontend development** .\n\n1. Basic understanding of  **HTML, CSS, and JavaScript** .\n2. Basic understanding of  **React.js**  and component-based frontend development.\n3. Ability to understand frontend-backend integration and API consumption.\n4. Understanding of how frontend applications communicate with backend APIs.\n5. Basic understanding of browser/network concepts and debugging API-related issues.\n\nCandidates  **do not need to be strong frontend developers** , but should be comfortable understanding the frontend flow and working with frontend developers.\n\n**Good to Have**\n\n1. Experience with  **Next.js**  or other React-based frameworks, including an understanding of server-side rendering and API routes.\n2. Experience working with  **Shopify / Shopify Plus**  and Shopify APIs.\n3. Experience with  **Shopify app development or third-party Shopify integrations** .\n4. Experience with  **Redis**  and caching strategies.\n5. Experience with  **Kafka, RabbitMQ, BullMQ** , or other messaging/queue technologies.\n6. Experience with background jobs and asynchronous processing.\n7. Knowledge of  **AWS services**  such as EC2, S3, Lambda, RDS, CloudWatch, etc.\n8. Understanding of  **Docker and containerized applications** .\n9. Understanding of  **CI/CD and cloud-based deployments** .\n10. Experience with unit and integration testing.\n11. Understanding of application performance monitoring and production troubleshooting.\n\n**What Were Looking For**\n\n1. Strong backend development and problem-solving skills.\n2. Strong understanding of  **Node.js and backend architecture** .\n3. Good database design and query optimization skills.\n4. Ability to understand complete application flows from  **frontend API backend database** .\n5. Ability to write clean, reusable, scalable, and maintainable code.\n6. Good communication and collaboration skills.\n7. Ability to work independently as well as within a team.\n8. Willingness to learn new technologies and adapt to evolving project requirements.\n9. Ability to take ownership of assigned tasks and deliver them within timelines.\n\n**Why Join Us**\n\n1. Work on challenging and diverse projects using modern backend technologies.\n2. Get hands-on exposure to  **Node.js, TypeScript, Next.js, Shopify, APIs, databases, AWS, Docker, and cloud technologies** .\n3. Work on projects across different industries and international markets.\n4. Be part of a collaborative and learning-focused team where your ideas and contributions are valued.\n5. Opportunity to learn, grow, and take ownership of your work.\n6. Work in a dynamic environment with opportunities to build solutions that create real business impact.\n7. Grow your career while continuously upskilling and exploring new technologies.\n\n**Join us to build impactful solutions, grow with a dynamic team, and take your career to the next level !**\n\nApply for Job\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-14T19:55:31+00:00",
+   "status": "new",
+   "updated_at": "2026-12-14T19:55:31+00:00",
+   "history": [
+    {
+     "at": "2026-12-14T19:55:31+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "e6c86f53c5e9": {
+   "id": "e6c86f53c5e9",
+   "site": "naukri",
+   "title": "Odoo Developer",
+   "company": "Trigyn Technologies",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-odoo-developer-trigyn-technologies-remote-3-to-6-years-141226503267",
+   "apply_url": "https://www.trigyn.com/job/odoo-developer",
+   "date_posted": "2026-12-14",
+   "experience": "3-6 Yrs",
+   "skills": "Integration, Openerp, Business Requirements, Debugging, Python, Module Development, Linux, Custom",
+   "emails": [],
+   "description": "**Job Summary**    \n\nOdoo Developer Job Summary: We are looking for an experienced Odoo Developer responsible for developing, customizing, implementing, and maintaining Odoo ERP applications to meet business requirements.\n\n  \n   \n  **Responsibilities**    \n\n* Develop and customize Odoo modules based on business requirements.\n* Work on Odoo framework, Python, XML, and PostgreSQL.\n* Customize existing Odoo applications and develop new functionalities.\n* Integrate Odoo with third-party applications and APIs.\n* Troubleshoot, debug, and optimize application performance.\n* Collaborate with functional teams to understand business requirements.\n* Support Odoo implementation, upgrades, and maintenance.\n\n  \n   \n  **Required Skills**    \n\n* Strong experience in Odoo development and customization.\n* Proficiency in Python, PostgreSQL, XML, and JavaScript.\n* Good understanding of Odoo ORM, MVC architecture, and module development.\n* Experience with REST APIs and third-party integrations.\n* Knowledge of Git and Linux environments.\n* Good problem-solving and communication skills.\n\n **Experience**    \n\n* 3-6 Years (preferred)\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-14T19:55:31+00:00",
+   "status": "new",
+   "updated_at": "2026-12-14T19:55:31+00:00",
+   "history": [
+    {
+     "at": "2026-12-14T19:55:31+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
   }
  },
  "runs": [
