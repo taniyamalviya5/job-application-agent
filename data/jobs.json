@@ -22086,6 +22086,298 @@
     "subject": "Application for Odoo Developer - Taniya Malviya",
     "body": "Dear Hiring Team at Trigyn Technologies,\n\nI am writing to apply for the Odoo Developer role. I am a Senior Software Engineer, 7+ years, and my background in Integration, Business Requirements, Module Development matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
    }
+  },
+  "81d633392869": {
+   "id": "81d633392869",
+   "site": "indeed",
+   "title": "Senior Info Sec Engineer",
+   "company": "Cimpress",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=8ac058108cc7c0f5",
+   "apply_url": "https://cimpress.ripplehire.com/candidate/?token=VX1ljShu9288C2QAxSx0&lang=en&source=INDEED&ref=INDEED#detail/job/930869",
+   "date_posted": "2026-12-15",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "**Role description**\n\n**About Cimpress:**\n\nLed by founder and CEO Robert Keane, Cimpress invests in and helps build customer-focused, entrepreneurial mass customization businesses. Through the personalized physical (and digital) products these companies create,we empower over 17 million global customers to make an impression. Last year, Cimpress generated $3.5B in revenue through customized print products, signage, apparel, packaging and more. The Cimpress family includes a dynamic, international group of businesses and central teams, all working to solve problems, build businesses, innovate and improve.\n\n**As a National Pen brand**, Pens.com provides custom marketing solutions to 22 countries worldwide, fostering global connections between businesses and their customers. We specialize in personalized promotional products, including writing instruments, stationery, drinkware, bags, gifts, and trade show accessories. Our operations are supported by a network of 9 facilities across North America, Europe, Africa, and India. This global presence underscores our commitment to the timely delivery of our products and services to customers across the markets we serve.\n\n**About the Role:**\n\nWe are looking for a Senior Information Security Engineer who is hands-on, takes full ownership, and delivers results independently. This is not a role where you wait for instructions. You will be expected to lead security initiatives across cloud environments, drive incident response from detection to resolution, manage vulnerabilities end to end, and provide practical security architecture guidance that teams can actually implement. You will work across multiple InfoSec domains and coordinate with cross-functional stakeholders, and be the go-to person the organisation relies on when security matters. You will be part of a lean security team that collectively owns and operates across all of these domains, so the ability to wear multiple hats, switch context quickly, and contribute wherever needed is essential.\n\nThe ideal candidate brings deep technical expertise across cloud security, SOC operations, incident response, digital forensics, vulnerability management, and threat intelligence. You should be equally comfortable investigating a P1 incident whenever such situation arises. If you thrive in environments that demand ownership, independent execution, and practical problem-solving over checkbox compliance, this role is built for you.\n\n**Mandatory Skills & Requirements:**\n\nAll of the following are mandatory requirements for this role. Candidates must demonstrate hands-on, practical experience in each of these areas. Theoretical knowledge alone is not sufficient.\n\n**Cloud Security and Security Architecture**\n\n* Perform hands-on security architecture reviews for workloads deployed across AWS, OCI, Azure, and GCP, ensuring alignment with CIS Benchmarks, CSA Cloud Controls Matrix (CCM), and the NIST Cybersecurity Framework (CSF).\n* Evaluate and provide actionable security recommendations for IaaS, PaaS, and SaaS environments, covering but not limited to network segmentation, identity and access management (IAM), encryption, logging, and data protection.\n* Review cloud & application resource configurations, threat modelling, infrastructure-as-code templates, and deployment pipelines to identify security gaps before they reach production.\n* Collaborate with engineering and DevOps teams to embed security controls into the software development lifecycle (SDLC) and cloud deployment workflows, following the principles of the AWS Well-Architected Framework Security Pillar and Azure Security Benchmark.\n\n**Vulnerability Management**\n\n* Own the end-to-end vulnerability management lifecycle: identification, assessment, prioritisation, tracking, remediation coordination, and stakeholder reporting.\n* Operate and manage vulnerability assessment tools, specifically Orca Security, Microsoft Defender Security Posture Management, and Azure Security Posture Management, to maintain continuous visibility across the cloud estate.\n* Coordinate remediation of findings from annual external penetration tests, working directly with application and infrastructure teams to drive timely closure within agreed SLAs, and independently validate fixes through retesting.\n* Produce vulnerability trend reports, communicate remediation progress and residual risk to technical and non-technical stakeholders.\n* Apply CVSS, EPSS, and risk-based prioritisation methodologies (aligned with frameworks such as NIST SP 800-40 and OWASP Risk Rating) to ensure remediation efforts are focused on what matters most.\n\n**SOC, Incident Response, and Digital Forensics**\n\n* Perform Security Operations Center (SOC) activities, including triage, threat hunting, and investigation of security events across the environment.\n* Lead and coordinate end-to-end incident response for security incidents, following the NIST SP 800-61 Incident Handling framework and the SANS Incident Response Process (Preparation, Identification, Containment, Eradication, Recovery, Lessons Learned).\n* Conduct hands-on digital forensics investigations, including evidence collection, analysis, timeline reconstruction, and root cause determination.\n* Operate and manage CrowdStrike EDR for endpoint detection, threat hunting, SOAR Automation, use case implementation and response actions across the endpoint fleet.\n* Utilise Hunters.io/Splunk/QRadar SIEM for log correlation, management, use case implementation and building detection rules to improve SOC detection coverage.\n* Prepare detailed incident reports, conduct post-incident reviews, and drive remediation actions to prevent recurrence.\n* Map adversary tactics and techniques to the MITRE ATT&CK Framework to strengthen detection engineering and improve threat visibility.\n\n**Threat Intelligence**\n\n* Leverage Dark & Deep Web Monitoring tool like Google Threat Intelligence (GTI)/Cyble/Flare.io, CloudSek etc. to proactively identify, analyse, and contextualise threats relevant to the organisation.\n* Monitor and assess emerging threats, vulnerabilities, and attack trends, incorporating intelligence from open-source threat feeds, ISAC reports, and vendor advisories alongside GTI findings.\n* Contribute to the development of threat-informed defence strategies using the MITRE ATT&CK Framework, the Cyber Kill Chain model, and the Diamond Model of Intrusion Analysis.\n\n**Secure Code and Supply Chain Security**\n\n* Operate SAST tooling and Snyk/SonarQube (SCA) to help development teams identify and remediate code-level and dependency vulnerabilities across the SDLC.\n\n**Cross-Functional Collaboration and Stakeholder Management**\n\n* Serve as the point of contact for internal teams, providing clear and practical guidance on security-related queries and decisions. Translating complex technical findings into clear, understandable language for non-technical stakeholder, ensuring security outcomes drive informed business decisions.\n* Coordinate and communicate effectively with engineering, IT operations, and compliance teams during security incidents, reviews, and project engagements.\n* Drive security awareness and best practices across the organisation through documentation, knowledge sharing, and advisory support.\n* AI-Assisted Ways of Working: Use AI tools (such as Claude, Gemini, Copilot or ChatGPT) hands-on to speed up security reviews, investigations, reporting and design and build new security and AI-driven automations that cut out repetitive manual work, so you can work quickly and keep up with a high volume of requests across multiple domains.\n\n**Preferred Certifications**\n\n* CompTIA Security+, CEH, CCNA Security\n* Cloud security certifications such as AWS Certified Security – Specialty, AZ-500 (Azure Security Engineer Associate), Google Professional Cloud Security Engineer, or CCSP (Certified Cloud Security Professional).\n  \n\n**Good to Have**\n\n* CISM, CISSP, CISA\n  \n\n**Experience required:**\n\n* Minimum 4+ years of hands-on ",
+   "found_at": "2026-12-15T23:42:09+00:00",
+   "status": "new",
+   "updated_at": "2026-12-15T23:42:09+00:00",
+   "history": [
+    {
+     "at": "2026-12-15T23:42:09+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "d2f30992f69d": {
+   "id": "d2f30992f69d",
+   "site": "indeed",
+   "title": "Senior Security Operations Analyst",
+   "company": "Trellix",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=4cb7cabe78ee8ebd",
+   "apply_url": "https://careers.trellix.com/jobs/senior-security-operations-analyst-2/",
+   "date_posted": "2026-12-14",
+   "experience": "",
+   "skills": "",
+   "emails": [
+    "ethics@trellix.com"
+   ],
+   "description": "**About Trellix**\n  \nTrellix is a global cybersecurity leader helping organizations build cyber resilience for the AI era. Combining AI-native security, operational threat intelligence, and automated detection and response, Trellix provides defense-grade protection at machine speed across on-premises, air-gapped, operational technology, hybrid, and cloud environments. Trellix helps customers anticipate threats, scale effective security operations, maintain business continuity, and adapt their security posture for the modern threat landscape. Working with a broad partner ecosystem and global intelligence collaborators, Trellix helps strengthen the collective defense against cybercriminals and state-sponsored attacks. At Trellix, we empower professionals at all career stages to expand their technical expertise, lead strategic initiatives, and make a tangible global impact. Whether you are an industry pioneer or an emerging specialist, Trellix provides the tools and opportunities to enhance and expand your skill set. Join our mission to scale AI-driven cyber defense alongside an AI-accelerated threat landscape, and help build a safer, more resilient future. More at https://trellix.com.\n\n***Role Overview:***\n\nWe are looking for strategic, hands-on Security Engineer to drive end-to-end vulnerability management, governance, and risk-based prioritization across hybrid, cloud, and containerized environments in alignment with NIST SSDF, EU CRA, and IEC standards. The role focuses on engineering autonomous AI agents to automate asset discovery, finding validation, exploitability analysis, ticket orchestration, and zero-day response. Candidates will lead cross-functional remediation with IT and DevOps teams, streamline exception workflows, and deliver executive-level risk reporting and metrics.\n\n**About Role:**\n\n* Direct continuous asset discovery, vulnerability assessment, remediation verification, and executive reporting across hybrid cloud, container, and application ecosystems.\n* Contextualize vulnerability severity (CVSS) using real-world threat intelligence (EPSS, CISA KEV) and business criticality. Spearhead rapid response protocols for critical zero-day vulnerabilities, implementing interim compensating controls and formal risk-acceptance workflows as required.\n* Architect and deploy autonomous AI agents to automate asset discovery, CMDB reconciliation, false-positive elimination, exploitability analysis, intelligent ticket routing, SLA breach escalations, and executive reporting.\n* Establish and enforce program governance, remediation SLAs, and exception management frameworks aligned with NIST SSDF, EU CRA, and IEC standards.\n* Define, track, and present key performance indicators (scan coverage, MTTR, SLA adherence, and vulnerability aging) to senior leadership. Partner with and mentor IT Operations, DevOps, and Software Engineering teams to accelerate remediation and embed security-by-design practices.\n\n**About You:**\n\n* 5+ years in Information Security with a strong focus on Vulnerability Management, Application Security, or Cloud Security.\n* Extensive hands-on expertise with industry-leading VM, CNAPP, and AppSec solutions—including **Tenable, Wiz**, Qualys, CrowdStrike, or Snyk—with proven ability to programmatically orchestrate scans, ingest telemetry, and validate remediation.\n* Demonstrated experience designing and deploying autonomous AI agents and multi-step LLM workflows using frameworks such as **LangChain, LangGraph, CrewAI, AutoGen, or OpenAI/Anthropic SDKs** to automate discovery, reconciliation, and remediation pipelines.\n* Proficiency in leveraging LLMs and Retrieval-Augmented Generation (RAG) architectures to correlate vulnerability data with source code repositories, asset metadata, and exploit intelligence to filter false positives and determine real-world exploitability.\n* Strong proficiency in **Python** for developing production-grade security automation, custom integrations, and consuming or building REST and GraphQL APIs.\n* Proven experience integrating security scanners with SOAR platforms, enterprise ticketing systems (**Jira, ServiceNow**), CMDBs, and collaboration platforms (**Slack, Microsoft Teams**) for automated ticket creation, routing, reminders, and SLA escalations.\n* Deep command of CVSS, EPSS, and CISA KEV methodologies, with experience enriching vulnerability telemetry using threat feeds and business impact assessments.\n* Comprehensive understanding of cloud platforms (AWS, Azure, GCP), hybrid enterprise networks, container orchestration (Docker, Kubernetes), and CI/CD pipelines.\n* Working knowledge of **NIST SSDF, EU CRA, and IEC** regulatory frameworks, paired with the ability to build automated executive dashboards tracking MTTR, scan coverage, and SLA compliance.\n\n***Company Benefits and Perks:***\n\nWe believe that the best solutions are developed by teams who embrace each other's unique experiences, skills, and abilities. We work hard to create a dynamic workforce where we encourage everyone to bring their authentic selves to work every day. We offer a variety of social programs, flexible work hours and family-friendly benefits to all of our employees.\n\n* Retirement Plans\n* Medical, Dental and Vision Coverage\n* Paid Time Off\n* Paid Parental Leave\n* Support for Community Involvement\n\nWe're serious about our commitment to a workplace where everyone can thrive and contribute to our industry-leading products and customer support, which is why we prohibit discrimination and harassment based on race, color, religion, gender, national origin, age, disability, veteran status, marital status, pregnancy, gender expression or identity, sexual orientation or any other legally protected status.\n\n***Our Commitment to You:***\n\nAt Trellix, we are committed to creating a safe and trustworthy experience for our customers, employees, and candidates. Please be aware that fraudulent recruiting activity can occur through fake job postings or impersonated communications.\n\nTrellix conducts interviews through professional channels only and does not use text messages, instant messaging, or group chats for interviews. We will never request sensitive personal information—such as your date of birth, Social Security number, or national ID number—during the interview process.\n\nTrellix also does not require candidates to pay fees, purchase products or services, or process payments of any kind as part of the recruiting or hiring process. And Trellix will never keep any original work authorization documents that we may be required to review during the hiring process.\n\nIf you have questions or believe you may have encountered fraudulent activity related to Trellix recruiting, please contact us at **ethics@trellix.com**.\n\nApply Now\n\n##### **Share This Job**\n\nShare on Facebook\n\nShare on X\n\nShare on Linkedin\n\nShare on Email",
+   "found_at": "2026-12-15T23:42:09+00:00",
+   "status": "new",
+   "updated_at": "2026-12-15T23:42:09+00:00",
+   "history": [
+    {
+     "at": "2026-12-15T23:42:09+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "d86a7a99fd58": {
+   "id": "d86a7a99fd58",
+   "site": "naukri",
+   "title": "Manager/Sr Manager, Forward Deployed Engineering",
+   "company": "Databricks",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-manager-sr-manager-forward-deployed-engineering-databricks-remote-12-to-15-years-151226503282",
+   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002",
+   "date_posted": "2026-12-15",
+   "experience": "12-15 Yrs",
+   "skills": "Management, Architecture, Ai Platform, Compliance, Microsoft Azure, Customer Relationships, Customer relationship, Engineering",
+   "emails": [],
+   "description": "### Job Summary\n\nDatabricks Forward Deployed Engineering (FDE) organization is a highly specialized, customer-facing engineering team. We work with our most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions. We deliver impactful business solutions built on the Databricks Data Intelligence Platform while enabling our team to push their curiosity across the latest trends in AI, data engineering, and enterprise application architecture.\n\nAs a **Manager or Leader, Forward Deployed Engineering**, you will hire, develop, and lead a team of Forward Deployed Engineers who build production-grade solutions for our most strategic customers. You will set the technical bar for your team, participate in architecture and design decisions as a hands-on engineering leader, and ensure your team delivers transformational outcomes on the Databricks platform.\n\nThis role sits at the intersection of engineering leadership, customer delivery, and talent development. You will be responsible for building a team of exceptional software engineers who thrive in customer-facing environments, driving delivery excellence across engagements, and partnering with cross-functional stakeholders to scale impact.\n\n### Responsibilities\n\n* Build an Elite Team: Hire and develop world-class Forward Deployed Engineers, applying the new FDE hiring bar - prioritizing grounded software engineering experience, top education, top company pedigree, standout builds, and entrepreneurial drive. Every candidate is assessed on five elements, with software engineering at the core.\n* Technical Leadership: Participate in key architecture and design decisions as a hands-on engineering manager. Guide your team in delivering production-grade systems spanning data engineering, AI/GenAI applications, and custom software - ensuring solutions are secure, scalable, and aligned with customer needs and Databricks best practices.\n* Delivery Excellence: Oversee end-to-end customer engagements - from scoping and architecture through build and deployment - ensuring projects are delivered to specification with exceptional quality and customer empathy. Act as the first point of escalation for customers and drive rapid resolution of technical and business issues.\n* Develop Builders: Provide technical guidance, career development, and mentoring to team members. Foster an AI-first, builder-first culture where engineers own outcomes, ship production software, and continuously raise the bar.\n* Drive Strategic Impact: Partner with Engagement Managers, Sales, Product, and Field Engineering leadership to prioritize work, scope delivery, and create reusable assets, accelerators, and frameworks that scale impact across accounts and influence the Databricks product roadmap.\n* Customer Partnership: Build and leverage deep customer relationships throughout the sales and delivery process. Ensure your team embeds with customer teams, engaging stakeholders from technical ICs to senior executives to deeply understand challenges and deliver measurable business impact.\n* Grow the Organization: Provide input to improve internal processes, service offerings, and the FDE operating model. Champion the new FDE profile - engineers who can build production software, with AI, directly for customers.\n\n### What We Look For\n\n#### Must Have\n\n* 12+ years of industry experience in software engineering, data engineering, or technical leadership\n* 4+ years of experience leading and managing a technical team of software engineers, data engineers, or architects\n* 6+ years of successful experience in a customer-facing delivery or consulting role\n* Strong software engineering foundation: Demonstrated hands-on experience building production software systems. Data-engineering-only backgrounds do not meet this bar - we need leaders who have built software, not just pipelines.\n* Proficiency in programming languages such as Python, Java, JavaScript/TypeScript, or similar\n* Experience building or overseeing production systems that combine data, AI, and applications, designed for reliability, security, and scale\n* Deep experience with at least one major cloud ecosystem (AWS, Azure, or GCP) and the ability to design architectures integrated with cloud storage, networking, and identity systems\n* Proven ability to hire and develop high-performing engineering teams, with a track record of raising the talent bar\n* Strong abilities to manage multiple engagements simultaneously while delivering extremely high levels of customer satisfaction\n* Excellent communication and influence skills - proven track record of engaging a broad stakeholder range, from technical ICs to senior executives, translating complex concepts into actionable solutions, and defending technical decisions under pressure\n* Proven documentation skills along with strong project management experience\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-15T23:42:09+00:00",
+   "status": "new",
+   "updated_at": "2026-12-15T23:42:09+00:00",
+   "history": [
+    {
+     "at": "2026-12-15T23:42:09+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "d30054df4e87": {
+   "id": "d30054df4e87",
+   "site": "naukri",
+   "title": "Principal Software Engineer - React and Agentic AI",
+   "company": "Creative Chaos",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-principal-software-engineer-react-and-agentic-ai-creative-chaos-remote-8-to-13-years-151226503258",
+   "apply_url": "https://apply.workable.com/creativechaos/j/FF988F5E69/",
+   "date_posted": "2026-12-15",
+   "experience": "8-13 Yrs",
+   "skills": "Business Requirements, Collaboration, Software, Rest, HTML, Emerging Technologies, CSS, Debt",
+   "emails": [],
+   "description": "Job Summary\n\nAt Creative Chaos, we re building next-gen digital products-and we re looking for a **Principal Software Engineer (ReactJS)** who can lead from the front, mentor teams, and help us push boundaries with **Agentic AI-powered systems**.\n\nThis role is ideal for someone who blends deep frontend expertise with architectural thinking, leadership, and exposure to intelligent, autonomous AI-driven workflows.\n\nDuties & Responsibilities\n\n* Lead and mentor a team of software engineers through continuous guidance and training\n* Architect, develop, and maintain scalable, secure, and high-performance applications\n* Analyze business requirements and translate them into technical solutions\n* Estimate tasks, plan execution, and ensure timely delivery\n* Design, integrate, or work with **Agentic AI systems** that can plan, reason, and act autonomously\n* Collaborate on AI-driven workflows such as intelligent assistants, decision-making agents, or orchestration layers\n* Integrate AI agents with frontend applications using APIs, event-driven architectures, or LLM-based services\n* Ensure AI solutions meet performance, security, and ethical standards\n* Write clean, maintainable code with comprehensive unit tests (90%+ coverage)\n* Collaborate closely with designers, backend engineers, and stakeholders\n* Tune applications for performance, security, and accessibility compliance\n* Maintain systems, fix issues, and manage technical debt\n* Communicate directly with clients and provide regular status updates\n* Manage code versions and workflows using GitHub and related tools\n* Research emerging technologies and continuously upgrade skills\n* Participate in technical interviews and evaluate candidates\n\n* Bachelor s degree in Computer Science, Software Engineering, or equivalent\n* **8+ years** of professional software development experience\n* Strong proficiency in **JavaScript**, **ReactJS**, **Redux**, and **Context API**\n* Solid experience with HTML, CSS, and modern UI development\n* Hands-on experience with design systems (Material-UI, Atomize, or similar)\n* Understanding of accessibility standards and security compliance\n* Experience writing unit tests with high coverage standards\n* Working knowledge of GitHub, JIRA, and collaboration tools\n* Basic understanding of backend technologies and RESTful APIs\n* **Proven experience working with or building Agentic AI systems**\n* Excellent communication, presentation, and stakeholder management skills\n* Strong leadership presence and influence within engineering teams\n* Flexible, proactive, and growth-oriented mindset\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-15T23:42:09+00:00",
+   "status": "new",
+   "updated_at": "2026-12-15T23:42:09+00:00",
+   "history": [
+    {
+     "at": "2026-12-15T23:42:09+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "57f0aabce036": {
+   "id": "57f0aabce036",
+   "site": "naukri",
+   "title": "Principal AI Engineer",
+   "company": "Creative Chaos",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-principal-ai-engineer-creative-chaos-remote-5-to-10-years-151226503237",
+   "apply_url": "https://apply.workable.com/creativechaos/j/9A8B8B77F0/",
+   "date_posted": "2026-12-15",
+   "experience": "5-10 Yrs",
+   "skills": "Data structures, Microsoft Azure, Data Pipeline, Data, Cloud Platform, Cloud Platforms, Pipeline, Ai Techniques",
+   "emails": [],
+   "description": "**Job Brief:**   \nCreative Chaos is looking for an experienced AI Engineer to join our innovative team. The successful candidate will have a robust understanding of machine learning algorithms and technologies. You will be responsible for designing, implementing, and optimizing AI models and tools to solve complex problems and enhance our products.\n\n**Duties and Responsibilities:**\n\n* Develop and implement machine learning models and algorithms.\n* Analyze large datasets to derive actionable insights and improve AI systems.\n* Collaborate with data scientists and software engineers to integrate AI functionalities into existing applications.\n* Research and implement the latest advancements in AI technologies and methodologies.\n* Monitor and evaluate the performance of AI models and tweak as necessary.\n* Provide technical support to other teams in utilizing AI solutions effectively.\n* Document development processes, model designs, and results to ensure reproducibility and efficiency.\n* Participate in code reviews and share best practices with the team.\n* Contribute to the overall strategy and direction of the AI initiatives within the company.\n\n* Bachelors or Masters degree in Computer Science, Artificial Intelligence, or a related field.\n* 5+ years of experience as an AI Engineer or similar role in artificial intelligence development.\n* Strong proficiency in Python, Conversational AI, AI data pipelines, RAG (Retrieval-Augmented Generation) and Agentic AI.\n* Experience with machine learning frameworks such as TensorFlow, Keras, or PyTorch.\n* Familiarity with data preprocessing and data augmentation techniques.\n* Solid understanding of algorithms, data structures, and design patterns.\n* Experience with cloud platforms (e.g., AWS, Azure) for deploying AI solutions.\n* Strong problem-solving skills and the ability to work collaboratively in a team environment.\n* Excellent communication skills, capable of conveying complex concepts to non-technical stakeholders.\n* Passion for technology and a drive to stay current with industry trends and advancements.\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-15T23:42:09+00:00",
+   "status": "new",
+   "updated_at": "2026-12-15T23:42:09+00:00",
+   "history": [
+    {
+     "at": "2026-12-15T23:42:09+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "e19e252a8729": {
+   "id": "e19e252a8729",
+   "site": "naukri",
+   "title": "Full Stack Engineer - Python & React",
+   "company": "Creative Chaos",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-full-stack-engineer-python-react-creative-chaos-remote-3-to-8-years-151226503242",
+   "apply_url": "https://apply.workable.com/creativechaos/j/2C91EEE038/",
+   "date_posted": "2026-12-15",
+   "experience": "3-8 Yrs",
+   "skills": "",
+   "emails": [],
+   "description": "**Job Summary:**\n\nAs a Full Stack Engineer, you ll be responsible for developing and maintaining modern web applications using  **Python (FastAPI)**  on the backend and  **React.js**  on the frontend. You ll work closely with designers, engineers, and product stakeholders while contributing to architecture decisions, clean coding practices, and AI-powered solutions.   \n   \n  **Responsibilities:**\n\n* Design, build, and maintain robust, scalable web applications\n* Develop responsive and user-friendly front-end interfaces using  **React.js**\n* Build high-performance, secure backend services using  **Python and FastAPI**\n* Integrate frontend applications with RESTful APIs and backend services\n* Work with  **Agentic AI systems**  , including AI-driven workflows, autonomous agents, or LLM-based services\n* Collaborate with UI/UX designers to enhance usability and visual experience\n* Design, manage, and optimize databases for performance and scalability\n* Test, debug, and optimize applications to ensure reliability and speed\n* Participate in code reviews and maintain high code quality standards\n* Contribute to architecture improvements and best engineering practices\n* Document processes, decisions, and improvements across the codebase\n* Stay up to date with emerging technologies, especially in AI and web development\n\n* Bachelor s degree in Computer Science, Software Engineering, or equivalent\n* Strong hands-on experience as a  **Full Stack Engineer**\n* Proficiency in  **React.js**  , JavaScript, HTML, and CSS\n* Strong backend experience with  **Python**  and  **FastAPI**\n* Familiarity with Django or Flask is a plus\n* Experience designing and consuming RESTful APIs\n* Understanding of database design and optimization\n* Experience working with or integrating  **Agentic AI systems**\n* Solid problem-solving and debugging skills\n* Strong communication and collaboration skills\n* Proactive mindset with a passion for learning and innovation\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-15T23:42:09+00:00",
+   "status": "new",
+   "updated_at": "2026-12-15T23:42:09+00:00",
+   "history": [
+    {
+     "at": "2026-12-15T23:42:09+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "140500ee93c9": {
+   "id": "140500ee93c9",
+   "site": "naukri",
+   "title": "Application Support Engineer",
+   "company": "Accenture",
+   "location": "Indore, India",
+   "job_url": "https://www.naukri.com/job-listings-application-support-engineer-accenture-solutions-pvt-ltd-indore-7-to-12-years-151226920813",
+   "apply_url": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-R1-S1957559_en&title=Application+Support+Engineer&SRC=RECNau",
+   "date_posted": "2026-12-15",
+   "experience": "7-12 Yrs",
+   "skills": "CSS, Application support, Software solutions, Management, Business system, Stack, Java, Javas",
+   "emails": [],
+   "description": "**Project Role :** Application Support Engineer  \n **Project Role Description :** Act as software detectives, provide a dynamic service identifying and solving issues within multiple components of critical business systems.   \n  \n**Must have skills :**Java Full Stack Development  \n  \n**Good to have skills:**NA  \n  \n**Educational Qualification:**15 years full time education  \n  \nSummary: As an Application Support Engineer, you will act as software detectives, providing a dynamic service that identifies and solves issues within multiple components of critical business systems. Your typical day will involve collaborating with various teams to troubleshoot and resolve software-related challenges, ensuring the seamless operation of applications that are vital to business functions. You will engage in problem-solving activities, analyze system performance, and contribute to the continuous improvement of software solutions, all while maintaining a focus on delivering high-quality support to end-users and stakeholders.   \n  \nRoles & Responsibilities:- Expected to be an SME.\n- Collaborate and manage the team to perform.\n- Responsible for team decisions.\n- Engage with multiple teams and contribute on key decisions.\n- Provide solutions to problems for their immediate team and across multiple teams.\n- Facilitate knowledge sharing sessions to enhance team capabilities.\n- Monitor system performance and proactively address potential issues. **Professional & Technical Skills:**\n- **Must To Have Skills:**  \n   Proficiency in Java Full Stack Development.\n- Strong understanding of web technologies including HTML, CSS, and JavaScript.\n- Experience with backend frameworks such as Spring or Hibernate.\n- Familiarity with database management systems like MySQL or Oracle.\n- Knowledge of version control systems, particularly Git. Additional Information:\n- The candidate should have minimum 7.5 years of experience in Java Full Stack Development.\n- This position is based at our Indore office.\n- A 15 years full time education is required.  \n    \n  **Qualification**  \n  15 years full time education",
+   "found_at": "2026-12-15T23:42:09+00:00",
+   "status": "new",
+   "updated_at": "2026-12-15T23:42:09+00:00",
+   "history": [
+    {
+     "at": "2026-12-15T23:42:09+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "247d05f4bac7": {
+   "id": "247d05f4bac7",
+   "site": "naukri",
+   "title": "Python Fullstack Developer",
+   "company": "UIX Technologies",
+   "location": "Indore, India",
+   "job_url": "https://www.naukri.com/job-listings-python-fullstack-developer-uix-technologies-indore-7-to-14-years-151226017824",
+   "apply_url": "https://www.naukri.com/job-listings-python-fullstack-developer-uix-technologies-indore-7-to-14-years-151226017824",
+   "date_posted": "2026-12-15",
+   "experience": "7-14 Yrs",
+   "skills": "Development, Full Stack, Python, Production, Architecture, Coding, Postgresql, jQuery",
+   "emails": [],
+   "description": "**Roles and Responsibilities :**\n\n* Design, develop, test, deploy and maintain scalable web applications using Python as the primary programming language.\n* Collaborate with cross-functional teams to identify requirements and implement solutions that meet business needs.\n* Develop high-quality code by following best practices in coding standards, testing, and debugging.\n* Troubleshoot issues related to application performance, security, and reliability.\n\n**Job Requirements :**\n\n* 7-14 years of experience in full-stack development with expertise in JavaScript, jQuery, PostgreSQL.\n* Strong understanding of software architecture principles and design patterns.\n* Proficiency in React.js or similar front-end frameworks for building user interfaces.",
+   "found_at": "2026-12-15T23:42:09+00:00",
+   "status": "new",
+   "updated_at": "2026-12-15T23:42:09+00:00",
+   "history": [
+    {
+     "at": "2026-12-15T23:42:09+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "3223c1ea3e04": {
+   "id": "3223c1ea3e04",
+   "site": "indeed",
+   "title": "Full Stack Developer Lead (Java + Salesforce)",
+   "company": "Kasmoprav",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=e8ad3d81eb0dccad",
+   "apply_url": "https://in.indeed.com/viewjob?jk=e8ad3d81eb0dccad",
+   "date_posted": "2026-12-15",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "Hiring: Full Stack Developer Lead (Java + Salesforce)\n\n**Experience:** 10+ Years  \n**Employment Type:** Contract\n\nJob Description\n\nWe are hiring an experienced Full Stack Developer Lead with strong expertise in Java, Spring Boot, Python, JavaScript and Salesforce development.\n\nThe ideal candidate should have hands-on experience in backend and frontend development, Salesforce customization, API integrations and CI/CD pipeline management using Azure DevOps.\n\nMandatory Skills\n\n* **Backend:** Java, J2EE, Spring Boot, Python, REST APIs, SOAP.\n* **Frontend:** JavaScript, React / Angular, Lightning Web Components (LWC), HTML, CSS.\n* **Salesforce:** Apex, Lightning Web Components, Salesforce Flows and Data Model.\n* **DevOps:** Azure DevOps, CI/CD pipelines, Git and Gitflow.\n* **Database:** SQL and relational database concepts.\n* **Integration:** REST API integration, OAuth 2.0 and error handling.\n\nKey Responsibilities\n\n* Design, develop and maintain full-stack applications using Java, Spring Boot and JavaScript.\n* Develop and maintain Salesforce components using Apex, LWC and Flows.\n* Build and integrate REST/SOAP APIs with Salesforce, Logik.io, D365, RBMS, Snowflake and external systems.\n* Develop Python scripts for automation, data processing and integration.\n* Build and maintain CI/CD pipelines using Azure DevOps.\n* Implement automated testing, code quality checks and deployment automation.\n* Monitor application performance through logging, metrics and alerts.\n* Collaborate with architects, QA teams and product owners.\n* Perform code reviews, prepare technical documentation and resolve production issues.\n\nRequired Experience\n\n* 10+ years of professional Full Stack Development experience.\n* Minimum 2+ years of hands-on Salesforce development experience.\n* Strong experience in Java and Spring Boot.\n* Working knowledge of Python.\n* Experience with React, Angular or LWC.\n* Hands-on experience with CI/CD pipeline management.\n* Strong understanding of API development and integrations.\n\nCandidate Eligibility\n\n* Only PF-compliant candidates.\n* Valid UAN / PF history is mandatory.\n* BGV-compliant profiles only.\n* Bench candidates are eligible.\n* Salesforce development experience is mandatory.\n\n**Interested candidates can share their updated resumes with total experience, relevant Salesforce experience, current location, notice period, UAN/PF status and availability.**\n\nPay: ₹120,000.00 - ₹130,000.00 per month\n\nBenefits:\n\n* Work from home\n\nWork Location: Remote",
+   "found_at": "2026-12-15T23:42:09+00:00",
+   "status": "new",
+   "updated_at": "2026-12-15T23:42:09+00:00",
+   "history": [
+    {
+     "at": "2026-12-15T23:42:09+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "fcb9bde3671c": {
+   "id": "fcb9bde3671c",
+   "site": "indeed",
+   "title": "AI Full Stack Developer (.NET+ Angular+ AI Development)",
+   "company": "AvenData Technologies Pvt ltd",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=dd244ada699e9c9d",
+   "apply_url": "https://in.indeed.com/viewjob?jk=dd244ada699e9c9d",
+   "date_posted": "2026-12-14",
+   "experience": "",
+   "skills": "",
+   "emails": [
+    "lucky.vashisth@avendata-group.com"
+   ],
+   "description": "Job Description:\n\nJob Description: AI Full Stack Developer (.NET Core + Angular + AI/LLM)Position Overview\n\n**Job Title:** AI Full Stack Developer  \n**Experience:** 3–10 Years  \n**Employment Type:** Full-Time | Long-Term  \n**Work Mode:** 100% Remote – India  \n**Joining Preference:** Immediate Joiners / Short-Notice Candidates Preferred  \n**Company:** FutureTech Factory One (AvenDATA)\n\nAbout the Role\n\nWe are looking for a skilled **AI Full Stack Developer** with strong hands-on experience in **C#, .NET Core, Angular, and AI/LLM application development** to build intelligent, scalable, and production-ready business applications.\n\nThe ideal candidate will combine full-stack development expertise with practical AI engineering skills, including Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), embeddings, vector databases, document intelligence, and AI-driven workflow automation.\n\nThis role requires someone who can actively design, develop, implement, and optimize AI-powered solutions—not just use AI coding assistants or integrate existing third-party APIs into conventional applications.\n\nKey Responsibilities1. AI / LLM Application Development\n\n* Design, develop, and implement AI-powered applications using OpenAI, Azure OpenAI, Claude, and other relevant LLM technologies.\n* Develop practical LLM-based solutions for business use cases, including intelligent document processing, information retrieval, data extraction, validation, and workflow automation.\n* Implement prompt engineering, structured outputs, context management, and techniques to improve response quality and reliability.\n* Design and develop Retrieval-Augmented Generation (RAG) pipelines, including document ingestion, preprocessing, chunking, embedding generation, retrieval, and context-grounded response generation.\n* Implement semantic search and vector-based retrieval using suitable vector databases and search technologies.\n* Develop document classification, document understanding, and AI-based data extraction and validation workflows.\n* Evaluate AI outputs for accuracy, relevance, consistency, and reliability; implement appropriate validation, error handling, and safeguards.\n* Optimize AI solutions for performance, scalability, latency, and cost.\n* Integrate AI capabilities into existing enterprise applications and automate business processes using AI.\n\n2. Backend Development – .NET Core\n\n* Design and develop scalable backend services using C#, .NET Core / ASP.NET Core.\n* Build secure, maintainable RESTful APIs and backend services.\n* Implement business logic, data processing, authentication, and authorization.\n* Integrate LLM services, retrieval pipelines, vector search, and AI processing workflows into .NET applications.\n* Work with Entity Framework Core, SQL databases, database design, and query optimization.\n* Apply object-oriented programming, SOLID principles, appropriate design patterns, and clean coding practices.\n* Implement logging, exception handling, debugging, testing, and performance optimization.\n* Ensure backend services are secure, reliable, and production-ready.\n\n3. Frontend Development – Angular\n\n* Develop responsive, user-friendly web applications using Angular and TypeScript.\n* Build reusable components, services, forms, routing, and frontend modules.\n* Integrate Angular applications with .NET Core APIs and AI-powered backend services.\n* Develop interfaces for AI-assisted workflows, document processing, search, data extraction, validation, and results review.\n* Implement appropriate loading states, error handling, and user feedback for AI-driven operations.\n* Maintain frontend performance, code quality, usability, and maintainability.\n\n4. AI Integration and Enterprise Automation\n\n* Build end-to-end AI-powered solutions using Angular, .NET Core, and LLM technologies.\n* Integrate AI capabilities into existing business applications and enterprise workflows.\n* Develop automated document-processing workflows involving OCR, classification, extraction, validation, and structured data generation.\n* Implement appropriate security and privacy controls for sensitive business data.\n* Collaborate with product, engineering, and business stakeholders to translate requirements into practical AI solutions.\n* Troubleshoot, test, deploy, monitor, and continuously improve AI-enabled applications.\n\nRequired Technical SkillsA. Core Full Stack Skills — Mandatory\n\n* Strong hands-on experience with C# and .NET Core / ASP.NET Core.\n* Practical experience developing web applications using Angular and TypeScript.\n* Experience building and consuming REST APIs.\n* Working knowledge of SQL, relational databases, and database design.\n* Strong understanding of object-oriented programming, SOLID principles, debugging, and software development best practices.\n\nB. AI / LLM Development — Mandatory\n\n* Hands-on experience developing applications or features using OpenAI, Azure OpenAI, Claude, or comparable LLM platforms.\n* Strong understanding of prompt engineering and LLM application development.\n* Practical experience implementing RAG workflows.\n* Understanding and practical use of embeddings, semantic search, and vector databases.\n* Experience with AI-based document processing, OCR, information extraction, validation, or classification.\n* Ability to explain the AI architecture, implementation approach, challenges, and results of projects personally developed.\n\nC. Additional Technical Skills\n\n* Experience with Entity Framework Core and database performance optimization.\n* Familiarity with AI orchestration frameworks such as Microsoft Semantic Kernel, LangChain, or LlamaIndex.\n* Experience with Azure AI Search, Pinecone, Qdrant, Weaviate, ChromaDB, or comparable search/vector technologies.\n* Familiarity with Git, CI/CD pipelines, unit testing, and application deployment.\n* Experience with Docker and cloud platforms such as Microsoft Azure or AWS.\n* Understanding of authentication, authorization, secure API development, and enterprise application architecture.\n\nCritical Requirement: Genuine AI Development Experience\n\nWe are specifically looking for candidates who have actively developed AI-powered solutions and understand the underlying implementation.\n\n**The following experience alone will not qualify as hands-on AI development experience:**\n\n* Using ChatGPT, GitHub Copilot, or similar AI coding assistants to write or complete code.\n* Developing conventional .NET/Angular applications with only basic AI-assisted coding.\n* Calling existing OpenAI or other LLM APIs without meaningful AI workflow development.\n* Having theoretical knowledge of RAG, embeddings, vector databases, or Generative AI without practical implementation experience.\n\nCandidates must demonstrate practical experience in areas such as RAG pipeline development, document intelligence, semantic retrieval, LLM orchestration, AI-driven extraction and validation, or comparable AI engineering projects.\n\nExperience integrating AI APIs is useful, but **API integration alone is insufficient** for this position.\n\nExperience and Qualifications\n\n* 3–10 years of professional software development experience.\n* Strong practical experience with .NET Core / ASP.NET Core and Angular.\n* Demonstrable hands-on experience developing AI/LLM-powered applications.\n* Experience taking AI features from development through testing and deployment.\n* Strong analytical, problem-solving, debugging, and communication skills.\n* Ability to work independently in a remote, collaborative engineering environment.\n\nPreferred Candidate Profile\n\nThe ideal candidate can explain an AI solution they personally built, including:\n\n* The business problem and solution architecture.\n* How documents or other source data were processed.\n* How embeddings, retrieval, vector search, or other AI components were implemented, where applicable.\n* How the solution interacted with the LLM and generated or validated outputs.\n* How the Angular frontend and .NET backend communicated with ",
+   "found_at": "2026-12-15T23:42:09+00:00",
+   "status": "new",
+   "updated_at": "2026-12-15T23:42:09+00:00",
+   "history": [
+    {
+     "at": "2026-12-15T23:42:09+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "d58d270b4a76": {
+   "id": "d58d270b4a76",
+   "site": "naukri",
+   "title": "AI-focused engineering Professional",
+   "company": "Eton Technologies",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-ai-focused-engineering-professional-eton-technologies-remote-3-to-6-years-151226503249",
+   "apply_url": "https://etontechnologies.zohorecruit.in/jobs/Careers/43076000007021038",
+   "date_posted": "2026-12-15",
+   "experience": "3-6 Yrs",
+   "skills": "API, Quality, Airflow, Design, Ai Platform, Microsoft Azure, Data Pipeline, Engineering",
+   "emails": [],
+   "description": "This is a remote position.\n\nEton Technologies is hiring experienced consultants for AI-focused engineering roles on a dedicated, long-term engagement with one of our US customers. You will build and run enterprise AI solutions, working directly with a US team.\n\n### Open roles\n\n* AI Engineer - Design and build agentic workflows, RAG pipelines, and evals, and deploy them on an enterprise AI platform. Looking for: strong Python; Azure AI Foundry, Amazon Bedrock, or Google GEAP; LangChain / LangGraph, CrewAI, or AutoGen in production; multi-agent orchestration, tool / function calling, and human-in-the-loop design.\n* Forward Deployed Engineer - Work alongside client business teams to deploy, test, and iterate on AI agents on a compressed timeline, and demo them to senior stakeholders. Looking for: Python and TypeScript; production agentic systems; MCP connectors and API integrations to ERP, CRM, and finance systems; Docker / Kubernetes on Azure, GCP, or AWS.\n* Full Stack Developer (Python-focused) - Build Python backends and APIs with modern front ends, integrated with enterprise systems. Looking for: Python (FastAPI or Django), React and TypeScript, REST API design with authentication, SQL database design and query tuning, cloud experience (Azure preferred).\n* Front-End Developer - Build accessible, responsive, data-heavy interfaces for AI-powered products. Looking for: React and TypeScript, design system and component library work, Figma-to-code fidelity, accessibility, and close collaboration with designers.\n* Data Engineer (AI-focused) - Build and run the production data pipelines and platforms that feed AI and LLM systems. Looking for: Databricks and Snowflake, Spark, incremental loads and backfills, orchestration (Airflow, Dagster, or Azure Data Factory), data quality as code, and cost tuning.\n* DevOps Engineer - Run the cloud platform, delivery pipelines, and environments for AI solutions. Looking for: Azure (multi-cloud a plus), Terraform or Bicep, CI/CD, IAM including service principals, environment promotion from dev to prod, and on-call ownership.\n\n### What we look for in every role\n\n* Hands-on experience shipping production software, not just prototypes\n* Ownership: you take a problem from requirements to release without close supervision\n* Clear communication and excellent spoken and written English, because you will work directly with US stakeholders\n\n### Work setup\n\nIndia-based consultants, work from home, EST working hours.\n\n### Job Type\n\nFull time\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-15T23:42:09+00:00",
+   "status": "new",
+   "updated_at": "2026-12-15T23:42:09+00:00",
+   "history": [
+    {
+     "at": "2026-12-15T23:42:09+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "068164833543": {
+   "id": "068164833543",
+   "site": "naukri",
+   "title": "Sr Python Developer with SDVI Rally",
+   "company": "Highbrow Technologies",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-sr-python-developer-with-sdvi-rally-highbrow-technology-inc-remote-5-to-10-years-151226503240",
+   "apply_url": "https://highbrow-tech.com/job/senior-python-developer-with-sdvi-rally-12",
+   "date_posted": "2026-12-15",
+   "experience": "5-10 Yrs",
+   "skills": "Data structures, API, Coding, Quality, Code Quality, Web services, Containerization, Debugging",
+   "emails": [],
+   "description": "**Mandatory Qualifications:**\n\n* Strong proficiency in Python programming language, with 5+ years of expertise in developing scalable and efficient software solutions.\n* Expertise in SDVI Rally\n* Expertise in CI/CD practices and their implementation\n* Working experience with Spring Boot and Prometheus\n* Practical experience with Amazon Web Services and Grafana\n* Experience with containerization technologies, such as Docker and Kubernetes.\n* Solid understanding of computer networks\n* Experience with automatization of unit/functional/integrated tests\n* Proficiency in developing RESTful APIs and microservices architectures.\n* Experience with MAM and/or CMS would be a huge plus\n* Familiarity with cloud computing platforms, such as AWS, Azure, or Google Cloud Platform.\n* Knowledge of video encoding/transcoding technologies and standards, such as MPEG-DASH and HLS, is a plus.\n* Solid understanding of software development methodologies, including Agile and Scrum.\n* Excellent problem-solving skills and a strong attention to detail.\n* Effective communication skills, with the ability to collaborate effectively in a team environment.\n\n**Job Responsibilities:**\n\n* Collaborate with stakeholders to understand requirements and translate them into technical specifications.\n* Design, develop, and implement software solutions for SDVI, with a strong emphasis on Python programming.\n* Create and maintain efficient algorithms and data structures for managing video infrastructure resources.\n* Troubleshoot and debug issues in existing software systems, providing timely resolutions and enhancements.\n* Participate in code reviews and provide constructive feedback to team members to maintain code quality and adherence to best practices.\n* Document software designs, implementation details, and troubleshooting procedures for knowledge sharing and future reference.\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-15T23:42:09+00:00",
+   "status": "new",
+   "updated_at": "2026-12-15T23:42:09+00:00",
+   "history": [
+    {
+     "at": "2026-12-15T23:42:09+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
   }
  },
  "runs": [
