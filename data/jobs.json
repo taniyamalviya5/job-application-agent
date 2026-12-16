@@ -22613,6 +22613,224 @@
     "subject": "Application for Sr Python Developer with SDVI Rally - Taniya Malviya",
     "body": "Dear Hiring Team at Highbrow Technologies,\n\nI am writing to apply for the Sr Python Developer with SDVI Rally role. I am a Senior Software Engineer, 7+ years, and my background in API, Quality, Code Quality matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
    }
+  },
+  "33ab51e34ec9": {
+   "id": "33ab51e34ec9",
+   "site": "indeed",
+   "title": "DevSecOps Engineer",
+   "company": "Bitcot Technologies pvt ltd",
+   "location": "MP, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=4b076d6258faf7ee",
+   "apply_url": "https://in.indeed.com/viewjob?jk=4b076d6258faf7ee",
+   "date_posted": "2026-12-16",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "**Senior DevSecOps Engineer**\n\nWe are seeking an experienced, hands-on Senior DevSecOps Engineer to join our Client’s Cybersecurity team and work closely with Software Engineering and DevOps. This resource will design and implement practical security automation within existing development workflows, strengthen application and AWS security, and improve how vulnerabilities are identified, tracked, and verified. The role reports to Cybersecurity and requires someone who has independently established DevSecOps capabilities, not simply operated tools in an already mature environment.\n\nIf you join our team, you will be working on meaningful engineering and security challenges with teams that value collaboration, ownership, and measurable results. You will help build sustainable security capabilities that support software delivery without introducing unnecessary friction.\n\n**Essential duties and responsibilities where you'll make the biggest impact.**\n\n* Embed and integrate automated security scanning tools, checks, and risk-based gates throughout the software development lifecycle (SDLC) to proactively identify vulnerabilities, security risks, and improvement opportunities.\n* Partner closely with Software Engineering and DevOps to ensure security controls are seamlessly incorporated into existing development and CI/CD workflows, minimizing disruption, reducing manual effort, and maintaining development velocity.\n* Independently design, implement, and maintain automated security scanning, checks, and risk-based release gates in GitHub Actions or comparable CI/CD workflows, using approved source-code, dependency, and secrets detection tools to identify actionable risks without slowing Engineering delivery.\n* Configure risk-based security checks and release gates that give developers actionable results without unnecessarily delaying delivery.\n* Integrate application, pipeline, and penetration-testing findings into Jira or equivalent Engineering workflows; coordinate triage, remediation ownership, tracking, and verification with Cybersecurity and Engineering, automating repeatable steps where practical.\n* Improve vulnerability triage, remediation ownership, tracking, and verification, including automation where practical.\n* Implement and improve Infrastructure as Code and AWS security controls, including IAM, service accounts, secrets, deployment permissions, and appropriate separation of development and production environments.\n* Coordinate with Cybersecurity and Engineering to scope, support, and track remediation of application, API, and cloud penetration testing, including validating that identified vulnerabilities are fixed.\n* Tune security tools to reduce false positives, improve actionable detection, and minimize disruption to developers.\n* Develop practical metrics that show automated security coverage, actionable findings, and remediation progress.\n\n**Qualifications and Skills You'll Bring to the Team**\n\n* At least 10 years of relevant hands-on experience in DevOps or software development, with at least 5+ years’ experience in application security engineering or DevSecOps.\n* Demonstrated experience independently designing, configuring, integrating, and deploying DevSecOps security controls into development and CI/CD workflows, including environments where those capabilities were not previously established.\n* Ability to take a security capability from requirements through implementation, testing, documentation, and operational handoff with minimal supervision.\n* Strong working knowledge of GitHub/GitHub Actions or comparable CI/CD platforms.\n* Hands-on experience implementing SAST, software composition analysis (SCA), and secrets detection.\n* Practical AWS security experience, including IAM, secrets management, and cloud configuration.\n* Ability to script and automate using Python, Bash, PowerShell, or similar languages.\n* Experience integrating security findings into developer workflows and validating remediation.\n* Working knowledge of penetration testing methodologies (e.g., OWASP Testing Guide, PTES) and the ability to interpret pentest findings and drive them to remediation.\n* Ability to troubleshoot technical implementations and collaborate effectively with Engineering and Cybersecurity.\n\n**Preferred qualifications include:**\n\n* Experience with Wiz/Wiz Code, SonarQube, Jira, or comparable platforms.\n* Experience with Terraform or other Infrastructure as Code tools and their security scanning.\n* Familiarity with container security, API security testing, and build artifact scanning.\n* Hands-on penetration testing experience (web application, API, or AWS cloud) and familiarity with tools such as Burp Suite or OWASP ZAP.\n* Knowledge of secure software supply-chain practices, including software bills of materials (SBOMs).\n* Knowledge of post-quantum cryptography (PQC) readiness requirements and cryptographic bill of materials (CBOM) discovery, inventory, or management.\n\nPay: ₹2,000,000.00 - ₹2,500,000.00 per year\n\nWork Location: In person",
+   "found_at": "2026-12-16T14:46:08+00:00",
+   "status": "new",
+   "updated_at": "2026-12-16T14:46:08+00:00",
+   "history": [
+    {
+     "at": "2026-12-16T14:46:08+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "ec533c4040f2": {
+   "id": "ec533c4040f2",
+   "site": "indeed",
+   "title": "Senior DevSecOps Engineer – AWS & Application Security",
+   "company": "BitCot Technologies",
+   "location": "MP, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=37e8f6b337b2e830",
+   "apply_url": "https://in.indeed.com/viewjob?jk=37e8f6b337b2e830",
+   "date_posted": "2026-12-14",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "**Senior DevSecOps Engineer – AWS & Application Security**\n\n**Location:** Indore, Madhya Pradesh / Chennai, Tamil Nadu  \n**Work Arrangement:** On-site  \n**Client:** US-based Organization\n\n**About the Role:**\n\nWe are looking for an experienced Senior DevSecOps Engineer to support a US-based client's Cybersecurity team. The role focuses on strengthening application and cloud security by embedding automated security controls, scanning tools, and risk-based security gates throughout the Software Development Life Cycle (SDLC).\n\nThe ideal candidate must have hands-on experience independently establishing, implementing, and improving DevSecOps practices—not just operating existing security tools.\n\n**Key Responsibilities:**\n\n* Design, implement, and continuously improve DevSecOps practices across the SDLC.\n* Integrate automated security scanning tools and security checks into CI/CD pipelines.\n* Establish risk-based security gates and automated controls.\n* Collaborate with Software Engineering and DevOps teams to embed security into development and deployment workflows.\n* Strengthen application security and AWS cloud security.\n* Improve vulnerability identification, prioritization, tracking, remediation, and verification.\n* Identify security gaps and independently implement appropriate solutions.\n* Drive continuous improvement in security automation and the organization's overall security posture.\n\n**Required Technical Skills:**\n\n* Strong hands-on experience in DevSecOps, Application Security, and/or Cloud Security.\n* Experience integrating SAST, DAST, and SCA tools into CI/CD pipelines.\n* Strong understanding of AWS security and cloud infrastructure.\n* Practical experience with Jenkins, GitHub Actions, GitLab CI/CD, or similar tools.\n* Knowledge of vulnerability management and risk-based security controls.\n* Experience with container security and Infrastructure as Code security.\n* Proven ability to independently establish or significantly improve DevSecOps capabilities.\n\n**Preferred Tools:**\n\nSonarQube, Snyk, Checkmarx, Veracode, Semgrep, OWASP ZAP, Trivy, Terraform, Checkov, and similar tools.\n\n**Additional Requirements:**\n\n* Excellent verbal and written English communication.\n* Comfortable collaborating directly with a US-based client and technical stakeholders.\n* Willingness to work with reasonable overlap with US business hours.\n* Must be available to work on-site from our Indore or Chennai office.\n\nPay: ₹2,000,000.00 - ₹2,500,000.00 per year\n\nBenefits:\n\n* Health insurance\n* Provident Fund\n\nWork Location: In person",
+   "found_at": "2026-12-16T14:46:08+00:00",
+   "status": "new",
+   "updated_at": "2026-12-16T14:46:08+00:00",
+   "history": [
+    {
+     "at": "2026-12-16T14:46:08+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "2d1049aef4e0": {
+   "id": "2d1049aef4e0",
+   "site": "indeed",
+   "title": "Senior Full Stack Engineer",
+   "company": "Mobillor",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=67ced483959fdbaf",
+   "apply_url": "https://in.indeed.com/viewjob?jk=67ced483959fdbaf",
+   "date_posted": "2026-12-16",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "Senior Full Stack Engineer – Java, React Native & AI\n\n**Location:** Remote (India)  \n**Experience:** 5–8 Years\n\nJob Overview\n\nWe are looking for an experienced Senior Full Stack Engineer with strong expertise in Java, React Native, TypeScript and AWS to join a digital banking technology team.\n\nThe ideal candidate should have hands-on experience developing scalable backend services using Java and building cross-platform mobile applications using React Native. The candidate will work on modern digital banking solutions, contribute to application architecture and leverage AI-assisted development tools to improve engineering productivity and software quality.\n\nKey Responsibilities\n\n* Design, develop and maintain scalable backend applications using Java and related technologies.\n* Build and enhance cross-platform mobile applications using React Native and TypeScript.\n* Develop and integrate RESTful APIs for seamless communication between mobile applications and backend services.\n* Work with PostgreSQL and Amazon Aurora for database design, development and optimization.\n* Contribute to designing and maintaining applications using Modular Monolith architecture.\n* Apply Domain-Driven Design (DDD) principles to build maintainable and scalable software.\n* Utilize AWS services for application development, deployment and cloud infrastructure.\n* Leverage AI-assisted development tools to accelerate coding, debugging, testing and documentation.\n* Work with tools such as Claude Code and Cursor for AI-assisted and agentic development.\n* Collaborate with product managers, designers and engineering teams to deliver high-quality software.\n* Participate in code reviews, technical discussions and architecture decision-making.\n* Maintain application performance, security, reliability and scalability.\n\nMandatory Technical Skills\n\n* Strong hands-on experience in Java.\n* Practical experience with React Native mobile application development.\n* Proficiency in TypeScript.\n* Experience working with AWS cloud services.\n* Hands-on experience with PostgreSQL.\n* Understanding or experience of Modular Monolith architecture.\n* Experience using AI-assisted development tools in software engineering workflows.\n\nGood to Have Skills\n\n* Amazon Aurora.\n* Domain-Driven Design (DDD).\n* Figma and Figma Code Connect.\n* Agentic coding tools such as Claude Code and Cursor.\n* Docker and containerization.\n* REST API development and integration.\n* Architecture Decision Records (ADRs).\n\nDomain Experience\n\n* Experience in Banking, Digital Banking or FinTech applications is preferred.\n* Understanding of financial products, digital transactions and secure application development will be an advantage.\n\nExperience Requirements\n\n* 5–8 years of relevant professional software development experience.\n* Strong backend and mobile application development experience.\n* Ability to independently own development tasks and contribute to technical architecture decisions.\n* Strong problem-solving, communication and collaboration skills.\n\n**Important:** Candidates must have hands-on experience in both Java backend development and React Native mobile application development.\n\nPay: ₹700,000.00 - ₹1,500,000.00 per year\n\nWork Location: Remote",
+   "found_at": "2026-12-16T14:46:08+00:00",
+   "status": "new",
+   "updated_at": "2026-12-16T14:46:08+00:00",
+   "history": [
+    {
+     "at": "2026-12-16T14:46:08+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "0f89230ee1d5": {
+   "id": "0f89230ee1d5",
+   "site": "indeed",
+   "title": "Delivery Manager – Java, C & AI-Driven SDLC",
+   "company": "Tech Next",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=0cfd502f6e4f325b",
+   "apply_url": "https://in.indeed.com/viewjob?jk=0cfd502f6e4f325b",
+   "date_posted": "2026-12-16",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "**Job Title: Delivery Manager – Java, C & AI-Driven SDLC**\n\n**Work Location:** Remote  \n**Experience:** 12+ Years  \n**Role:** Delivery Management | Engineering Leadership | AI-Enabled Software Development\n\n**Job Summary**\n\nWe are looking for an experienced **Delivery Manager** to lead and mentor a high-performing engineering team specializing in Java, C, Bash Scripting, and MySQL. The ideal candidate will have strong technical expertise, proven delivery management experience, and the ability to manage large engineering teams across multiple projects and global locations.\n\nThe role requires a strong understanding of AI-driven software development practices, particularly using **Claude**, to improve productivity and efficiency across the Software Development Life Cycle (SDLC).\n\n**Key Responsibilities**\n\n* Lead, mentor, and develop engineering teams, ensuring high standards of code quality, productivity, and delivery.\n* Manage teams of 20+ engineers across multiple projects and engagements.\n* Oversee end-to-end software delivery, from requirements gathering and planning to development, deployment, and support.\n* Ensure projects are delivered on time, within budget, and in alignment with business objectives.\n* Drive engineering excellence and best practices across Java, C, Bash Scripting, and MySQL environments.\n* Guide technical architecture and design, including microservices, distributed systems, and cloud-based solutions.\n* Promote AI-driven SDLC practices using tools such as Claude to improve development, testing, documentation, and code review processes.\n* Collaborate with global business and technology stakeholders across India, New Zealand, the US, and other regions.\n* Manage project priorities, resource allocation, risks, dependencies, and escalations.\n* Act as the primary point of contact for clients and senior stakeholders.\n* Build strong client relationships and identify opportunities for account growth and expanded engagements.\n* Drive Agile practices, continuous improvement, and a culture of accountability and ownership.\n* Support recruitment, performance management, career development, and team growth.\n\n**Required Skills & Qualifications**\n\n* 12+ years of hands-on software development experience.\n* Strong technical background in **Java and C programming**.\n* Experience with Bash Scripting and MySQL.\n* Proven experience in Delivery Management, Engineering Management, or Technical Leadership.\n* Experience managing large engineering teams of 20+ members across multiple engagements.\n* Strong understanding of AI practices in SDLC, particularly Claude and AI-assisted engineering workflows.\n* Good knowledge of software architecture, microservices, distributed systems, and cloud computing.\n* Experience delivering large-scale and complex software development projects.\n* Strong understanding of Agile methodologies and project delivery practices.\n* Excellent stakeholder management, client communication, and escalation-handling skills.\n* Experience managing globally distributed teams across multiple time zones.\n* Strong people management, mentoring, recruitment, and team development capabilities.\n\n**Preferred Candidate Profile**\n\n* Experience working with large enterprise clients.\n* Ability to balance technical decision-making with delivery and business priorities.\n* Proven ability to improve engineering productivity through AI adoption and process optimization.\n* Strong ownership, problem-solving, and decision-making skills.\n\nPay: ₹100,000.00 - ₹150,000.00 per month\n\nExperience:\n\n* Software development: 10 years (Required)\n\nWork Location: Remote",
+   "found_at": "2026-12-16T14:46:08+00:00",
+   "status": "new",
+   "updated_at": "2026-12-16T14:46:08+00:00",
+   "history": [
+    {
+     "at": "2026-12-16T14:46:08+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "f897a15b40c6": {
+   "id": "f897a15b40c6",
+   "site": "indeed",
+   "title": "Technical Delivery Manager – Java, C & AI-Driven SDLC",
+   "company": "Kasmoprav",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=2502e9d349288473",
+   "apply_url": "https://in.indeed.com/viewjob?jk=2502e9d349288473",
+   "date_posted": "2026-12-16",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "**Technical Delivery Manager – Java, C & AI-Driven SDLC**\n\n**Experience:** 12+ Years  \n**Location:** Remote  \n**Shift Timing:** 7:00 AM onwards  \n**Key Skills:** Delivery Management, AI, Java, C, Bash Scripting, MySQL, Team Mentoring\n\nJob Overview\n\nWe are looking for an experienced Delivery Manager with a strong technical background in software development, engineering team management, and end-to-end project delivery. The ideal candidate should have experience managing large engineering teams, implementing AI-driven SDLC practices, and collaborating with global business and technology stakeholders.\n\nMandatory Skills\n\n* 12+ years of experience in software development and technical delivery.\n* Strong technical expertise in Java, C, Bash Scripting, and MySQL.\n* Experience delivering applications across Windows and Web platforms.\n* Strong understanding of AI-driven SDLC practices, particularly Claude AI.\n* Experience managing and mentoring teams of 20+ engineers.\n* Strong knowledge of software architecture, microservices, distributed systems, and cloud computing.\n* Experience in Agile methodologies and end-to-end project delivery.\n* Strong expertise in stakeholder management, risk management, and escalation handling.\n* Experience managing global teams across India, New Zealand, and US time zones.\n* Excellent communication, leadership, and people management skills.\n\nKey Responsibilities\n\n* Lead, mentor, and grow high-performing engineering teams.\n* Manage end-to-end project delivery, ensuring quality, timelines, and budget compliance.\n* Drive AI adoption across the software development lifecycle.\n* Guide technical architecture, solution design, and engineering best practices.\n* Manage multiple projects and cross-functional engineering teams.\n* Provide technical guidance and support for critical issues.\n* Collaborate with senior leadership, clients, and global stakeholders.\n* Manage project risks, dependencies, and client escalations.\n* Drive engineering productivity, innovation, and continuous improvement.\n* Support recruitment, performance management, team development, and account growth.\n\nPay: ₹130,000.00 - ₹140,000.00 per month\n\nWork Location: Remote",
+   "found_at": "2026-12-16T14:46:08+00:00",
+   "status": "new",
+   "updated_at": "2026-12-16T14:46:08+00:00",
+   "history": [
+    {
+     "at": "2026-12-16T14:46:08+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "ab4b871b8f23": {
+   "id": "ab4b871b8f23",
+   "site": "indeed",
+   "title": "Looking for .net Developer",
+   "company": "KiwiTech India Pvt. India",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=90c2fabe46a16a1b",
+   "apply_url": "https://in.indeed.com/viewjob?jk=90c2fabe46a16a1b",
+   "date_posted": "2026-12-15",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "**Role Summary**We are looking for a motivated **.NET Developer (1–3 years of experience)** to join our engineering team. In this role, you will develop, test, and maintain web applications and backend APIs using Microsoft .NET technologies. This is an ideal opportunity for a developer with solid foundational skills who wants to build scalable software in a collaborative, fast-paced environment.**Key Responsibilities**\n\n* Develop, test, and maintain clean, efficient code using **C#**, **.NET Core / .NET 6+**, and **ASP.NET Core**.\n* Build and consume **RESTful Web APIs** to integrate backend services with frontend applications.\n* Write and optimize SQL queries, stored procedures, and database schemas in **MS SQL Server** using **Entity Framework Core / ADO.NET**.\n* Debug, troubleshoot, and resolve application issues, bugs, and performance bottlenecks.\n* Participate actively in code reviews, daily stand-ups, and sprint planning sessions.\n* Collaborate with senior developers, QA engineers, and product teams to deliver features on time.\n* Maintain version control using **Git** and follow standard coding and security best practices.\n\n**Required Skills & Qualifications**\n\n* **Education:** B.Tech / B.E. / MCA / B.Sc. (IT/CS) or a related technical degree.\n* **Experience:** 1 to 3 years of hands-on software development experience in the .NET ecosystem.\n* **Backend Stack:** Strong understanding of **C#**, **OOP concepts**, **.NET Core**, and **ASP.NET MVC / Web API**.\n* **Database:** Practical experience with **SQL Server** and **Entity Framework Core**.\n* **Frontend Fundamentals:** Basic working knowledge of **HTML5, CSS3, JavaScript**, and **jQuery** (familiarity with Angular or React is an advantage).\n* **Tools:** Hands-on experience with **Visual Studio**, **Git**, and **Postman** for API testing.\n* Good problem-solving abilities, eagerness to learn, and clear communication skills.\n\n**Good to Have (Bonus Skills)**\n\n* Exposure to cloud platforms such as **Microsoft Azure** or **AWS**.\n* Basic understanding of unit testing (**xUnit / NUnit**) and CI/CD pipelines.\n* Familiarity with Agile/Scrum development methodologies.\n\n**Perks & Benefits**\n\n* Competitive salary package aligned with industry standards\n* Mentorship from senior engineers and clear career growth paths\n\nPay: ₹400,000.00 - ₹700,000.00 per year\n\nBenefits:\n\n* Work from home\n\nWork Location: Remote",
+   "found_at": "2026-12-16T14:46:08+00:00",
+   "status": "new",
+   "updated_at": "2026-12-16T14:46:08+00:00",
+   "history": [
+    {
+     "at": "2026-12-16T14:46:08+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "3a065f15410a": {
+   "id": "3a065f15410a",
+   "site": "indeed",
+   "title": "Full Stack Developer",
+   "company": "WEINTERN PRIVATE LIMITED",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=2a4bcfd274d68f97",
+   "apply_url": "https://in.indeed.com/viewjob?jk=2a4bcfd274d68f97",
+   "date_posted": "2026-12-16",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "Full Stack Web Developer Intern\n\n**Company:** WeIntern Private Limited  \n**Location:** Kharadi, Pune  \n**Job Type:** Work From Home\n\nJob Description\n\nWeIntern Private Limited is looking for enthusiastic Full Stack Web Developer Interns interested in building modern websites and web applications.\n\nCandidates will get an opportunity to work on practical assignments and real-world projects while developing their frontend and backend development skills.\n\nKey Responsibilities\n\n* Develop responsive websites and web applications.\n* Work on frontend and backend development.\n* Build and integrate REST APIs.\n* Work with databases and server-side technologies.\n* Test applications and fix bugs.\n* Collaborate with the development team.\n\nRequired Skills\n\n* Knowledge of HTML, CSS, and JavaScript.\n* Basic understanding of React.js.\n* Knowledge of Node.js and Express.js is preferred.\n* Basic understanding of MongoDB or MySQL.\n* Familiarity with Git and GitHub.\n* Good problem-solving skills.\n\nEligibility\n\n* B.Tech / B.E. students\n* Diploma students\n* BCA / MCA students\n* Computer Science and IT students\n* Freshers are welcome to apply.\n\nInternship Details\n\n* Duration: 3–6 Months\n* Location: Kharadi, Pune\n* Work Mode: Work From Home\n\n**Interested candidates can apply through Indeed.**\n\nPay: ₹10,000.00 - ₹20,000.00 per month\n\nWork Location: Remote",
+   "found_at": "2026-12-16T14:46:08+00:00",
+   "status": "new",
+   "updated_at": "2026-12-16T14:46:08+00:00",
+   "history": [
+    {
+     "at": "2026-12-16T14:46:08+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "d71d62343fc3": {
+   "id": "d71d62343fc3",
+   "site": "indeed",
+   "title": "Full Stack Developer",
+   "company": "Ruvox Technologies Private Limited",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=f7e1bd3f7a21e72a",
+   "apply_url": "https://in.indeed.com/viewjob?jk=f7e1bd3f7a21e72a",
+   "date_posted": "2026-12-15",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "**Full Stack Mobile App Developer (React Native + Node.js)**\n\n**Company:** DatePe (Ruvox Technologies Private Limited)  \n**Experience:** 1–5 Years  \n**Employment Type:** Full-time  \n**Work Location:** Remote  \n**Salary:** As per experience and technical skills\n\nAbout DatePe\n\nDatePe is a modern dating and relationship platform focused on helping people build meaningful connections. We are developing an AI-powered dating experience that goes beyond traditional matchmaking, with features such as AI-driven dating assistance, smart reply suggestions and personalized relationship guidance through our AI companion, Wini.\n\nWe are looking for a passionate Full Stack Mobile App Developer who can contribute to building, improving and scaling our mobile application and backend infrastructure.\n\nJob Overview\n\nWe are looking for a developer with strong hands-on experience in **React Native** and working knowledge of **Node.js**.\n\nYou will primarily work on developing and maintaining our Android and iOS applications, while also contributing to backend APIs, database integrations and AI-powered product features.\n\nThe ideal candidate should be comfortable taking ownership of features from development to deployment and be enthusiastic about working on a growing consumer technology product.\n\nKey Responsibilities\n\n* Develop, maintain and improve cross-platform mobile applications using React Native.\n* Build responsive, user-friendly and high-performance mobile interfaces.\n* Develop, integrate and maintain backend APIs using Node.js and Express.js.\n* Work with databases such as MongoDB and manage efficient data operations.\n* Integrate third-party services, APIs and authentication systems.\n* Collaborate on developing AI-powered features using APIs and AI models.\n* Work on real-time functionalities such as chat, notifications and messaging.\n* Identify and resolve performance issues, bugs and application crashes.\n* Write clean, reusable and maintainable code.\n* Participate in technical discussions, feature planning and product improvements.\n* Assist with app builds, testing, deployment and production maintenance.\n\nRequired Technical Skills\n\n**Primary Skills**\n\n* Strong hands-on experience with React Native.\n* Good understanding of JavaScript and TypeScript.\n* Experience with React Hooks, component architecture and state management.\n* Understanding of mobile app development for Android and iOS.\n* Experience integrating REST APIs into mobile applications.\n\n**Secondary Skills**\n\n* Working knowledge of Node.js and Express.js.\n* Understanding of backend API development and database integration.\n* Experience with MongoDB or other databases.\n* Understanding of authentication, authorisation and API security.\n* Familiarity with Git and version control.\n\nAI Experience – Preferred\n\n* Experience integrating AI APIs such as OpenAI, Gemini or similar services will be an advantage.\n* Understanding of LLM-based applications, prompt engineering and AI-powered features is desirable.\n* Candidates without professional AI experience but with a strong interest in learning and building AI-driven products are encouraged to apply.\n\nGood to Have\n\n* Experience with Firebase, push notifications and real-time communication.\n* Familiarity with cloud platforms and backend deployment.\n* Experience publishing applications on Google Play Store or Apple App Store.\n* Experience working on consumer-facing applications such as social networking, chat or dating platforms.\n* Familiarity with AI coding assistants such as Cursor, Claude Code or GitHub Copilot.\n\nWho Should Apply?\n\n* Developers with 1–5 years of relevant experience.\n* Candidates who are strong in React Native and willing to work across the backend.\n* Developers who enjoy solving practical product and engineering problems.\n* Candidates who can take ownership of features and work independently.\n* Developers interested in building modern applications with AI integration.\n\nWhy Join DatePe?\n\n* Work on a live consumer-facing mobile application.\n* Get hands-on experience building AI-powered product features.\n* Opportunity to contribute to product architecture and technical decisions.\n* Work in a fast-moving startup environment with direct product ownership.\n* Opportunity to grow across mobile development, backend engineering and AI integration.\n\nHow to Apply\n\nInterested candidates can apply through Indeed with their updated resume and fill in this form:***https://forms.gle/b9bUMMKCGEDnLia38***\n\n**We are looking for developers who want to build products, solve real problems and grow with the technology.**\n\nPay: Up to ₹620,000.00 per year\n\nBenefits:\n\n* Flexible schedule\n* Work from home\n\nWork Location: Remote",
+   "found_at": "2026-12-16T14:46:08+00:00",
+   "status": "new",
+   "updated_at": "2026-12-16T14:46:08+00:00",
+   "history": [
+    {
+     "at": "2026-12-16T14:46:08+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "c268cf5c15be": {
+   "id": "c268cf5c15be",
+   "site": "indeed",
+   "title": "Full Stack Developer",
+   "company": "HarEvent LLP",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=9443f44b2f761ae7",
+   "apply_url": "https://in.indeed.com/viewjob?jk=9443f44b2f761ae7",
+   "date_posted": "2026-12-15",
+   "experience": "",
+   "skills": "",
+   "emails": [
+    "harevent2020@gmail.com"
+   ],
+   "description": "**WE ARE HIRING – FULL STACK WEB DEVELOPER INTERN!**\n\n**Company:** Harevent LLP  \n**Position:** Full Stack Web Developer Intern  \n**Duration:** 3 Months  \n**Work Mode:** Remote  \n**Office Timing:** 10:00 AM – 6:00 PM  \n**Working Days:** Monday to Saturday\n\n**About the Role**\n\nHarevent LLP is looking for a passionate Full Stack Web Developer Intern with knowledge of complete website development. The selected intern will work on developing and maintaining the official Harevent website, handling both frontend and backend tasks.\n\n**Required Skills**\n\n* HTML, CSS, and JavaScript\n* React.js or similar frontend frameworks\n* Backend development using Node.js, PHP, or similar technologies\n* Database management using MySQL or MongoDB\n* API integration, hosting, and website deployment\n* Ability to develop, test, and maintain a complete website\n\n**Responsibilities**\n\n* Develop and manage the Harevent website.\n* Handle frontend and backend functionality.\n* Ensure responsive design and smooth performance.\n* Manage databases, APIs, and website deployment.\n* Identify and fix bugs and technical issues.\n\n**Who Can Apply?**\n\nCandidates who have a good understanding of full-stack development and can independently work on complete website development projects.\n\n**Internship Details**\n\n* Duration: 3 months\n* Remote work opportunity\n* Certificate upon successful completion\n* Excellent Performance Award for outstanding interns\n\n**How to Apply?**\n\nSend your resume and portfolio/GitHub profile to **Harevent2020@gmail.com**.  \nJoin Harevent LLP and gain practical experience by working on a real-world website project!\n\nBenefits:\n\n* Work from home\n\nWork Location: Remote\n\nBenefits:\n\n* Work from home\n\nWork Location: Remote",
+   "found_at": "2026-12-16T14:46:08+00:00",
+   "status": "new",
+   "updated_at": "2026-12-16T14:46:08+00:00",
+   "history": [
+    {
+     "at": "2026-12-16T14:46:08+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
   }
  },
  "runs": [
