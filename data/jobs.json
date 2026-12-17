@@ -22984,6 +22984,346 @@
     "subject": "Application for Full Stack Developer - Taniya Malviya",
     "body": "Dear Hiring Team at HarEvent LLP,\n\nI am writing to apply for the Full Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in api, apis, backend matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
    }
+  },
+  "b98fe979ebaa": {
+   "id": "b98fe979ebaa",
+   "site": "naukri",
+   "title": "Software Engineer(IPF+Java)",
+   "company": "Solugenix",
+   "location": "Indore, Hyderabad, Bengaluru, India",
+   "job_url": "https://www.naukri.com/job-listings-software-engineer-ipf-java-solugenix-indore-hyderabad-bengaluru-5-to-10-years-171226025470",
+   "apply_url": "https://www.naukri.com/job-listings-software-engineer-ipf-java-solugenix-indore-hyderabad-bengaluru-5-to-10-years-171226025470",
+   "date_posted": "2026-12-17",
+   "experience": "5-10 Yrs",
+   "skills": "Java, Framework, Software, Icon, Kafka, Software engineering, Payments",
+   "emails": [],
+   "description": "**Job Title: Software Engineer(IPF+Java)**  \n**Location: Hyderabad/Indore/Bangalore**  \n**Exp: 5+ Years**  \n**Position: Full-time**  \n**Work Mode: Hybrid (3 days a week from the office)**  \n**Shift Timings: 11:30AM - 8:30 PM IST**\n\n**Job Description (Job Summary/Roles & Responsibilities):**\n\nWe are seeking an experienced **Software Engineer** with strong expertise in **ICON Payments Framework (IPF)**, **Java**, **Spring Boot**, **Kafka**, and **MongoDB/Oracle** to join our payments technology team. The ideal candidate will have hands-on experience building, enhancing, and supporting high-volume payment processing applications, integrating payment networks, and delivering scalable, resilient microservices in an enterprise environment.\n\n  \n\n**Key Responsibilities**\n\n* Design, develop, and maintain payment processing applications using **ICON Payments Framework (IPF)**.\n* Develop and enhance backend services using **Java 8/11/17** and **Spring Boot**.\n* Build scalable and event-driven microservices leveraging **Apache Kafka** for real-time transaction processing.\n* Design, develop, and optimize APIs and integrations with internal and external payment systems.\n* Work with **MongoDB** and **Oracle** databases for transactional and analytical workloads.\n* Participate in application architecture discussions, solution design, and code reviews.\n* Troubleshoot production issues, perform root cause analysis, and implement permanent fixes.\n* Ensure applications meet performance, scalability, security, and compliance requirements.\n* Collaborate with business stakeholders, architects, QA teams, and DevOps engineers throughout the software development lifecycle.\n* Develop automated unit, integration, and performance tests.\n* Support CI/CD pipelines and deployment automation processes.\n\n  \n\n**Required Qualifications**\n\n* Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field.\n* **5+ years of software development experience** in enterprise applications.\n* **3+ years of hands-on experience with ICON Payments Framework (IPF).**\n* Strong programming experience in **Java** and **Spring Boot**.\n* Experience implementing **microservices architecture** and RESTful APIs.\n* Hands-on experience with **Apache Kafka** for event streaming and messaging.\n* Experience working with **MongoDB** and/or **Oracle Database**.\n* Strong understanding of object-oriented design principles and design patterns.\n* Experience with source control tools such as **Git**.\n* Familiarity with Agile/Scrum development methodologies.\n* Excellent problem-solving and analytical skills.\n\n**Preferred Qualifications**\n\n* Experience with payment processing platforms, card payments, ACH, wire transfers, or digital payments.\n* Knowledge of payment industry standards such as **ISO 8583**, **ISO 20022**, EMV, and PCI-DSS.\n* Experience with containerization technologies such as **Docker** and orchestration platforms like **Kubernetes/OpenShift**.\n* Experience with cloud platforms such as **Azure**, **AWS**, or **Google Cloud Platform**.\n* Knowledge of CI/CD tools such as **Jenkins**, **GitHub Actions**, or **Azure DevOps**.\n* Exposure to monitoring and observability tools such as **Splunk**, **Dynatrace**, or **AppDynamics**.\n\n**Nice-to-Have Domain Experience**\n\n* Banking and Financial Services\n* Merchant Acquiring\n* Credit/Debit Card Processing\n* Real-Time Payments (RTP)\n* ACH Processing\n* Payment Gateway Integrations\n\nThis role is ideal for a payment technology engineer who has successfully delivered enterprise-scale payment solutions using **IPF and modern Java microservices architecture** while working in high-volume transaction processing environments.\n\n  \n\n**Must-Have & Desired Skills:**\n\nICON Payments Framework (IPF) Expert  \nJava Expert  \nSpring Boot Expert  \nApache Kafka Advanced  \nMongoDB Advanced  \nOracle Database Advanced  \nREST APIs Advanced  \nMicroservices Advanced  \nGit Intermediate  \nCI/CD Intermediate  \nDocker/Kubernetes Preferred",
+   "found_at": "2026-12-17T10:22:24+00:00",
+   "status": "new",
+   "updated_at": "2026-12-17T10:22:24+00:00",
+   "history": [
+    {
+     "at": "2026-12-17T10:22:24+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "a644de8d0689": {
+   "id": "a644de8d0689",
+   "site": "indeed",
+   "title": "Senior Data Engineer",
+   "company": "Capticks",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=8ce1df75e3418399",
+   "apply_url": "https://in.indeed.com/viewjob?jk=8ce1df75e3418399",
+   "date_posted": "2026-12-17",
+   "experience": "",
+   "skills": "",
+   "emails": [
+    "hello@capticks.com"
+   ],
+   "description": "**Senior Data Engineer – End-to-End Data Engineering & Cloud Platforms**\n\n**Company:** Capticks  \n**Job Title:** Data Engineer  \n**Experience:** 4–6 Years  \n**Employment Type:** Contract  \n**Engagement Type:** Bench / Project-Based Deployment  \n**Salary:** ₹50,000 – ₹1,00,000 per month  \n**Education:** Bachelor's Degree in Computer Science / Information Technology or related engineering discipline  \n**Company Website:** https://www.capticks.com/\n\nAbout Capticks\n\nCapticks is an AI-first software engineering company specialising in intelligent products, scalable backend systems, data engineering, and cloud-native solutions.\n\nWe work with startups and enterprise organisations to design, build, deploy, and maintain production-grade software systems. Our engineering teams take ownership of projects from initial architecture and development through deployment and ongoing optimisation.\n\nWe are looking for an experienced **Data Engineer** who can independently own end-to-end data engineering projects and build scalable, reliable, and production-ready data platforms.\n\nRole Overview\n\nWe are seeking a dedicated, technically strong, and project-oriented Data Engineer with 4–6 years of hands-on experience in designing, developing, and managing modern data engineering solutions.\n\nThe ideal candidate should have strong expertise in data pipelines, distributed data processing, streaming technologies, cloud infrastructure, and deployment practices.\n\nThis is not just a pipeline development role. The candidate should be capable of understanding project requirements, defining technical architecture, selecting appropriate technologies, implementing solutions, managing deployments, and ensuring production reliability.\n\n**End-to-end project ownership, independent execution, and strong engineering fundamentals are essential.**\n\nKey Responsibilities1. Data Engineering & Pipeline Development\n\n* Design, develop, and maintain scalable ETL/ELT pipelines.\n* Build batch and real-time data processing systems.\n* Work with large-scale structured and unstructured datasets.\n* Develop data ingestion, transformation, validation, and orchestration workflows.\n* Implement data quality checks, monitoring, and error-handling mechanisms.\n* Optimise data pipelines for performance, scalability, and cost efficiency.\n\n2. Big Data & Distributed Processing\n\n* Work with Apache Spark and PySpark for distributed data processing.\n* Develop real-time streaming applications using Apache Kafka.\n* Design event-driven data architectures.\n* Work with distributed computing and data processing frameworks.\n* Understand data partitioning, parallel processing, and fault tolerance.\n\n3. Data Warehousing & Database Management\n\n* Design and maintain modern data warehouse architectures.\n* Work with PostgreSQL, MySQL, and other relational databases.\n* Have practical experience with Snowflake, BigQuery, Amazon Redshift, or similar platforms.\n* Implement database optimisation, indexing, and query performance improvements.\n* Design efficient data models and storage architectures.\n\n4. Cloud Infrastructure & Deployment\n\n* Deploy and manage data engineering applications on AWS, Azure, or Google Cloud Platform.\n* Containerise applications using Docker.\n* Work with Kubernetes for container orchestration and application deployment.\n* Configure and maintain CI/CD pipelines.\n* Understand cloud storage, compute services, networking, and access management.\n* Implement application monitoring, logging, and production troubleshooting.\n* Work with infrastructure automation tools such as Terraform.\n\n5. Workflow Orchestration & Automation\n\n* Develop and manage workflows using Apache Airflow or similar orchestration tools.\n* Schedule, monitor, and troubleshoot data pipelines.\n* Implement automated retries, failure handling, and pipeline dependencies.\n* Ensure data availability, consistency, and reliability.\n\n6. End-to-End Project Ownership\n\n* Independently understand project requirements and translate them into technical solutions.\n* Design system architecture and select appropriate technologies.\n* Take complete ownership of assigned projects from development to production deployment.\n* Coordinate with backend, DevOps, cloud, and other engineering teams.\n* Identify technical challenges and proactively implement solutions.\n* Maintain technical documentation and deployment procedures.\n* Ensure timely delivery with minimal supervision.\n\nRequired Technical Skills\n\n**Programming & Data Processing**\n\n* Python\n* SQL\n* PySpark\n* Apache Spark\n\n**Data Engineering**\n\n* ETL / ELT\n* Apache Airflow\n* Apache Kafka\n* Data Warehousing\n* Batch and Stream Processing\n* Data Modelling\n\n**Databases & Data Platforms**\n\n* PostgreSQL / MySQL\n* Snowflake / BigQuery / Redshift\n* Data Lakes and Cloud Storage\n\n**DevOps & Infrastructure**\n\n* Docker\n* Kubernetes\n* CI/CD\n* Git / GitHub\n* Linux\n* Terraform or similar Infrastructure as Code tools\n\n**Cloud Platforms**\n\n* AWS, Microsoft Azure, or Google Cloud Platform\n* Cloud deployment and infrastructure management\n* Production monitoring and logging\n\nPreferred Qualifications\n\n* Bachelor's degree in Computer Science, Information Technology, or a related engineering discipline.\n* 4–6 years of relevant professional experience in Data Engineering.\n* Hands-on experience deploying and managing production-grade data pipelines.\n* Experience working with distributed data processing and streaming architectures.\n* Understanding of microservices, APIs, and event-driven architecture.\n* Experience with cloud-native data platforms.\n* Strong debugging, analytical, and problem-solving abilities.\n\nIdeal Candidate Profile\n\nWe are particularly interested in candidates who:\n\n* Have independently delivered at least one or two end-to-end data engineering projects.\n* Can take ownership without requiring continuous technical supervision.\n* Understand the complete software delivery lifecycle.\n* Are comfortable working across data engineering, cloud infrastructure, and deployment.\n* Are dedicated, accountable, and focused on project delivery.\n* Can make sound technical decisions and recommend the right technology for a given problem.\n* Are comfortable working in a fast-paced engineering environment.\n\n**Important:** We are looking for practical implementation experience, not just theoretical knowledge or certifications.\n\nCompensation & Engagement\n\n* Monthly Compensation: ₹50,000 – ₹1,00,000, depending on experience and technical proficiency.\n* Employment Type: Contract.\n* Engagement Model: Bench / Project-Based Deployment.\n* Candidates will be considered for allocation to client projects based on technical requirements and project availability.\n\nHow to Apply\n\nInterested candidates can apply directly through Indeed or share their updated resume at:\n\n**Email:** hello@capticks.com\n\nPlease include the following information in your application:\n\n* Total Experience\n* Relevant Data Engineering Experience\n* Current Location\n* Key Technical Skills\n* Cloud Platform Experience\n* Current / Expected Compensation\n* Notice Period / Availability\n\n**Join Capticks and take ownership of building scalable, production-ready data platforms.**\n\nPay: ₹50,000.00 - ₹100,000.00 per month\n\nWork Location: Remote",
+   "found_at": "2026-12-17T10:22:24+00:00",
+   "status": "new",
+   "updated_at": "2026-12-17T10:22:24+00:00",
+   "history": [
+    {
+     "at": "2026-12-17T10:22:24+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "ca5121148847": {
+   "id": "ca5121148847",
+   "site": "indeed",
+   "title": "Senior C# / .NET Engineer",
+   "company": "Kasmoprav",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=a5bb209a8c83d94c",
+   "apply_url": "https://in.indeed.com/viewjob?jk=a5bb209a8c83d94c",
+   "date_posted": "2026-12-17",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "**Job Title:** Senior C# / .NET Engineer\n\n**Job Type:** Contract (2 years), Remote\n\n**Experience:** 8+ years\n\n**About the Role**\n\nWe are looking for a Senior C# / .NET Engineer to design, build, and modernize backend services and APIs on a remote, two-year contract. You will work across the full lifecycle, from API design and production debugging to cloud deployment and legacy modernization, and you will be expected to use AI tools with sound judgment.\n\n**Key Responsibilities**\n\n* Design and build high-quality C# and .NET services, with strong attention to clean architecture and maintainability.\n* Design, document, and maintain REST and gRPC APIs, using OpenAPI/Swagger for specifications.\n* Diagnose and resolve production issues, using profiling and diagnostic tools to find root causes.\n* Lead or support the modernization of legacy systems, such as moving .NET Framework applications to modern .NET, replacing WCF with gRPC or REST, and migrating on-premises workloads to the cloud.\n* Build, deploy, and operate services on Linux and Windows, using Docker, Kubernetes, and a major cloud platform.\n* Write automated tests using xUnit or NUnit, and use Testcontainers for integration testing.\n* Use AI coding tools to accelerate delivery, and review their output critically before it reaches production.\n\n**Required Skills and Experience**\n\n* 8+ years of professional software development experience, with at least several years in C# and .NET.\n* Deep working knowledge of modern .NET (.NET 6 and later) and ASP.NET Core.\n* Proven experience designing and consuming REST APIs. Experience with gRPC and OpenAPI is a strong plus.\n* Experience troubleshooting production systems and performance issues.\n* Experience with legacy modernization, including .NET Framework to modern .NET migration.\n* Hands-on experience with Docker and cloud platforms (Azure, AWS, or GCP). Kubernetes experience is preferred.\n* Experience writing unit and integration tests using xUnit, NUnit, or Testcontainers.\n* Working familiarity with AI coding tools (such as GitHub Copilot or Claude Code) and sound judgment about when to rely on them.\n\n**Nice to Have**\n\n* Experience with message brokers such as Kafka or RabbitMQ.\n* Experience with Entity Framework Core or Dapper.\n* Prior experience on remote, distributed teams.\n\n**What You'll Need to Succeed**\n\n* Strong communication skills and the ability to work independently in a remote setting.\n* A pragmatic approach to trade-offs between speed, quality, and maintainability.\n\n**Contract Details**\n\n* Duration: 2 years, with the possibility of extension based on performance.\n* Location: Remote (India).\n\nPay: ₹100,000.00 - ₹110,000.00 per month\n\nBenefits:\n\n* Work from home\n\nWork Location: Remote",
+   "found_at": "2026-12-17T10:22:24+00:00",
+   "status": "new",
+   "updated_at": "2026-12-17T10:22:24+00:00",
+   "history": [
+    {
+     "at": "2026-12-17T10:22:24+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "db806e988291": {
+   "id": "db806e988291",
+   "site": "indeed",
+   "title": "Senior Software Engineer",
+   "company": "Intelex",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=c362480ff3c9ff49",
+   "apply_url": "https://fortive.eightfold.ai/careers/job/893399241385?domain=fortive.com",
+   "date_posted": "2026-12-16",
+   "experience": "",
+   "skills": "",
+   "emails": [
+    "applyassistance@fortive.com"
+   ],
+   "description": "Senior Software Engineer - **.NET, AWS, Microservices and AI Role Overview**\n\nWe are looking for an experienced and hands-on **Senior Software Engineer** with strong expertise in **.NET, AWS, microservices, and AI-enabled application development**.\n\nThe engineer will design and build secure, scalable, cloud-native services while contributing to architecture, technical planning, implementation, automated testing, deployment, monitoring, and Production support. The role requires close collaboration with Product, UX, QA, Architecture, Infrastructure, Operations, Mobile, and customer-facing teams.\n\nThe ideal candidate has 6+ **years of software-development experience**, strong engineering fundamentals, practical AWS knowledge, and experience integrating generative AI or machine-learning services into enterprise applications.\n\nKey Responsibilities Software Design and Development\n\n* Design, develop, test, and maintain enterprise applications using **C#, .NET, and ASP.NET Core**.\n* Build secure and scalable REST APIs, backend services, background processes, and event-driven workflows.\n* Create High-Level Design and Low-Level Design documentation for new capabilities.\n* Apply clean architecture, SOLID principles, dependency injection, design patterns, and domain-driven design where appropriate.\n* Review existing and legacy code and recommend practical modernization approaches.\n* Participate in technical refinement, estimation, sprint planning, architecture reviews, and release planning.\n* Perform code reviews and provide constructive technical guidance to other engineers.\n\n**Microservices Engineering**\n\n* Design independently deployable microservices with clearly defined ownership and API contracts.\n* Implement synchronous and asynchronous communication using REST APIs, queues, topics, and event-driven patterns.\n* Design for idempotency, retries, timeouts, circuit breakers, distributed transactions, eventual consistency, and failure recovery.\n* Implement API versioning and backward compatibility for existing consumers.\n* Apply service-to-service authentication, authorization, rate limiting, and tenant isolation.\n* Design effective logging, auditing, tracing, health checks, and operational dashboards.\n* Diagnose issues across APIs, services, queues, databases, and dependent systems.\n\n**AWS and Cloud-Native Development**\n\n* Design and implement solutions using relevant AWS services, including:\n  + Amazon API Gateway\n  + AWS Lambda\n  + Amazon ECS or AWS Fargate\n  + Amazon S3\n  + Amazon SQS\n  + Amazon SNS\n  + Amazon EventBridge\n  + Amazon CloudWatch\n  + AWS Secrets Manager\n  + AWS Systems Manager Parameter Store\n  + AWS KMS\n  + Amazon DynamoDB or Amazon RDS\n  + Amazon CloudFront\n  + AWS WAF\n* Develop and maintain infrastructure through Terraform or an equivalent Infrastructure-as-Code framework.\n* Implement least-privilege IAM roles and policies.\n* Support deployments across multiple AWS accounts, environments, and regions.\n* Troubleshoot IAM, KMS, DNS, CDN, VPC, API Gateway, Terraform state, and regional configuration issues.\n* Contribute to cost optimization, resilience, availability, disaster recovery, and regional-readiness planning.\n* Build monitoring and alerting using CloudWatch and enterprise observability platforms.\n\n**AI and Generative AI Integration**\n\n* Integrate enterprise applications with managed AI services such as Amazon Bedrock and foundation models.\n* Build reusable APIs for prompt execution, streaming responses, structured outputs, and tool or function calling.\n* Design and maintain system prompts, prompt templates, evaluation datasets, and regression tests.\n* Implement AI-assisted capabilities such as:\n  + Text enhancement\n  + Document analysis\n  + Form population\n  + Classification\n  + Information extraction\n  + Summarization\n* Implement responsible AI controls such as:\n  + Prompt-injection protection\n  + Content filtering\n  + PII detection and masking\n  + Guardrails\n  + Human review\n  + Audit trails\n  + Token and cost monitoring\n* Analyse model responses for accuracy, hallucination, schema compliance, safety, latency, and cost.\n* Develop AI security and quality tests using tools such as Promptfoo or equivalent evaluation frameworks.\n* Maintain backward compatibility when upgrading AI models, prompts, APIs, and response schemas.\n* Work with large-document workflows using text extraction, chunking, retrieval, aggregation, and structured validation.\n\n**Quality, Security and DevOps**\n\n* Build unit, component, integration, contract, API, and end-to-end automated tests.\n* Maintain strong automated coverage for critical application and service flows.\n* Integrate code-quality and security checks into CI/CD pipelines.\n* Work with tools such as GitHub Actions, Jenkins, Snyk, SonarQube, CodeQL, or equivalent platforms.\n* Support Software Bill of Materials generation and dependency-vulnerability remediation.\n* Resolve Critical and High security findings within agreed timelines.\n* Participate in Production support, root-cause analysis, post-incident reviews, and corrective actions.\n* Build safe deployment, feature-flag, smoke-test, rollback, and recovery processes.\n* Ensure operational and customer-facing documentation remains accurate and current.\n\n**Technical Leadership and Collaboration**\n\n* Take end-to-end ownership of assigned capabilities, from refinement through Production sign-off.\n* Mentor software engineers and contribute to technical knowledge-sharing sessions.\n* Help engineers resolve technical blockers and make informed implementation decisions.\n* Collaborate with Product and customer-facing teams to translate business requirements into technical solutions.\n* Communicate technical risks, assumptions, dependencies, and trade-offs clearly.\n* Support customer issue analysis without prematurely assigning failures to a specific application layer.\n* Promote documentation and shared ownership to reduce dependency on individual team members.\n\n**Required Experience**\n\n* **6+years** of professional software-development experience.\n* Strong hands-on development experience with:\n  + C#\n  + .NET 6 or later\n  + ASP.NET Core\n  + REST APIs\n  + Asynchronous programming\n  + Dependency injection\n  + Entity Framework Core or an equivalent ORM\n* Strong understanding of distributed systems and microservices.\n* Practical experience with AWS cloud services and cloud-native design.\n* Experience using Terraform or another Infrastructure-as-Code framework.\n* Experience with SQL databases such as Microsoft SQL Server, PostgreSQL, or Amazon Aurora.\n* Experience with NoSQL databases such as DynamoDB is beneficial.\n* Strong understanding of authentication and authorization, including OAuth 2.0, OpenID Connect, JWT, IAM, and role-based access control.\n* Experience building CI/CD pipelines and automated tests.\n* Experience diagnosing and resolving issues in distributed Production systems.\n* Good understanding of secure coding, OWASP risks, secrets management, encryption, and least-privilege access.\n* Strong experience with Git, pull-request workflows, branching strategies, and peer review.\n* Ability to write HLDs, LLDs, ADRs, API contracts, and operational documentation.\n* Strong written and verbal communication skills.\n\n**AI Experience Required**\n\nCandidates should have practical experience in at least some of the following areas:\n\n* Integration with Amazon Bedrock, Azure OpenAI, OpenAI APIs, or another enterprise AI platform\n* Prompt design and prompt lifecycle management\n* Structured JSON output and schema validation\n* Function or tool calling\n* Retrieval-Augmented Generation\n* Vector search or embeddings\n* Large-document processing\n* Model evaluation and regression testing\n* Guardrails, PII handling, and AI security\n* Token-usage and cost optimization\n* AI auditability and responsible AI controls\n\nThe role does not require the candidate to train foundation models. The primary expectation is to build secure, reliable, and production-ready enterprise applications usin",
+   "found_at": "2026-12-17T10:22:24+00:00",
+   "status": "new",
+   "updated_at": "2026-12-17T10:22:24+00:00",
+   "history": [
+    {
+     "at": "2026-12-17T10:22:24+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "b5b4d1e82f85": {
+   "id": "b5b4d1e82f85",
+   "site": "naukri",
+   "title": "AI Solution Architect LLM & Generative AI",
+   "company": "Careerdost Enterprise",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-ai-solution-architect-llm-generative-ai-careerdost-enterprise-remote-12-to-22-years-161226041432",
+   "apply_url": "https://www.naukri.com/job-listings-ai-solution-architect-llm-generative-ai-careerdost-enterprise-remote-12-to-22-years-161226041432",
+   "date_posted": "2026-12-16",
+   "experience": "12-22 Yrs",
+   "skills": "Generation, Artificial Intelligence, Aiml, Languages, Data Science, Architecture, Large, Machine",
+   "emails": [],
+   "description": "I hope this email finds you in the best of Health and Spirits.\n\n  \n\n**Abour Org:**\n\nWe Innovate, Accelerate, Transform to enable technology-driven Enterprise, Business, and Industry transformations.\n\n  \n\nWe are a Digital Product Engineering Services partner that delivers next-generation technology and industry solutions across the healthcare, technology, communications, manufacturing and financial sectors.\n\n  \n\nwe enable clients to build, modernize, and monetize smarter products and platforms powered by Connected Industry AI solutions. Through an experience-centric approach, agile delivery, and differentiated talent, we help businesses optimize product development cycles, monetize platform investments, and drive transformative outcomes in niche micro industries.\n\n  \n\n**Key Facts:**\n\nEstd: 2015\n\nHQ: Milpitas, California\n\nEmployees: 800-1000\n\n  \n\nServices:\n\nDigital and Cloud Engineering\n\nData & AI\n\nConnectivity & Industry X.0\n\nProduct Lifecycle & Managed Services\n\n  \n\nRole: **AI Solution Architect LLM & Generative AI**\n\nExperience: 12-24 yrs\n\nJob Location: Remote(100%)\n\nQualification: PhD in Computer Science, Artificial Intelligence, Machine Learning, Data Science, or a related field (PhD is mandatory for this role).\n\n  \n\n**Note:** We are looking for some one who can be based anywhere in India & willing to work full time as a remote resource.\n\n  \n\n***People who can start immediately or in a weeks time are preferred . However, not a show stopper for others.***\n\n  \n\n**PS:** Must have **good experience in (Gen AI)**\n\n  \n\n**About the Role:**\n\nWe are looking for an accomplished AI Solution Architect to define and lead the architecture of enterprise-grade AI solutions powered by large language models and agentic systems. In this role, you will partner with clients, product teams, and engineering leaders to translate complex business problems into scalable, secure, and production-ready AI platforms.\n\nYou will bring deep research-grade expertise together with practical engineering judgment, shaping the technical direction of our AI offerings, guiding delivery teams, and staying at the forefront of rapidly evolving AI technologies.\n\n  \n\n**Key Responsibilities**\n\n* Define end-to-end architectures for LLM-powered applications, including retrieval-augmented generation (RAG), agentic workflows, and multi-model orchestration.\n* Engage with clients and stakeholders to understand business objectives, assess AI feasibility, and design fit-for-purpose solutions.\n* Select and evaluate foundation models, open-source and proprietary, and decide between prompt engineering, fine-tuning, and retrieval strategies based on cost, latency, accuracy, and risk.\n* Design robust evaluation frameworks, guardrails, and monitoring to ensure quality, safety, and reliability of AI systems in production.\n* Architect scalable, secure, and observable AI platforms on cloud environments such as AWS, Azure, or Google Cloud.\n* Establish best practices for responsible AI, including data privacy, security, governance, bias mitigation, and compliance.\n* Provide technical leadership and mentorship to engineers, data scientists, and ML engineers across projects.\n* Create reference architectures, proofs of concept, and technical documentation, and present solutions to both technical and executive audiences.\n* Track emerging research and technologies, and assess their applicability to client and internal use cases.\n\n  \n\n**Basic Qualifications**\n\n* PhD in Computer Science, Artificial Intelligence, Machine Learning, Data Science, or a related technical discipline.\n* 10+ years of experience in software engineering, data, or AI/ML, with at least 5 years in an architecture or technical leadership role.\n* 3+ years of hands-on experience building and deploying solutions with large language models (for example GPT, Claude, Llama, Mistral, or Gemini families).\n* Strong experience with modern generative AI techniques: RAG, prompt engineering, fine-tuning, embeddings, vector databases, tool use, and agent orchestration (for example LangChain, LangGraph, or LlamaIndex).\n* Proficiency in Python and experience with at least one additional general-purpose language such as Java, Go, or TypeScript.\n* Proven experience designing cloud-native, distributed systems on AWS, Azure, or Google Cloud, including containers and CI/CD.\n* Demonstrated ability to take AI solutions from concept to production, with attention to scalability, latency, cost, and reliability.\n* Excellent communication skills, with the ability to explain complex AI concepts to clients and leadership.\n\n  \n\n**Preferred Qualifications**\n\n* Published research or patents in machine learning, natural language processing, or generative AI.\n* Experience with LLMOps and MLOps practices, including model serving, evaluation pipelines, observability, and versioning.\n* Experience building multi-agent systems with planning, memory, and tool-use capabilities.\n* Familiarity with model optimization techniques such as quantization, distillation, and efficient inference.\n* Experience with distributed data and streaming technologies such as Kafka, Spark, or Flink.\n* Domain experience in healthcare, communications, manufacturing, or technology.\n* Cloud or AI certifications from AWS, Azure, or Google Cloud\n\n  \n\nNow that you have come all the way here, In case you feel excited for the same and would like to explore the same. Please share your updated profile with a **PP size photograph within the**\n\n**CV**\n\n  \n\nAdditional Details (If any):\n\n  \n\nThanks for reading the mail till now however, still in case you would like to pass this opportunity at this stage would appreciate if you can help anyone in your circle to shape up their career by sharing the same with them or referring them to us.\n\n  \n\nSharing is Caring.",
+   "found_at": "2026-12-17T10:22:24+00:00",
+   "status": "new",
+   "updated_at": "2026-12-17T10:22:24+00:00",
+   "history": [
+    {
+     "at": "2026-12-17T10:22:24+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "9de8e183d74d": {
+   "id": "9de8e183d74d",
+   "site": "naukri",
+   "title": "AI Architect",
+   "company": "Zorba Consulting",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-ai-architect-zorba-ai-remote-10-to-15-years-161226503936",
+   "apply_url": "https://app.pyjamahr.com/careers?company=zorba-consulting-india&job_id=443003&company_uuid=A7DEFF2C5C",
+   "date_posted": "2026-12-16",
+   "experience": "10-15 Yrs",
+   "skills": "Bfsi, Risk management, Artificial Intelligence, GCP, Change management, Management, Healthcare, Assessment",
+   "emails": [],
+   "description": "### Job Summary\n\n**Position:** AI Architect\n\n**Experience:** 10+ years overall, with 5+ years in AI/ML architecture or technical leadership\n\n**Role Type:** Full-time\n\n**Location:** As per business requirement\n\n**Role Overview**\n\nWe are looking for a seasoned **AI Architect** to lead the design, strategy, and governance of AI/ML systems across the organization.\n\nThis leadership role will be responsible for defining the technical vision for AI adoption, building and mentoring high-performing teams, and ensuring AI initiatives are scalable, secure, and aligned with business objectives.\n\nThe ideal candidate should combine deep technical expertise in AI/ML, Generative AI and enterprise architecture with strong stakeholder management and the ability to influence executive-level decisions.\n\n### Key Responsibilities\n\n#### AI Strategy Vision\n\n* Define and own the enterprise-wide AI architecture strategy and roadmap.\n* Partner with executive leadership to align AI initiatives with business objectives and ROI.\n* Evaluate build-vs-buy decisions for AI platforms, LLM providers and infrastructure.\n* Assess emerging technologies, including Agentic AI, multimodal models and LLMOps.\n\n#### Architecture Technical Leadership\n\n* Architect scalable, secure and cost-efficient AI/ML systems.\n* Establish architecture standards, design patterns and reusable frameworks.\n* Own Architecture Decision Records (ADRs) and technical governance processes.\n* Provide technical oversight across multiple AI/ML projects and teams.\n* Lead adoption of MLOps/LLMOps tools, vector databases and RAG pipelines.\n\n#### People Organizational Leadership\n\n* Build, mentor and lead AI/ML engineering and architecture teams.\n* Define technical hiring standards and participate in senior-level hiring.\n* Promote experimentation, technical excellence and responsible AI practices.\n* Act as a technical escalation point across engineering, data science and product teams.\n\n#### AI Governance Risk Management\n\n* Define and enforce responsible AI, data privacy and model risk management policies.\n* Ensure compliance with GDPR and relevant industry-specific AI regulations.\n* Establish AI risk assessment frameworks covering bias, explainability and security.\n\n#### Stakeholder Management\n\n* Represent AI architecture in executive and board-level discussions.\n* Translate complex AI/ML concepts into business impact for non-technical stakeholders.\n* Collaborate with product, legal, compliance and engineering teams on AI initiatives.\n\n### Required Qualifications\n\n* Bachelors / Masters / PhD in Computer Science, AI, Data Science or a related field.\n* 10+ years of experience in software engineering or ML engineering.\n* 5+ years in AI/ML architecture or technical leadership.\n* Proven experience designing and scaling production-grade AI/ML systems.\n* Strong knowledge of ML/DL frameworks such as **PyTorch and TensorFlow**.\n* Strong understanding of modern LLM ecosystems and Generative AI.\n* Hands-on experience with AWS, Azure or GCP.\n* Experience with enterprise-scale MLOps and production AI deployment.\n* Proven experience leading and mentoring technical teams.\n* Ability to influence C-level executives and senior stakeholders.\n* Strong understanding of AI governance, ethics, security and regulatory requirements.\n\n### Preferred Qualifications\n\n* Experience leading enterprise-scale AI transformation initiatives.\n* Domain experience in Fintech, BFSI, Healthcare, Retail or other regulated industries.\n* Publications, patents or public speaking contributions in AI/ML.\n* Experience with Agentic AI, autonomous workflows and enterprise copilots.\n\n### Leadership Competencies\n\n* Executive presence and strategic communication.\n* Ability to balance technical depth with business priorities.\n* Change management and organizational influence.\n* Strong decision-making skills, especially in ambiguous situations.\n* Strategic thinking and problem-solving.\n\n### Recruiter screening - mandatory keywords\n\nUse these skills to identify relevant profiles on Naukri and LinkedIn:\n\n* Area\n* Must-have keywords\n* AI Architecture\n* AI Architect, ML Architect, Enterprise AI\n* Generative AI\n* GenAI, LLM, RAG, Agentic AI\n* ML Frameworks\n* PyTorch, TensorFlow\n* Cloud\n* AWS, Azure, GCP\n* MLOps\n* MLOps, LLMOps, Model Deployment\n* AI Infrastructure\n* Vector DB, Pinecone, Weaviate\n* Leadership\n* AI Strategy, Architecture Governance, Team Leadership\n* Production\n* Scalable AI Systems, Enterprise AI Deploymen\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-17T10:22:24+00:00",
+   "status": "new",
+   "updated_at": "2026-12-17T10:22:24+00:00",
+   "history": [
+    {
+     "at": "2026-12-17T10:22:24+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "48e6ef2a577a": {
+   "id": "48e6ef2a577a",
+   "site": "naukri",
+   "title": "Full Stack Engineer",
+   "company": "Arting Digital",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-full-stack-engineer-arting-digital-remote-3-to-5-years-161226503747",
+   "apply_url": "https://artingdigital.zohorecruit.in/jobs/Careers/107457000081059329",
+   "date_posted": "2026-12-16",
+   "experience": "3-5 Yrs",
+   "skills": "Stack, GIT, GCP, IT services, Bootstrap, Microservices, Spring Boot, Spring",
+   "emails": [],
+   "description": "### Job Summary\n\nPosition: Full Stack Engineer\n\nExperience: 3-5 Years\n\nLocation: Kochi / Remote\n\nJob Type: Full-Time\n\n### Role Overview\n\nWe are looking for an experienced Full Stack Engineer with strong expertise in frontend and backend development, API integration, cloud technologies, and modern software engineering practices.\n\n### Key Responsibilities\n\n* Develop and maintain applications using Python, JavaScript, TypeScript, and React.js.\n* Build and manage REST APIs.\n* Develop scalable applications using Microservices architecture.\n* Work with SQL/PostgreSQL databases.\n* Handle Docker, GCP, and CI/CD deployments.\n* Participate in Git workflows, code reviews, and Agile practices.\n\n### Required Skills\n\n* Strong knowledge of Python and/or JavaScript/TypeScript.\n* Hands-on experience with React.js.\n* REST API development and backend frameworks (FastAPI / Express / Spring Boot).\n* Knowledge of Microservices and SQL/PostgreSQL.\n* Experience with Docker, Git, and GCP.\n* Understanding of CI/CD, JWT, and OAuth2.\n\n### Preferred Skills\n\n* Kafka / Pub-Sub.\n* Exposure to AI/LLMs, OpenAI/Claude APIs, RAG, and Prompt Engineering.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-17T10:22:24+00:00",
+   "status": "new",
+   "updated_at": "2026-12-17T10:22:24+00:00",
+   "history": [
+    {
+     "at": "2026-12-17T10:22:24+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "c1dc9c26fe1b": {
+   "id": "c1dc9c26fe1b",
+   "site": "naukri",
+   "title": "Software Engineering Professional",
+   "company": "Intelex Technologies Ulc",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-software-engineering-professional-intelex-technologies-ulc-remote-3-to-5-years-161226501694",
+   "apply_url": "https://fortive.eightfold.ai/careers?domain=fortive.com&start=10&location=india&pid=893399242925&sort_by=distance&filter_include_remote=1&filter_include_relocation=0",
+   "date_posted": "2026-12-16",
+   "experience": "3-5 Yrs",
+   "skills": "API, Amazon Cloudwatch, Gateways, AWS Lambda, Cloud Technologies, Lambda Expressions, Software engineering, Microsoft Azure",
+   "emails": [],
+   "description": "### Job Summary\n\nSoftware Engineer: .NET, AWS, Microservices and AI Role Overview\n\nWe are looking for a **Software Engineer with 3-5 years of experience** to develop secure, scalable, cloud-native applications using **.NET, AWS, microservices, and managed AI services**.\n\n### Responsibilities\n\n* Develop and maintain applications using **C#, .NET 6+, ASP.NET Core, and Entity Framework Core**.\n* Build secure REST APIs, backend services, and microservices.\n* Develop synchronous and event-driven integrations using REST, Amazon SQS, SNS, or EventBridge.\n* Work with AWS services such as:\n  + AWS Lambda\n  + Amazon API Gateway\n  + Amazon S3\n  + Amazon SQS and SNS\n  + Amazon CloudWatch\n  + AWS Secrets Manager\n  + AWS IAM and KMS\n* Contribute to Infrastructure as Code using Terraform.\n* Integrate applications with Amazon Bedrock or similar managed AI platforms.\n* Support AI use cases such as text enhancement, document analysis, classification, information extraction, and form population.\n* Implement AI controls such as Guardrails, PII masking, prompt-injection protection, audit trails, and structured-output validation.\n* Develop unit, integration, and API tests.\n* Participate in code reviews, CI/CD pipelines, defect resolution, and Production support.\n* Troubleshoot application, API, AWS, and deployment issues.\n* Collaborate with Product, QA, UX, Infrastructure, and Operations teams.\n* Maintain clear technical and operational documentation.\n\n### Required Skills\n\n* 3-5 years of software-development experience.\n* Strong hands-on knowledge of:\n  + C#\n  + .NET 6 or later\n  + ASP.NET Core\n  + REST APIs\n  + SQL and Entity Framework Core\n* Understanding of microservices and distributed-system fundamentals.\n* Practical experience with AWS cloud services.\n* Knowledge of authentication and authorization using OAuth 2.0, OpenID Connect, or JWT.\n* Experience with Git, pull requests, automated testing, and CI/CD.\n* Understanding of secure coding, error handling, logging, and monitoring.\n* Strong debugging, communication, and problem-solving skills.\n\n### Preferred Skills\n\n* Experience with Amazon Bedrock, Azure OpenAI, OpenAI APIs, or similar AI platforms.\n* Knowledge of prompt engineering, structured JSON responses, tool calling, or Retrieval-Augmented Generation.\n* Experience with Terraform, Docker, GitHub Actions, or Jenkins.\n* Familiarity with Snyk, SonarQube, CodeQL, Promptfoo, or SBOM tools.\n* Experience with Amazon CloudWatch, New Relic, Dynatrace, or OpenTelemetry.\n* Exposure to React or TypeScript is an advantage.\n\n### Expected Competencies\n\n* Ownership of assigned stories from refinement through validation.\n* Customer and quality-focused mindset.\n* Ability to work independently with appropriate technical guidance.\n* Proactive communication of risks, blockers, and dependencies.\n* Willingness to learn emerging AI and cloud technologies.\n\n  \n  \n Disclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-17T10:22:24+00:00",
+   "status": "new",
+   "updated_at": "2026-12-17T10:22:24+00:00",
+   "history": [
+    {
+     "at": "2026-12-17T10:22:24+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "61dbc524d112": {
+   "id": "61dbc524d112",
+   "site": "indeed",
+   "title": "Full-Stack Developer – Python & Computer Vision",
+   "company": "Ornabyte Technologies",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=a4a266d162dfbac5",
+   "apply_url": "https://in.indeed.com/viewjob?jk=a4a266d162dfbac5",
+   "date_posted": "2026-12-15",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "Ornabyte is looking for a skilled and enthusiastic Full-Stack Developer with strong Python fundamentals and an interest in AI, computer vision, and backend development.\n\nThe ideal candidate should be comfortable working with Python-based backend systems, Linux environments, APIs, Docker, and computer vision technologies. You will work on practical development projects involving AI-powered applications, video processing, and intelligent automation.\n\nKey Responsibilities\n\n* Develop and maintain backend applications using Python and FastAPI.\n* Build and integrate REST APIs and real-time communication systems.\n* Develop and maintain web applications using JavaScript/TypeScript and Node.js.\n* Work with computer vision technologies such as OpenCV and YOLO.\n* Implement video processing pipelines using FFmpeg and GStreamer.\n* Work with AI models and inference frameworks such as PyTorch and ONNX Runtime.\n* Manage databases and integrate SQL/NoSQL storage solutions.\n* Deploy and manage applications in Linux environments.\n* Use Docker and Docker Compose for application deployment.\n* Collaborate on AI agent and Retrieval-Augmented Generation (RAG) integrations.\n\nRequired Skills\n\n**Programming & Backend**\n\n* Strong knowledge of Python.\n* Familiarity with JavaScript/TypeScript.\n* Experience with FastAPI, Node.js/Express, or Next.js.\n* Understanding of REST APIs, SQL, and database management.\n* Basic Bash/Shell scripting.\n\n**Computer Vision & AI**\n\n* Familiarity with OpenCV and YOLO.\n* Basic understanding of PyTorch or ONNX Runtime.\n* Knowledge of video processing concepts.\n* Interest in AI and computer vision applications.\n\n**Linux & Deployment**\n\n* Working knowledge of Ubuntu/Linux.\n* Familiarity with Docker and Docker Compose.\n* Experience with Git and GitHub.\n* Understanding of basic server management and deployment.\n\nGood to Have\n\n* Experience with CUDA, TensorRT, OpenVINO, or hardware acceleration.\n* Knowledge of FFmpeg and GStreamer.\n* Familiarity with Ollama and LLM integrations.\n* Understanding of embeddings and vector databases.\n* Experience with Nginx and systemd.\n* Familiarity with model optimization and quantization.\n\nQualifications\n\n* Bachelor's degree in Computer Science, IT, or a related field is preferred.\n* Relevant practical experience or demonstrable personal projects.\n* Strong problem-solving and analytical skills.\n* Ability to learn new technologies and work independently.\n\nExperience\n\nJunior or mid-level candidates with strong Python and Linux fundamentals are encouraged to apply. Advanced hardware acceleration and specialized AI experience are advantageous but not mandatory.\n\nHow to Apply\n\nInterested candidates can submit their updated resume along with GitHub profiles, portfolios, or relevant project details.\n\n**Join Ornabyte and build innovative technology solutions with us!**\n\nPay: From ₹45,000.00 per month\n\nWork Location: Remote",
+   "found_at": "2026-12-17T10:22:24+00:00",
+   "status": "new",
+   "updated_at": "2026-12-17T10:22:24+00:00",
+   "history": [
+    {
+     "at": "2026-12-17T10:22:24+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "450bd9b36dba": {
+   "id": "450bd9b36dba",
+   "site": "naukri",
+   "title": "Full Stack Developer",
+   "company": "Scalex Technology Solutions",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-full-stack-developer-scalex-technology-solutions-remote-5-to-10-years-161226504009",
+   "apply_url": "https://scalextech.com/careers/full-stack-developer/",
+   "date_posted": "2026-12-16",
+   "experience": "5-10 Yrs",
+   "skills": "Quality management, Software, Coding, Quality, Development, Assurance, Architecture, Computer science",
+   "emails": [],
+   "description": "### Job Summary\n\nWe are looking for a Fullstack Developer with strong experience in JavaScript or TypeScript. The candidate should have hands-on experience with Node.js, Next.js, NestJS, TypeScript, PostgreSQL, and related technologies within JavaScript or TypeScript. If the candidate does not have prior experience specifically in Next.js or NestJS, they should at least be willing and ready to learn them.\n\n### Job Details\n\n* Remote\n* Full Time\n* 5+ Years\n\n### Industry\n\nIT software/services (Digital Consulting /Digital Apps/Clousdevops services)\n\n### Joining\n\nImmediate\n\n### Roles and Responsibilities\n\n* Lead the design, development, and maintenance of complex web applications using JavaScript or TypeScript-based technologies.\n* Hands-on experience with Node.js, Next.js, NestJS, TypeScript, PostgreSQL, and related technologies within JavaScript or TypeScript.\n* If the candidate does not have prior experience specifically in Next.js or NestJS, they should at least be willing and ready to learn them.\n* In-depth experience with developing or contributing to real-time communication tools.\n* Develop architectural solutions and make high-level design choices.\n* Mentor and guide junior developers in coding best practices and system design.\n* Drive the DevOps process to ensure efficient, reliable deployment and continuous integration.\n* Collaborate with cross-functional teams to define, design, and ship new features.\n* Conduct code reviews and ensure adherence to coding standards.\n* Evaluate and implement new technologies to maximize development efficiency.\n* Familiarity with Agile development methodologies.\n\n### Required Qualifications, Capabilities, And Skills\n\n* Bachelor s Degree in computer science or related field.\n* A minimum of 5 years of experience in software design and development.\n* Strong experience in JavaScript or TypeScript, Node.js, PostgreSQL, and willingness to work with or learn Next.js and NestJS.\n* Object-Oriented programming skills.\n* Deep understanding of Software Development and Quality Assurance best practices.\n* Excellent written and verbal communication skills.\n* Excellent teamwork and collaboration skills.\n* Experience operating in an Agile environment, with a deep understanding of agile development principles.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-17T10:22:24+00:00",
+   "status": "new",
+   "updated_at": "2026-12-17T10:22:24+00:00",
+   "history": [
+    {
+     "at": "2026-12-17T10:22:24+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "c1618c84a6f5": {
+   "id": "c1618c84a6f5",
+   "site": "naukri",
+   "title": "Web App Developer",
+   "company": "Hbic Solutions",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-web-app-developer-hbic-solutions-remote-1-to-4-years-161226503922",
+   "apply_url": "https://www.hbicsolutions.in/pages/careers.php",
+   "date_posted": "2026-12-16",
+   "experience": "1-4 Yrs",
+   "skills": "CSS, Django, Coding, Python, Web Apps, GIT, Backend, Web development",
+   "emails": [],
+   "description": "### Job Summary\n\nWe are looking for motivated Web App Developers to build responsive, scalable web applications using React.js on the frontend and Django on the backend, alongside foundational AI agent integrations and effective day-to-day use of modern AI tools like Claude and ChatGPT for development and problem-solving. The role starts as a 3-month remote internship; candidates selected based on performance will transition into a salaried role with compensation as per company standards.\n\n### Key Responsibilities\n\n* Build responsive, modern user interfaces using React.js\n* Develop and integrate backend APIs and database logic using Django\n* Implement foundational AI agent workflows and LLM-powered features into web apps\n* Effectively leverage AI tools such as Claude and ChatGPT to accelerate coding, debugging, code reviews, and documentation\n* Collaborate remotely with the engineering team during working hou:00 AM - 6:00 PM\n\n### Required Skills\n\n* React.js\n* Django\n* Python\n* REST APIs\n* HTML5 CSS3\n* JavaScript\n* Basic AI Agents\n* Claude ChatGPT\n* Git\n\n### Internship Compensation Terms\n\n* Duration: First 3 months as an internship (100% Work From Home)\n* Working Hours: 9:00 AM - 6:00 PM\n* Post-Internship Salary: Based on performance during the 3-month internship, selected candidates will be offered a full-time salary as per company standards\n* Certification: Official Internship Certificate will be provided\n\n### Requirements\n\n* Any Graduate\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-17T10:22:24+00:00",
+   "status": "new",
+   "updated_at": "2026-12-17T10:22:24+00:00",
+   "history": [
+    {
+     "at": "2026-12-17T10:22:24+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "27118f30712c": {
+   "id": "27118f30712c",
+   "site": "naukri",
+   "title": "Senior Angular Developer",
+   "company": "Programmers io",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-senior-angular-developer-programmers-io-remote-6-to-8-years-161226503732",
+   "apply_url": "https://programmers.io/job-opening-detail/?jobId=700",
+   "date_posted": "2026-12-16",
+   "experience": "6-8 Yrs",
+   "skills": "Senior, CSS, Routing, Technology, Performance optimization, Angular, Unit testing, Signalling",
+   "emails": [],
+   "description": "### Job Summary\n\nProgrammers.IO is currently looking to hire **Senior Angular Developer** on **Angular 17+, TypeScript, JavaScript** technology. If you think you are a good fit and willing to work from **Pan India Remote** location.\n\n### Role Overview\n\n**Senior Angular Developer** (6-8 Years)\n\n**Company:** Programmers.io\n\n**Experience:** 6-8 Years\n\n**Role:** Senior Angular Developer\n\n**Key Technology:** Angular 17+, TypeScript, JavaScript\n\n### Job Description\n\nWe are looking for an experienced **Senior Angular Developer** with strong hands-on coding expertise and practical experience working with **Angular 17 or higher versions**.\n\nThe ideal candidate should have excellent programming skills, a strong understanding of modern Angular architecture, and the ability to independently develop scalable, high-performance web applications.\n\n### Key Responsibilities\n\n* Design, develop, and maintain applications using Angular 17+.\n* Write clean, reusable, efficient, and maintainable Angular and TypeScript code.\n* Develop complex UI components and integrate RESTful APIs.\n* Implement modern Angular features, including Signals and Standalone Components.\n* Troubleshoot, debug, and optimize application performance.\n* Collaborate with cross-functional teams to deliver high-quality solutions.\n\n### Mandatory Technical Skills\n\n* 6-8 years of overall software development experience, with significant hands-on Angular development experience.\n* Strong practical experience with **Angular 17+ versions**.\n* Excellent coding proficiency in **TypeScript, JavaScript (ES6+), HTML5, CSS3, and SCSS**.\n* Strong understanding of Angular Components, Services, Dependency Injection, Routing, and Lifecycle Hooks.\n* Hands-on experience with **RxJS, Observables, Reactive Forms, and REST API integration**.\n* Experience with modern Angular concepts such as **Signals, Standalone Components, and Angular Control Flow**.\n* Strong debugging, problem-solving, and performance optimization skills.\n* Ability to independently write, debug, and optimize Angular code.\n\n### Good to Have\n\n* Experience with Angular 19/20 or newer versions.\n* Knowledge of NgRx, Angular Material, or PrimeNG.\n* Experience with unit testing using Jasmine, Jest, or Karma.\n* Experience migrating applications from older Angular versions.\n\n### Skills and Knowledge\n\n* Angular 17+, TypeScript, JavaScript\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-17T10:22:24+00:00",
+   "status": "new",
+   "updated_at": "2026-12-17T10:22:24+00:00",
+   "history": [
+    {
+     "at": "2026-12-17T10:22:24+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "6df09a359f0d": {
+   "id": "6df09a359f0d",
+   "site": "naukri",
+   "title": "Full Stack Developer",
+   "company": "Deservely",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-full-stack-developer-deservely-remote-5-to-10-years-161226503670",
+   "apply_url": "https://app.pyjamahr.com/careers?company=deservely-technologies-pvt-ltd&job_id=443077&company_uuid=DA3851482C",
+   "date_posted": "2026-12-16",
+   "experience": "5-10 Yrs",
+   "skills": "Workflow, GIT, Backend, SQL, GCP, Database design, Microsoft, MySQL",
+   "emails": [],
+   "description": "**Full Stack Developer**\n\n**Experience:** 5+ Years  \n **Location:** Remote  \n **Employment Type:** Full-time\n\n**About the Role**\n\nWe are looking for an experienced Full Stack Developer with strong expertise in Node.js, TypeScript, and Next.js to join our engineering team.\n\nYou will be responsible for building scalable web applications, developing backend APIs, creating responsive frontend interfaces, and integrating third-party services.\n\nYou will work closely with product managers, designers, and other engineers to build and maintain production-ready applications used by real customers.\n\nWe are also developing AI-powered applications and agent-based solutions, so experience with LLMs, RAG, and AI development frameworks will be a significant advantage.\n\nWhat Youll Do\n\n* Develop and maintain backend services using Node.js and TypeScript.\n* Build responsive and user-friendly frontend applications using Next.js and React.\n* Design, develop, and integrate REST APIs and third-party services.\n* Work with SQL and NoSQL databases, including database design, queries, and performance optimisation.\n* Build reusable frontend components and manage application state.\n* Write unit and integration tests to ensure application quality.\n* Debug and resolve issues across frontend and backend systems.\n* Collaborate with product managers, designers, and engineering teams.\n* Participate in code reviews and contribute to technical architecture decisions.\n* Work with cloud environments to deploy, monitor, and maintain applications.\n* Develop and integrate AI-powered features using LLMs, vector databases, and agent orchestration frameworks.\n\n**Must-Have Skills Experience**\n\n* 5+ years of professional software development experience with Node.js and TypeScript.\n* Strong hands-on experience with Next.js (App Router or Pages Router).\n* Good understanding of React, component architecture, hooks, and state management (Redux, Zustand, or similar).\n* Strong knowledge of REST API development and integration.\n* Understanding of asynchronous programming, promises, async/await, and event-driven architecture.\n* Experience working with at least one major database such as PostgreSQL, MySQL, or MongoDB.\n* Experience with vector databases such as Pinecone, Weaviate, pgvector, or Azure AI Search, particularly for RAG applications.\n* Experience with AI orchestration frameworks such as LangChain and LangGraph.\n* Familiarity with Langfuse or similar LLM monitoring and observability tools.\n* Experience with Git, code reviews, and CI/CD pipelines.\n* Working knowledge of cloud platforms such as AWS, Azure, or GCP.\n* Strong debugging, problem-solving, and communication skills.\n\n**Good to Have**\n\n* Experience with Docker and Kubernetes.\n* Knowledge of message queues such as Kafka, RabbitMQ, AWS SQS, or Azure Service Bus.\n* Understanding of OAuth 2.0, OIDC, and authentication platforms such as Microsoft Entra ID or Okta.\n* Experience with testing frameworks such as Jest, Playwright, or Cypress.\n* Hands-on experience integrating LLM APIs such as OpenAI, Azure OpenAI, or Anthropic.\n* Experience building AI agents with guardrails, content safety checks, cost controls, and human approval workflows.\n* Experience integrating enterprise platforms such as SAP or ServiceNow.\n* Familiarity with long-running workflow engines such as Temporal or Azure Durable Functions.\n\n**Why Join Us**\n\n* Work remotely with a flexible working environment.\n* Build production-grade applications using modern technologies.\n* Work on real-world AI, LLM, and agentic AI solutions.\n* Collaborate with experienced product and engineering teams.\n* Opportunity to contribute to architecture, technology decisions, and product development.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-17T10:22:24+00:00",
+   "status": "new",
+   "updated_at": "2026-12-17T10:22:24+00:00",
+   "history": [
+    {
+     "at": "2026-12-17T10:22:24+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "9a6201fd67df": {
+   "id": "9a6201fd67df",
+   "site": "naukri",
+   "title": "Senior Fullstack Developer",
+   "company": "True North Infotech",
+   "location": "India",
+   "job_url": "https://www.naukri.com/job-listings-senior-fullstack-developer-true-north-infotech-remote-8-to-10-years-161226503554",
+   "apply_url": "https://truenorthinfotek.com/careers/66",
+   "date_posted": "2026-12-16",
+   "experience": "8-10 Yrs",
+   "skills": "Optimization, Debugging, Delivery, Improvement, Development, Performance, Performance optimization, Senior",
+   "emails": [],
+   "description": "### Job Summary\n\nWe are looking for a proactive and experienced Senior Full Stack Developer to maintain, enhance, and migrate an existing application built using Node.js, React.js, PostgreSQL, and Prisma ORM, currently hosted on Railway. The role involves supporting the existing application while leading its migration to the organizations preferred technology stack, including Angular, C#/.NET, SQL/T-SQL, and Azure SQL. The ideal candidate should have strong full-stack development experience, application migration knowledge, excellent problem-solving abilities, and the confidence to independently own and drive technical initiatives.\n\n### Key Responsibilities\n\n* Develop, maintain, and enhance the existing application using Node.js, React.js, PostgreSQL, and Prisma ORM.\n* Understand, troubleshoot, and support the existing vendor-developed application in collaboration with internal and external teams.\n* Lead the migration of the application to Angular, C#/.NET, SQL/T-SQL, and Azure SQL.\n* Manage the hosting migration from Railway to an Azure Virtual Machine.\n* Integrate source code into Azure DevOps Git repositories and establish CI/CD pipelines for automated deployments.\n* Ensure application stability, data integrity, and minimal disruption throughout the migration process.\n* Use AI-assisted development tools, particularly Claude, for code analysis, debugging, and development support.\n* Take ownership of technical challenges, proactively resolve issues, and drive project deliverables independently.\n* Collaborate with Operations and cross-functional teams through clear and effective communication.\n\n### Required Technical Skills\n\n* Strong hands-on experience with Node.js and React.js.\n* Experience with PostgreSQL and Prisma ORM.\n* Good understanding of REST APIs and backend development.\n* Working knowledge of C#/.NET, Angular, SQL, and T-SQL.\n* Familiarity with Microsoft Azure services and Azure Virtual Machines.\n* Experience with Azure DevOps, Git repositories, and CI/CD pipelines.\n* Understanding of database migration, application deployment, and troubleshooting.\n* Exposure to AI-assisted development tools such as Claude.\n\n### Preferred Skills\n\n* Experience migrating applications across technology stacks.\n* Exposure to Railway and Microsoft Azure cloud platforms.\n* Experience supporting or transitioning vendor-developed applications.\n* Knowledge of application architecture, debugging, and performance optimization.\n* Experience implementing automated build and deployment pipelines.\n\n### Soft Skills\n\n* Strong ownership and accountability with the ability to work independently.\n* Confident communication skills, including sharing ideas, raising concerns, and providing constructive feedback.\n* Ability to collaborate with cross-functional and globally distributed teams.\n* Proactive problem-solving and adaptability in a fast-paced work environment.\n* Strong commitment to project delivery and continuous improvement.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
+   "found_at": "2026-12-17T10:22:24+00:00",
+   "status": "new",
+   "updated_at": "2026-12-17T10:22:24+00:00",
+   "history": [
+    {
+     "at": "2026-12-17T10:22:24+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
   }
  },
  "runs": [
