@@ -24196,15 +24196,32 @@
    ],
    "description": "*EPAM is a leading global provider of digital platform engineering and development services. We are committed to having a positive impact on our customers, our employees, and our communities. We embrace a dynamic and inclusive culture. Here you will collaborate with multi-national teams, contribute to a myriad of innovative projects that deliver the most creative and cutting-edge solutions, and have an opportunity to continuously learn and grow. No matter where you are located, you will join a dedicated, creative, and diverse community that will help you discover your fullest potential.*\n\nWe are looking for a Senior Front-End Developer to help improve and develop the user experience for an internal network and security orchestration platform. The platform automates technical workflows across technologies such as Zscaler and Palo Alto, using Python, Terraform, GitHub Actions and APIs. A working Streamlit application is already in place, and the role will focus on improving and maturing the existing application into a clear, intuitive and production-ready user experience, while helping establish reusable front-end patterns as the platform grows.\n\n*Candidate should be open to work 5 days from EPAM office/Client office. Candidate must be available to attend minimum 1 face to face Interview from any EPAM office.*\n\n**Responsibilities**\n\n* Design and build simple user interfaces for network and security orchestration workflows\n* Translate complex technical processes into simple and clear user journeys\n* Improve existing forms, validation, approvals, status views, dashboards and operational workflows\n* Integrate the front end with APIs, backend services and automation workflows\n* Collaborate closely with network, automation and software engineers to understand requirements and technical constraints\n* Enhance consistency and reusable UI components across the existing application\n* Support testing, troubleshooting and continuous improvement of the application\n* Identify areas where the current front-end architecture may need to evolve in the future\n\n**Requirements**\n\n* 5+ years of experience in front-end development and delivering production-quality applications\n* Understanding of UX principles, particularly for workflow-driven and operational applications\n* Proficiency in Python-based applications and Streamlit, with the ability to work effectively in an existing codebase\n* Expertise in modern front-end technologies and frameworks, primarily React and TypeScript\n* Background in building dashboards, monitoring interfaces or operational tooling\n* Familiarity with network, infrastructure, security or IAM\n* Skills in integrating front ends with REST APIs and backend services, including AWS or other cloud environments\n* Knowledge of accessibility and responsive design\n* Capability to simplify and clearly present complex technical processes and system states\n* Practical experience with Git, pull requests and code review\n* Understanding of Terraform, GitHub Actions or CI/CD\n* Strong communication, collaboration and delivery-focused approach, with the ability to make meaningful improvements within a short engagement\n* English proficiency at an Upper-Intermediate level (B2) or higher\n\n**Nice to have**\n\n* Experience integrating with enterprise authentication and Single Sign-On (SSO)\n\n**We offer**\n\n* Opportunity to work on technical challenges that may impact across geographies\n* Vast opportunities for self-development: online university, knowledge sharing opportunities globally, learning opportunities through external certifications\n* Opportunity to share your ideas on international platforms\n* Sponsored Tech Talks & Hackathons\n* Unlimited access to LinkedIn learning solutions\n* Possibility to relocate to any EPAM office for short and long-term projects\n* Focused individual development\n* Benefit package:\n  + Health benefits\n  + Retirement benefits\n  + Paid time off\n  + Flexible benefits\n* Forums to explore beyond work passion (CSR, photography, painting, sports, etc.)\n\n**Recruitment fraud warning: EPAM does not charge any fee or request any payment at any stage of its recruitment process. Report any such request to** **JoinUs@epam.com.**",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "review",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: across, apis, application, applications, architecture",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "joinus@epam.com",
+    "subject": "Application for Senior Front-End Developer (Python, Streamlit) - Taniya Malviya",
+    "body": "Dear Hiring Team at EPAM Systems,\n\nI am writing to apply for the Senior Front-End Developer (Python, Streamlit) role. I am a Senior Software Engineer, 7+ years, and my background in across, apis, application matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "ce9b59836914": {
    "id": "ce9b59836914",
@@ -24222,15 +24239,32 @@
    ],
    "description": "*EPAM is a leading global provider of digital platform engineering and development services. We are committed to having a positive impact on our customers, our employees, and our communities. We embrace a dynamic and inclusive culture. Here you will collaborate with multi-national teams, contribute to a myriad of innovative projects that deliver the most creative and cutting-edge solutions, and have an opportunity to continuously learn and grow. No matter where you are located, you will join a dedicated, creative, and diverse community that will help you discover your fullest potential.*\n\nWe are looking for a seasoned **Senior Python Cloud Engineer** to join our team.\n\nOur client is a major European energy company active in power and gas markets across 10+ European countries. Its application estate spans ~440 IT-led applications — from front-to-back trading and risk platforms to market-facing scheduling, settlement and energy data systems — plus a large business-built application landscape. The project consolidates the client's application services under a single managed services partner, covering both production operations (Run) and change delivery (Build) across six application areas, with delivery anchored in Switzerland, Spain and India.\n\nYou will join the cloud reliability team that operates the AWS platform underpinning the application estate, owning availability, observability and operational automation while running a 24×7 on-call rotation covering time-critical market processes.\n\n*Candidate should be open to work 5 days from EPAM office/Client office. Candidate must be available to attend minimum 1 face to face Interview from any EPAM office.*\n\n**Responsibilities**\n\n* Design and operate AWS cloud infrastructure for the area's applications\n* Implement and maintain Infrastructure as Code\n* Manage IAM, networking and compute services\n* Support application deployments and release activities\n* Participate in the on-call rotation for owned infrastructure\n* Apply cloud security and cost-governance standards\n* Maintain infrastructure documentation and configuration records\n\n**Requirements**\n\n* Bachelor's degree in Computer Science, Software Engineering or a related field\n* Proficiency in Python (5+ years of experience) with the capability to read, debug and apply fixes to cloud-hosted Python services\n* Background in AWS cloud engineering\n* Expertise in core AWS services, including EC2, VPC and IAM, as well as S3 and CloudWatch\n* Skills in Infrastructure as Code using Terraform or equivalent\n* Familiarity with CI/CD tooling and deployment support\n* Competency in scripting with Bash\n* Understanding of ITIL foundations, including incident and change management\n* English proficiency at an Upper-Intermediate level (B2) or higher\n\n**Nice to have**\n\n* AWS certification\n* Knowledge of SQL and relational database troubleshooting\n* Familiarity with Anthropic Claude\n* Experience with Gen AI-Assisted Development\n\n**We offer**\n\n* Opportunity to work on technical challenges that may impact across geographies\n* Vast opportunities for self-development: online university, knowledge sharing opportunities globally, learning opportunities through external certifications\n* Opportunity to share your ideas on international platforms\n* Sponsored Tech Talks & Hackathons\n* Unlimited access to LinkedIn learning solutions\n* Possibility to relocate to any EPAM office for short and long-term projects\n* Focused individual development\n* Benefit package:\n  + Health benefits\n  + Retirement benefits\n  + Paid time off\n  + Flexible benefits\n* Forums to explore beyond work passion (CSR, photography, painting, sports, etc.)\n\n**Recruitment fraud warning: EPAM does not charge any fee or request any payment at any stage of its recruitment process. Report any such request to** **JoinUs@epam.com.**",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "review",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: across, application, applications, automation, aws",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "joinus@epam.com",
+    "subject": "Application for Senior Python Cloud Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at EPAM Systems,\n\nI am writing to apply for the Senior Python Cloud Engineer role. I am a Senior Software Engineer, 7+ years, and my background in across, application, applications matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "92dab3361069": {
    "id": "92dab3361069",
@@ -24246,15 +24280,32 @@
    "emails": [],
    "description": "Porch Group is a leading vertical software and insurance platform and is positioned to be the best partner to help homebuyers move, maintain, and fully protect their homes. We offer differentiated products and services, with homeowners insurance at the center of this relationship. We differentiate and look to win in the massive and growing homeowners insurance opportunity by\n\n1) providing the best services for homebuyers\n\n2) led by advantaged underwriting in insurance\n\n3) to protect the whole home\n\nAs a leader in the home services software-as-a-service (“SaaS”) space, we’ve built deep relationships with approximately 30 thousand companies that are key to the home-buying transaction, such as home inspectors, mortgage companies, and title companies.\n\nIn 2020, Porch Group rang the Nasdaq bell and began trading under the ticker symbol PRCH. We are looking to build a truly great company and are JUST GETTING STARTED.\n\nJob Title: **Sr. Security Engineer**\n\nLocation: **India**\n\nWorkplace Type: **Remote**\n\n**Job Summary**\n---------------\n\n  \n\nThe future is bright for the Porch Group, and we'd love for you to be a part of it as our **Sr. Security Engineer** .\n\nThe **Sr. Security Engineer** plays a critical role in safeguarding Porch's digital assets and reputation against security breaches, cyber-attacks, and unauthorized access, ensuring the integrity, confidentiality, and availability of our information systems. You will design, implement, and maintain security measures that protect Porch's cloud workloads, identities, networks, and data, while analyzing threats, developing mitigation strategies, and responding to security incidents. This role works across all security domains with a focus on software security and application testing: embedding security into the software development lifecycle and cloud delivery pipelines, performing penetration tests and application assessments, and translating findings into clear, practical guidance for developers. You will collaborate with cross-functional teams across Porch's business units to ensure compliance with our security policy and regulatory requirements. We are looking for a well-rounded engineer who is a team player with a can-do attitude.\n\n  \n\n**What You Will Do As A Sr. Security Engineer**\n-----------------------------------------------\n\n  \n\n* Partner with software engineering teams to embed security throughout the SDLC, integrating and tuning automated testing in pipelines (SAST, DAST, software composition analysis, secrets detection, infrastructure-as-code, and container scanning) so issues are found early with minimal friction for developers\n* Secure cloud-hosted applications and delivery pipelines (AWS, GCP, Azure), including IAM and least privilege, secrets management, infrastructure-as-code and container security, and cloud configuration reviews\n* Plan and perform penetration tests and security assessments of applications, APIs, and cloud-hosted services\n* Translate assessment and penetration test results into clear, prioritized, actionable remediation guidance, walk development teams through root causes and fixes, and track findings through retest and closure\n* Assess applications and major changes for production readiness, define release security criteria, and provide risk-based go-live recommendations, including security design reviews of AI and agent architectures\n* Improve dependency management, build and pipeline integrity, source control protections, and third-party component risk\n* Help define requirements for, and standardize, web application firewall and application protection capabilities across multiple business units; operate, tune, and monitor WAFs (e.g., Cloudflare or equivalent) and use their telemetry to identify and respond to attacks\n* Assess and monitor the risks of GenAI/LLM platforms and AI-powered vendor tools, support AI governance, and help engineering teams secure agentic systems, including MCP servers, tool access, and agent identities and credentials\n* Support vulnerability and exposure management across endpoints, cloud workloads, and applications, and administer and tune email security controls (Checkpoint, Microsoft, SPF/DKIM/DMARC)\n* Participate in the incident response rotation, support investigations and remediation in any security domain, and contribute to post-incident reviews\n* Contribute to vendor security assessments, customer security questionnaires, and framework and regulatory compliance activities (e.g., CIS Controls and insurance regulatory cybersecurity requirements)\nHelp develop and maintain security policies, standards, procedures, and runbooks, deliver security awareness training, and provide technical mentorship to teammates  \n\n  \n\n**What You Will Bring As A Sr. Security Engineer**\n--------------------------------------------------\n\n  \n\n* Bachelor's degree in Computer Science, Information Security, or a related field, or equivalent practical experience\n* **5+ years of experience** in **application security, product security, cloud security** , or a similar role\n* Hands-on experience performing **penetration tests** of web applications and APIs, including manual testing with tools such as **Burp Suite** , and strong knowledge of the **OWASP Top 10, OWASP ASVS** , and common vulnerability classes\n* Demonstrated ability to explain vulnerabilities and remediation to software engineers and to help teams fix findings, not just report them\n* Experience working with software delivery teams to shift security left, including SDLC security practices, threat modeling, and integrating security tooling into **CI/CD** pipelines\n* Experience with **cloud security** in AWS, Azure, or GCP, including IAM and least privilege, secrets management, container security, and securing infrastructure-as-code (e.g., Terraform, CloudFormation)\n* Experience evaluating whether applications are ready to go live, reviewing architecture, code, configuration, and test results to make risk-based recommendations\n* Ability to read and review code in one or more modern languages (e.g **., Python, JavaScript/TypeScript, Java, C#, Go** ) and familiarity with modern frameworks, containers, and APIs\n* Knowledge of **authentication** and authorization standards (OAuth 2.0, OIDC, SAML), encryption techniques, and PKI\n* Working knowledge of email security, web application firewalls (Cloudflare or equivalent), vulnerability management, incident response, and AI/ML security concepts (prompt injection, data leakage via LLMs, agent and MCP security), with the willingness to deepen it\n* Excellent analytical and problem-solving skills, effective communication skills, and a coaching mindset to collaborate with engineering teams and non-technical audiences\n* Nice to have: professional certifications such as OSCP, GWAPT, GWEB, CSSLP, CISSP, or CEH; cloud certifications (AWS, Azure, GCP) or DevSecOps training\n* Nice to have: experience securing agentic systems or AI-enabled applications, testing AI systems (e.g., prompt injection and jailbreak testing), or evaluating third-party AI/GenAI vendor integrations\n* Nice to have: experience running security awareness or developer training programs, email security programs, or vendor security assessments\n* Proven experience working with US based business teams\n* Excellent written and communication skills in English language\n* Working Hours: 8 Hours (Excluding breaks)\n\n4 Core US Hours Overlap (7:30pm - 11:30pm IST)\n\n4 flexible hours (IST)\n\nWorkspace: A quiet space to work, an internet connection of at least 30 Mbps download | 10 Mbps upload  \n\n\n\n*The application window for this position is anticipated to close in 2 weeks (10 business days) from December 14, 2026. Please know this may change based on business and interviewing needs.*\n\n**What You Will Get As A Porch Group Team Member**\n--------------------------------------------------\n\n**Pay Range: 2,625,000 - 3,675,000 INR annually**\n\n*Please know your actual pay at Porch will reflect a number of factors among which a",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "review",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "review",
+     "note": "score 98"
     }
-   ]
+   ],
+   "score": 98,
+   "reasons": [
+    "Matched: across, apis, application, applications, assets",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Senior Security Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Porch Group Media,\n\nI am writing to apply for the Senior Security Engineer role. I am a Senior Software Engineer, 7+ years, and my background in across, apis, application matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "a8a3192b0851": {
    "id": "a8a3192b0851",
@@ -24270,15 +24321,32 @@
    "emails": [],
    "description": "Senior AI Solutions Architect – Generative AI & Agentic AI  \nExperience: 8+ years overall IT experience  \nRelevant AI/ML/GenAI Experience: 3–5+ years  \nRole Type: Senior / Architect-level  \nPreferred Cloud Platform: AWS\n\nRole Overview:\n\nWe are looking for an experienced Senior AI Solutions Architect with strong expertise in Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Agentic AI.\n\nThe candidate will be responsible for designing, architecting and guiding the implementation of secure, scalable and production-ready enterprise AI solutions. The role requires a combination of architecture leadership, hands-on technical expertise and the ability to translate business requirements into practical AI-driven solutions.\n\nThe ideal candidate should have experience building enterprise-grade AI platforms, integrating LLMs with structured and unstructured data, implementing intelligent AI agents, and addressing enterprise security, governance, performance and scalability requirements.\n\nThe candidate should present the architecture, technology choices, security controls, data flow and implementation strategy.\n\nKey Responsibilities:\n\nA. Enterprise AI Architecture\n\n* Design end-to-end enterprise AI and Generative AI architectures.\n\n* Define scalable, secure and highly available AI solution architectures.\n\n* Establish architectural standards, technology selection and implementation guidelines.\n\n* Design AI platforms integrating enterprise applications, APIs, databases and external services.\n\n* Evaluate cloud-based, private and open-source LLM deployment approaches.\n\n* Define architecture patterns for multi-tenant and sensitive-data environments.\n\nB. Generative AI & LLM Engineering\n\n* Architect and implement LLM-powered applications using commercial and open-source models.\n\n* Design and implement RAG pipelines, including document ingestion, chunking, embeddings, vector search, hybrid search and reranking.\n\n* Work with prompt engineering, context management and structured LLM outputs.\n\n* Evaluate and optimize models for accuracy, latency, scalability and cost.\n\n* Design model abstraction and routing strategies to support multiple LLM providers.\n\nC. Agentic AI & AI Orchestration\n\n* Design and implement autonomous and semi-autonomous AI agents.\n\n* Build multi-agent workflows and orchestration mechanisms.\n\n* Implement tool calling, function calling and integration with enterprise systems.\n\n* Understand and apply Model Context Protocol (MCP) and agent-to-tool integration patterns.\n\n* Work with frameworks such as LangChain, LangGraph, LlamaIndex, Semantic Kernel or equivalent.\n\n* Implement human-in-the-loop workflows, approval mechanisms and controlled agent execution.\n\nD. AWS & Cloud AI Services\n\n* Strong hands-on experience with AWS cloud architecture and services.\n\n* Experience with Amazon Bedrock, including:\n\n◦ Foundation Models and model selection.\n\n◦ Bedrock Knowledge Bases.\n\n◦ Bedrock Guardrails.\n\n◦ Bedrock Agents and AgentCore.\n\n◦ Bedrock Evaluations.\n\n* Design secure AI workloads using IAM, KMS, Secrets Manager, VPC and PrivateLink.\n\n* Integrate AI services with AWS Lambda, ECS, S3, API Gateway, Aurora and other enterprise services.\n\n* Understand AWS monitoring, logging, governance and cost management.\n\nE. AI Security, Governance & Compliance\n\n* Design secure AI architectures for sensitive and confidential enterprise data.\n\n* Implement data privacy, PII masking, encryption and data minimisation.\n\n* Define authentication, authorisation, RBAC and tenant-level data isolation.\n\n* Address prompt injection, data leakage, insecure tool execution and excessive agent permissions.\n\n* Establish AI governance, auditability and responsible AI practices.\n\n* Understand data residency, model provider data handling and enterprise security requirements.\n\nF. AI Evaluation, LLMOps & Observability\n\n* Design evaluation frameworks to measure LLM accuracy, relevance, groundedness and response quality.\n\n* Implement automated evaluation pipelines and custom evaluation harnesses.\n\n* Work with Bedrock Evaluations and other LLM evaluation tools.\n\n* Establish prompt and model versioning, regression testing and continuous evaluation.\n\n* Implement tracing, monitoring, logging and performance observability.\n\n* Monitor token consumption, latency, model costs and application reliability.\n\nG. Technical Leadership & Delivery\n\n* Lead technical discussions, architecture reviews and solution design sessions.\n\n* Translate business requirements into technical architecture and implementation roadmaps.\n\n* Guide development teams and review code and architectural decisions.\n\n* Create architecture documents, solution diagrams, technical specifications and PoCs.\n\n* Work closely with business stakeholders, security teams and infrastructure teams.\n\n* Mentor engineers and establish best practices for enterprise AI development.\n\n3. Mandatory Technical Skills:\n\nArea\n\nRequired Skills\n\nProgramming\n\nStrong Python experience\n\nBackend\n\nFastAPI, REST APIs, microservices\n\nGenerative AI\n\nLLMs, prompt engineering, RAG\n\nAI Frameworks\n\nLangChain, LangGraph, LlamaIndex or equivalent\n\nAgentic AI\n\nAI agents, tool calling, orchestration\n\nCloud\n\nAWS architecture and services\n\nAWS AI\n\nAmazon Bedrock, Guardrails, Knowledge Bases\n\nDatabases\n\nSQL, relational databases, vector databases\n\nSecurity\n\nIAM, RBAC, encryption, data privacy\n\nArchitecture\n\nDistributed systems, scalability, high availability\n\nEngineering\n\nDocker, CI/CD, Git, deployment practices\n\n4. Preferred / Good-to-Have Skills\n\n* AWS Bedrock AgentCore and advanced agentic AI implementations.\n\n* Model Context Protocol (MCP) and enterprise tool integration.\n\n* Bedrock Evaluations and custom LLM evaluation harnesses.\n\n* LLMOps, AgentOps and AI observability platforms.\n\n* Experience with vector databases such as pgvector, OpenSearch, Pinecone, Weaviate or Qdrant.\n\n* Experience with open-source models such as Llama, Mistral and Gemma.\n\n* Experience with Ollama, vLLM or other model-serving technologies.\n\n* Knowledge of Azure OpenAI and Google Vertex AI.\n\n* Experience with document intelligence, OCR and enterprise knowledge management.\n\n* Familiarity with responsible AI, AI governance and compliance frameworks.\n\n5. Experience & Qualifications\n\n* 8–12+ years of overall software engineering, solution architecture or technology experience.\n\n* At least 3–5+ years of relevant experience in AI/ML/Generative AI.\n\n* Demonstrated experience designing and delivering production-grade AI/LLM solutions.\n\n* Strong understanding of enterprise application architecture, APIs, databases and cloud infrastructure.\n\n* Experience leading technical teams and architecture initiatives.\n\n* Bachelor's or Master's degree in Computer Science, Information Technology, Engineering or a related discipline.\n\n6. Expected Candidate Profile\n\nThe candidate should be an architect-level professional who can independently:\n\n* Design an enterprise-wide Generative AI architecture.\n\n* Build secure RAG-based applications over structured and unstructured enterprise data.\n\n* Architect AI agents and multi-agent workflows.\n\n* Evaluate and integrate different LLMs and AI service providers.\n\n* Design secure AWS Bedrock-based AI solutions.\n\n* Establish evaluation, governance, monitoring and optimisation practices.\n\n* Guide engineering teams from architecture and PoC through production deployment.\n\nImportant: This is not a prompt-engineering-only or chatbot-development role. We are looking for someone with strong solution architecture capabilities who can also validate designs through hands-on implementation.\n\nThe candidate should present the architecture, technology choices, security controls, data flow and implementation strategy.\n\nPay: ₹80,000.00 - ₹120,000.00 per month\n\nExperience:\n\n* AI Architect: 7 years (Required)\n\nWork Location: Remote",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "review",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: agent, agents, apis, applications, architectural",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for AI Architect - Taniya Malviya",
+    "body": "Dear Hiring Team at Technology Next,\n\nI am writing to apply for the AI Architect role. I am a Senior Software Engineer, 7+ years, and my background in agent, agents, apis matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "108543a5ac19": {
    "id": "108543a5ac19",
@@ -24294,15 +24362,32 @@
    "emails": [],
    "description": "Porch Group is a leading vertical software and insurance platform and is positioned to be the best partner to help homebuyers move, maintain, and fully protect their homes. We offer differentiated products and services, with homeowners insurance at the center of this relationship. We differentiate and look to win in the massive and growing homeowners insurance opportunity by\n\n1) providing the best services for homebuyers\n\n2) led by advantaged underwriting in insurance\n\n3) to protect the whole home\n\nAs a leader in the home services software-as-a-service (“SaaS”) space, we’ve built deep relationships with approximately 30 thousand companies that are key to the home-buying transaction, such as home inspectors, mortgage companies, and title companies.\n\nIn 2020, Porch Group rang the Nasdaq bell and began trading under the ticker symbol PRCH. We are looking to build a truly great company and are JUST GETTING STARTED.\n\nJob Title: **Sr. Security Engineer**\n\nLocation: **India**\n\nWorkplace Type: **Remote**\n\n**Job Summary**\n---------------\n\nThe future is bright for the Porch Group, and we'd love for you to be a part of it as our **Sr. Security Engineer**.\n\nThe **Sr. Security Engineer** plays a critical role in safeguarding Porch's digital assets and reputation against security breaches, cyber-attacks, and unauthorized access, ensuring the integrity, confidentiality, and availability of our information systems. You will design, implement, and maintain security measures that protect Porch's cloud workloads, identities, networks, and data, while analyzing threats, developing mitigation strategies, and responding to security incidents. This role works across all security domains with a focus on software security and application testing: embedding security into the software development lifecycle and cloud delivery pipelines, performing penetration tests and application assessments, and translating findings into clear, practical guidance for developers. You will collaborate with cross-functional teams across Porch's business units to ensure compliance with our security policy and regulatory requirements. We are looking for a well-rounded engineer who is a team player with a can-do attitude.\n\n**What You Will Do As A Sr. Security Engineer**\n-----------------------------------------------\n\n  \n\n* Partner with software engineering teams to embed security throughout the SDLC, integrating and tuning automated testing in pipelines (SAST, DAST, software composition analysis, secrets detection, infrastructure-as-code, and container scanning) so issues are found early with minimal friction for developers\n* Secure cloud-hosted applications and delivery pipelines (AWS, GCP, Azure), including IAM and least privilege, secrets management, infrastructure-as-code and container security, and cloud configuration reviews\n* Plan and perform penetration tests and security assessments of applications, APIs, and cloud-hosted services\n* Translate assessment and penetration test results into clear, prioritized, actionable remediation guidance, walk development teams through root causes and fixes, and track findings through retest and closure\n* Assess applications and major changes for production readiness, define release security criteria, and provide risk-based go-live recommendations, including security design reviews of AI and agent architectures\n* Improve dependency management, build and pipeline integrity, source control protections, and third-party component risk\n* Help define requirements for, and standardize, web application firewall and application protection capabilities across multiple business units; operate, tune, and monitor WAFs (e.g., Cloudflare or equivalent) and use their telemetry to identify and respond to attacks\n* Assess and monitor the risks of GenAI/LLM platforms and AI-powered vendor tools, support AI governance, and help engineering teams secure agentic systems, including MCP servers, tool access, and agent identities and credentials\n* Support vulnerability and exposure management across endpoints, cloud workloads, and applications, and administer and tune email security controls (Checkpoint, Microsoft, SPF/DKIM/DMARC)\n* Participate in the incident response rotation, support investigations and remediation in any security domain, and contribute to post-incident reviews\n* Contribute to vendor security assessments, customer security questionnaires, and framework and regulatory compliance activities (e.g., CIS Controls and insurance regulatory cybersecurity requirements)\n* Help develop and maintain security policies, standards, procedures, and runbooks, deliver security awareness training, and provide technical mentorship to teammates\n\n**What You Will Bring As A Sr. Security Engineer**\n--------------------------------------------------\n\n  \n\n* Bachelor's degree in Computer Science, Information Security, or a related field, or equivalent practical experience\n* **5+ years of experience** in **application security, product security, cloud security**, or a similar role\n* Hands-on experience performing **penetration tests** of web applications and APIs, including manual testing with tools such as **Burp Suite**, and strong knowledge of the **OWASP Top 10, OWASP ASVS**, and common vulnerability classes\n* Demonstrated ability to explain vulnerabilities and remediation to software engineers and to help teams fix findings, not just report them\n* Experience working with software delivery teams to shift security left, including SDLC security practices, threat modeling, and integrating security tooling into **CI/CD** pipelines\n* Experience with **cloud security** in AWS, Azure, or GCP, including IAM and least privilege, secrets management, container security, and securing infrastructure-as-code (e.g., Terraform, CloudFormation)\n* Experience evaluating whether applications are ready to go live, reviewing architecture, code, configuration, and test results to make risk-based recommendations\n* Ability to read and review code in one or more modern languages (e.g**., Python,** **JavaScript/TypeScript,** **Java, C#, Go**) and familiarity with modern frameworks, containers, and APIs\n* Knowledge of **authentication** and authorization standards (OAuth 2.0, OIDC, SAML), encryption techniques, and PKI\n* Working knowledge of email security, web application firewalls (Cloudflare or equivalent), vulnerability management, incident response, and AI/ML security concepts (prompt injection, data leakage via LLMs, agent and MCP security), with the willingness to deepen it\n* Excellent analytical and problem-solving skills, effective communication skills, and a coaching mindset to collaborate with engineering teams and non-technical audiences\n* Nice to have: professional certifications such as OSCP, GWAPT, GWEB, CSSLP, CISSP, or CEH; cloud certifications (AWS, Azure, GCP) or DevSecOps training\n* Nice to have: experience securing agentic systems or AI-enabled applications, testing AI systems (e.g., prompt injection and jailbreak testing), or evaluating third-party AI/GenAI vendor integrations\n* Nice to have: experience running security awareness or developer training programs, email security programs, or vendor security assessments\n* Proven experience working with US based business teams\n* Excellent written and communication skills in English language\n* Working Hours: 8 Hours (Excluding breaks)\n\n4 Core US Hours Overlap (7:30pm - 11:30pm IST)\n\n4 flexible hours (IST)\n\n* Workspace: A quiet space to work, an internet connection of at least 30 Mbps download | 10 Mbps upload\n\n*The application window for this position is anticipated to close in 2 weeks (10 business days) from December 14, 2026. Please know this may change based on business and interviewing needs.*\n\n**What You Will Get As A Porch Group Team Member**\n--------------------------------------------------\n\n**Pay Range: 2,625,000 - 3,675,000 INR annually**\n\n*Please know your actual pay at Porch will reflect a number of factors among which are your work",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "review",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "review",
+     "note": "score 98"
     }
-   ]
+   ],
+   "score": 98,
+   "reasons": [
+    "Matched: across, apis, application, applications, assets",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Senior Security Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Porch Group,\n\nI am writing to apply for the Senior Security Engineer role. I am a Senior Software Engineer, 7+ years, and my background in across, apis, application matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "f127eff0c7a5": {
    "id": "f127eff0c7a5",
@@ -24318,15 +24403,37 @@
    "emails": [],
    "description": "### About the Role\n\nAgents only create value when they work in a real business. As a Forward Deployed Engineer on Managed Agents, you own that outcome end to end - from a customers workflow to a production agent to measurable results. You operate as a Team of One, working directly with agencies, affiliates and enterprise customers.\n\nYou also act as the Applied AI engineer for our Digital Natives segment: AI-first companies building on HighLevel who need a peer engineer, not an account manager. You are not handing off tickets. When an agent needs a fix or a new feature, you ship it.\n\n### What You'll Do\n\n#### Customer & Affiliate Deployments\n\n* Translate customer workflows (lead qualification, booking, follow-up, support, reactivation) into production Managed Agents\n* Own each deployment end to end: scoping, build, evaluation, integration and go-live\n* Give affiliate partners reference builds, technical demos and fast answers so they can sell and deploy agents with confidence\n\n#### Applied AI - Digital Natives\n\n* Be the technical partner for AI-first customers: discovery, architecture reviews and advanced agent patterns (multi-agent flows, custom tools, evals at scale)\n* Go deep with their engineers on model choice, agent design, cost and latency\n\n#### Fix & Extend Agents\n\n* Debug, patch and add features to required agents and the platform underneath them - shipped through engineering review, not workarounds\n* Build the prompts, tools and integrations each deployment needs across HighLevel APIs, webhooks, CRMs, calendars, telephony and messaging channels\n\n#### Design for Scale, Cost & Performance\n\n* Reason through token consumption, inference cost, latency and reliability for every agent you ship. The goal: agents that work efficiently at customer scale.\n\n#### Operational Excellence\n\n* Instrument agents with monitoring and telemetry, and triage incidents as volumes grow\n* Build evaluation loops with agreed success metrics for continuous quality improvement\n* Turn repeated field work into reusable templates, tooling and product feedback\n* Maintain clear, repeatable playbooks so agencies, affiliates and partners can deploy without you\n\n### Minimum Qualifications\n\n* 4-7 years of experience in software engineering, application development or building production-grade systems.\n* Demonstrated track record of shipping production systems\n* Hands-on experience building LLM applications: prompting, tool calling, RAG, agent orchestration and evaluation\n* Strong API and integration skills: REST, webhooks, OAuth and debugging across systems you dont own\n* Comfortable in front of customers - able to run discovery and explain trade-offs to technical and non-technical audiences\n* High ownership mindset; operates well with minimal supervision\n* Comfortable with ambiguity and fast iteration cycles\n\n### Preferred Qualifications\n\n* Prior forward-deployed, solutions engineering or technical consulting experience\n* Experience working with AI-first or digital-native engineering teams\n* Voice AI experience: telephony, speech-to-text, text-to-speech and latency tuning\n* Background in CRM, marketing automation or agency/SMB SaaS, ideally on HighLevel\n* Portfolio or GitHub showcasing deployed agents or systems\n* Stack: Node.js / TypeScript Python\n\n### What Success Looks Like\n\n* Consistently reduces time from customer kickoff to an agent in production\n* Ships production-grade agents, not demos\n* Balances quality, latency and cost in every deployment\n* Field learnings turn into shipped product improvements and reusable templates\n\n### Why Youll Love Working Here\n\n* **Massive Impact:** Your work directly affects millions of businesses worldwide\n* **High Autonomy:** We trust builders to own outcomes, not just tasks\n* **Remote-First:** Work from anywhere; we measure results, not hours\n* **AI-Native Stack:** Latest tooling to accelerate building and experimentation\n* **Builder Culture:** We value speed, ownership, clarity of thought, and execution\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: Development, Intelligence, Application, SMB",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Orchestration",
+    "Python",
+    "Consulting",
+    "Monitoring"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr. SDE (Forward Deployment Engineer) - Taniya Malviya",
+    "body": "Dear Hiring Team at Highlevel Llc,\n\nI am writing to apply for the Sr. SDE (Forward Deployment Engineer) role. I am a Senior Software Engineer, 7+ years, and my background in Development, Intelligence, Application matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "2c292eb069a6": {
    "id": "2c292eb069a6",
@@ -24342,15 +24449,39 @@
    "emails": [],
    "description": "* Design, develop, and test software applications using the Fircosoft platform.\n  \n* Collaborate with cross-functional teams to identify and prioritize project requirements.\n  \n* Develop high-quality, reliable, and scalable software solutions.\n  \n* Troubleshoot and resolve technical issues efficiently.\n  \n* Participate in code reviews and contribute to improving overall code quality.\n  \n* Stay updated with the latest trends and technologies in the field of software development.\n  \n\n  \n\n### Disclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "low_match",
+     "note": "score 12"
     }
-   ]
+   ],
+   "score": 12,
+   "reasons": [
+    "Matched: Javascript",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Server",
+    "Microsoft",
+    "Microsoft Dynamics",
+    "XML",
+    ".Net",
+    "SQL"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Fircosoft Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Clifyx Technology,\n\nI am writing to apply for the Fircosoft Developer role. I am a Senior Software Engineer, 7+ years, and my background in Javascript matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "032a291c46f6": {
    "id": "032a291c46f6",
@@ -24366,15 +24497,39 @@
    "emails": [],
    "description": "The Open Source team builds and stewards OpenZeppelin Contracts and our other libraries, tools and standards across Ethereum, Stellar, Canton and a growing set of networks. Within it, the Ecosystems and Partnerships function works with L1 and L2 foundations, protocol teams, asset issuers and technology partners (systems integrators, cloud providers and financial technology firms) on secure development, standards and security programs that help entire ecosystems grow securely. As Solutions Architect Lead, you will own the technical side of the team's most important deals and partnerships, turning what a customer or partner wants to achieve into a solution they can buy and we can deliver.\n\n### Responsibilities\n\n* Lead technical discovery with foundations, protocol teams, issuers and partners, and turn their goals into solution designs and reference architectures.\n* Choose the right mix of OpenZeppelin libraries, standards and services for each customer, on EVM and non-EVM networks, and build demos and proofs of concept that show it working.\n* Own the technical scope of proposals, statements of work and grant applications (workstreams, estimates, milestones and risks), and flag scope that is unclear or outside our strengths before it is signed.\n* Be the technical counterpart for systems integrators, cloud providers and financial technology partners: joint solution designs, RFP responses, enablement and repeatable joint offers.\n* Hand signed work to our engineering, security and customer success teams with clear context, and stay close through the first phase of key programs.\n* Build the blueprints, scoping templates and estimation models the team sells with, coach sellers on technical discovery, and represent OpenZeppelin at workshops and conferences.\n\n### Requirements\n\n* 7+ years in technical roles such as software engineering, solutions architecture or sales engineering, including 3+ years in customer-facing pre-sales or solutions work.\n* Hands-on blockchain experience: you have built or designed systems with smart contracts (Solidity and the EVM at minimum) and can earn credibility with core developers on token standards, key management and security trade-offs.\n* A track record of scoping and winning complex engagements in the six and seven figures, including writing the technical sections of proposals and statements of work.\n* Experience working with systems integrators, cloud providers or technology alliances on joint solutions.\n* The ability to explain complex systems to very different audiences, from a chains core developers to a banks innovation lead, in writing and in the room.\n* Sound judgment on scope: you know when to say no, and how to protect delivery without losing the deal.\n* Ownership in a remote, fast-moving team, and excellent written and spoken English.\n\n### Nice to have\n\n* Experience with non-EVM smart contract platforms, such as Rust-based environments (for example Stellars Soroban), Daml on Canton, Cairo, or zero-knowledge languages.\n* A background in capital markets or financial technology: tokenized securities, deposits or funds, stablecoins, or payment rails.\n* Familiarity with standards for regulated assets and vaults (such as ERC-3643, ERC-4626 and ERC-7540), account abstraction, or agentic payments (such as x402).\n* Prior work at a systems integrator, a cloud providers blockchain practice, an L1 or L2 foundation, or an infrastructure company.\n* A security background: audits, threat modeling or a secure development lifecycle.\n* Public speaking experience: conference talks, webinars or technical workshops.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "low_match",
+     "note": "score 25"
     }
-   ]
+   ],
+   "score": 25,
+   "reasons": [
+    "Matched: Open source, Source",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Logistics",
+    "Technology",
+    "Open",
+    "Currency",
+    "Sourcing",
+    "Auditing"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Solutions Architect Lead, Open Source - Taniya Malviya",
+    "body": "Dear Hiring Team at Openzeppelin,\n\nI am writing to apply for the Solutions Architect Lead, Open Source role. I am a Senior Software Engineer, 7+ years, and my background in Open source, Source matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "0ded9d94f4ef": {
    "id": "0ded9d94f4ef",
@@ -24390,15 +24545,36 @@
    "emails": [],
    "description": "Job\\_Description\":\" \n\nThis is a remote position.\n\nRequired Qualifications   \n\n* Experience: [4+ / 5-7+] years of professional full-stack or backend-heavy software engineering experience delivering production web applications (beyond POCs or prototypes).\n* Core Stack: Strong hands-on proficiency in  Python ,  Django , and  Django REST Framework , including ORM optimization, migrations, authentication/permissions, caching, and asynchronous task processing (e.g., Celery/Redis).\n* Frontend: Practical experience building responsive UIs with modern JavaScript/TypeScript frameworks ( [React / Next.js / Vue] confirm exact target) plus HTML/CSS and API integration.\n* Databases & APIs: Solid command of relational databases (  PostgreSQL / MySQL) and SQL optimization, plus experience designing clean third-party SaaS and REST/webhook integrations.\n* Extensive Applied AI Experience:   \n  + Proven production experience integrating LLM APIs (especially  Anthropic / Claude ; OpenAI or Bedrock also relevant), designing structured prompts, tool-calling interfaces, and  RAG architectures .\n  + Daily fluency with  AI coding tools (e.g., Claude Code, Cursor, GitHub Copilot) paired with strong judgmentable to spot hallucinations, subtle security flaws, and architectural drift rather than rubber-stamping generated code.\n  + Experience evaluating AI outputs (source grounding, test cases, latency, and cost optimization).\n  + Cloud & Delivery: Experience deploying Python applications on  AWS (or comparable cloud), containerization (  Docker ),  Git , and automated  CI/CD pipelines (ideally  GitHub Actions ).\n  + Mindset: Outcome-oriented builder with strong communication skills who cares about reliability, cost discipline, and solving real user problems.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "review",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: Development, Stack, GIT, MySQL, Software testing",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "HTML",
+    "Postgresql",
+    "Case"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full Stack Python Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at E Tech Software,\n\nI am writing to apply for the Full Stack Python Developer role. I am a Senior Software Engineer, 7+ years, and my background in Development, Stack, GIT matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "b23ba7b6fead": {
    "id": "b23ba7b6fead",
@@ -24414,15 +24590,39 @@
    "emails": [],
    "description": "MACC, a division of Harris, is seeking a Senior Software Engineer with deep expertise in MSSQL, REST APIs, C# (.NET Core), and Angular (TypeScript, HTML, CSS). You will shape the architecture of our billing platform, lead complex projects from design to delivery, and raise the bar for engineering quality across the team.\n\nThis remote role welcomes candidates anywhere in Canada and the US. Travel of about 10% is required, mainly for our AGM in Eastern Nebraska. Candidates must hold a current, valid passport and be legally eligible to travel into the United States, either through a passport-based visa exemption or by holding any required travel visas.\n\n**AI & Innovation Mindset**\n\nWe use emerging technologies to improve how we work, serve our customers, and drive business outcomes. You bring curiosity and a track record of adopting AI tools that improve workflows, solve problems, and increase efficiency.\n\nYou use AI-enabled technologies every day, including copilots, chat-based AI assistants, and automation tools. You also help shape how the team adopts them: setting good practices, reviewing AI-assisted code with care, and keeping our work within security and compliance standards.\n\n**What your impact will be**\n\n* Lead the design and architecture of new features and services, from database to API to front end.\n\n* Make and document technical decisions, weighing scalability, security, performance, and maintainability.\n\n* Own the performance and health of our MSSQL databases, including data modeling, indexing, and query optimization at scale.\n\n* Set standards for how we design, version, and secure RESTful APIs and third-party integrations.\n\n* Guide front-end architecture and patterns across our Angular applications.\n\n* Break down large initiatives into deliverable work, and partner with product and leadership on scope, estimates, and roadmap.\n\n* Lead the investigation of complex production issues and drive root-cause fixes.\n\n* Mentor engineers at every level through code reviews, pairing, and technical guidance.\n\n* Drive improvements to engineering practices, including testing, CI/CD, code quality, and modernization of legacy systems.\n\n* Evaluate new technologies and recommend where they can benefit our products and team.\n\n**What we are looking for**\n\n* Associate degree or higher in Computer Science, Engineering, or a related field, or equivalent experience.\n\n* 10+ years of professional software development experience, including leading the technical design of production systems.\n\n* Expert-level MSSQL skills, including data modeling, performance tuning, and complex stored procedures.\n\n* Deep experience designing, building, and securing REST APIs and system integrations.\n\n* Advanced proficiency in C# and .NET Core, including design patterns and application architecture.\n\n* Strong experience building and maintaining large Angular applications with TypeScript, HTML, and CSS.\n\n* Solid grasp of automated testing, CI/CD, and source control best practices.\n\n* A track record of mentoring developers and leading through code reviews and technical discussions.\n\n* Exceptional problem-solving skills, sound judgment, and attention to detail.\n\n* Excellent communication skills, including explaining technical tradeoffs to non-technical stakeholders.\n\n* Ability to work autonomously, set priorities, and lead multiple efforts at once.\n\n**What would make you stand out**\n\n* Experience architecting and operating cloud solutions on Azure or AWS.\n\n* Experience leading a team through Agile delivery, including planning, estimation, and retrospectives.\n\n* Experience building CI/CD pipelines with GitHub Actions or similar tools.\n\n* Experience modernizing legacy applications or migrating systems to new platforms.\n\n* Background in billing, telecommunications, or utility software.\n\n* Experience applying AI tools to engineering workflows at a team level.\n\n**What we can offer**\n\n* 3 weeks of vacation and 5 personal days\n\n* Comprehensive medical, dental, and vision benefits from your first day of employment\n\n* Employee stock ownership and RRSP/401(k) matching programs\n\n* Lifestyle rewards\n\n* Remote work, and more\n\n**About MACC**\n\nTelecommunication companies of all sizes across the United States use MACCs billing system. Our products help clients reach new levels of efficiency through integration and process automation. Professional, dedicated customer care teams support every product, so our clients get the outstanding service they deserve. We also offer the stability of a growing company with more than 45 years of experience.\n\n**About Harris**\n\nHarris is a leading provider of mission-critical software to the public sector in North America. As a wholly owned subsidiary of Constellation Software Inc. (\"CSI\", TSX: CSU), Harris is the cornerstone of CSIs investment in utility, local government, school district, public safety, and healthcare software verticals.\n\nOur success comes from investing in our proprietary software and market expertise, and from acquiring businesses that build on or complement our offerings. Harris will continue to grow through reinvestment, both in our people and products and in acquiring new businesses.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "low_match",
+     "note": "score 25"
     }
-   ]
+   ],
+   "score": 25,
+   "reasons": [
+    "Matched: Healthcare, Automation",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Data",
+    "Modeling",
+    "Billing",
+    "Front end",
+    "Data modeling",
+    "Agile"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Principal Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Harris Global Business Services,\n\nI am writing to apply for the Principal Engineer role. I am a Senior Software Engineer, 7+ years, and my background in Healthcare, Automation matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "bfa9bb88ebfc": {
    "id": "bfa9bb88ebfc",
@@ -24438,15 +24638,39 @@
    "emails": [],
    "description": "MACC, a division of Harris, is seeking a Senior Software Engineer with deep expertise in MSSQL, REST APIs, C# (.NET Core), and Angular (TypeScript, HTML, CSS). You will shape the architecture of our billing platform, lead complex projects from design to delivery, and raise the bar for engineering quality across the team.\n\nThis remote role welcomes candidates anywhere in Canada and the US. Travel of about 10% is required, mainly for our AGM in Eastern Nebraska. Candidates must hold a current, valid passport and be legally eligible to travel into the United States, either through a passport-based visa exemption or by holding any required travel visas.\n\n**AI & Innovation Mindset**\n\nWe use emerging technologies to improve how we work, serve our customers, and drive business outcomes. You bring curiosity and a track record of adopting AI tools that improve workflows, solve problems, and increase efficiency.\n\nYou use AI-enabled technologies every day, including copilots, chat-based AI assistants, and automation tools. You also help shape how the team adopts them: setting good practices, reviewing AI-assisted code with care, and keeping our work within security and compliance standards.\n\n**What your impact will be**\n\n* Lead the design and architecture of new features and services, from database to API to front end.\n\n* Make and document technical decisions, weighing scalability, security, performance, and maintainability.\n\n* Own the performance and health of our MSSQL databases, including data modeling, indexing, and query optimization at scale.\n\n* Set standards for how we design, version, and secure RESTful APIs and third-party integrations.\n\n* Guide front-end architecture and patterns across our Angular applications.\n\n* Break down large initiatives into deliverable work, and partner with product and leadership on scope, estimates, and roadmap.\n\n* Lead the investigation of complex production issues and drive root-cause fixes.\n\n* Mentor engineers at every level through code reviews, pairing, and technical guidance.\n\n* Drive improvements to engineering practices, including testing, CI/CD, code quality, and modernization of legacy systems.\n\n* Evaluate new technologies and recommend where they can benefit our products and team.\n\n**What we are looking for**\n\n* Associate degree or higher in Computer Science, Engineering, or a related field, or equivalent experience.\n\n* 10+ years of professional software development experience, including leading the technical design of production systems.\n\n* Expert-level MSSQL skills, including data modeling, performance tuning, and complex stored procedures.\n\n* Deep experience designing, building, and securing REST APIs and system integrations.\n\n* Advanced proficiency in C# and .NET Core, including design patterns and application architecture.\n\n* Strong experience building and maintaining large Angular applications with TypeScript, HTML, and CSS.\n\n* Solid grasp of automated testing, CI/CD, and source control best practices.\n\n* A track record of mentoring developers and leading through code reviews and technical discussions.\n\n* Exceptional problem-solving skills, sound judgment, and attention to detail.\n\n* Excellent communication skills, including explaining technical tradeoffs to non-technical stakeholders.\n\n* Ability to work autonomously, set priorities, and lead multiple efforts at once.\n\n**What would make you stand out**\n\n* Experience architecting and operating cloud solutions on Azure or AWS.\n\n* Experience leading a team through Agile delivery, including planning, estimation, and retrospectives.\n\n* Experience building CI/CD pipelines with GitHub Actions or similar tools.\n\n* Experience modernizing legacy applications or migrating systems to new platforms.\n\n* Background in billing, telecommunications, or utility software.\n\n* Experience applying AI tools to engineering workflows at a team level.\n\n**What we can offer**\n\n* 3 weeks of vacation and 5 personal days\n\n* Comprehensive medical, dental, and vision benefits from your first day of employment\n\n* Employee stock ownership and RRSP/401(k) matching programs\n\n* Lifestyle rewards\n\n* Remote work, and more\n\n**About MACC**\n\nTelecommunication companies of all sizes across the United States use MACCs billing system. Our products help clients reach new levels of efficiency through integration and process automation. Professional, dedicated customer care teams support every product, so our clients get the outstanding service they deserve. We also offer the stability of a growing company with more than 45 years of experience.\n\n**About Harris**\n\nHarris is a leading provider of mission-critical software to the public sector in North America. As a wholly owned subsidiary of Constellation Software Inc. (\"CSI\", TSX: CSU), Harris is the cornerstone of CSIs investment in utility, local government, school district, public safety, and healthcare software verticals.\n\nOur success comes from investing in our proprietary software and market expertise, and from acquiring businesses that build on or complement our offerings. Harris will continue to grow through reinvestment, both in our people and products and in acquiring new businesses.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "low_match",
+     "note": "score 25"
     }
-   ]
+   ],
+   "score": 25,
+   "reasons": [
+    "Matched: Healthcare, Automation",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Data",
+    "Modeling",
+    "Billing",
+    "Front end",
+    "Data modeling",
+    "Agile"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Principal Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Harris Healthcare,\n\nI am writing to apply for the Principal Engineer role. I am a Senior Software Engineer, 7+ years, and my background in Healthcare, Automation matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "c8e12a355c14": {
    "id": "c8e12a355c14",
@@ -24462,15 +24686,32 @@
    "emails": [],
    "description": "**Senior Sitecore Full Stack Developer**  \n\n**Experience:** 7-9+ Years\n\n**Role Overview**\n\nWe are looking for a hands-on **Senior Sitecore Full Stack Developer** to build, enhance, and maintain enterprise web applications across **Sitecore XM Cloud, XM, XP, and SXA**. You will work across the entire stack-developing modern headless frontends with **Next.js and React**, building robust backend services and APIs in **.NET/C#**, and collaborating closely with design, product, and QA teams to ship fast, secure, and scalable digital experiences.\n\n  **Key Responsibilities**  \n\n* **End-to-End Feature Development:** Design, code, test, and deploy full-stack features across Sitecore (XM Cloud, XM, XP, SXA, Content Hub), headless frontends, and .NET backends.\n* **Headless Frontend Engineering:** Build responsive, accessible, and reusable UI components and shared component libraries using Next.js, React, TypeScript, JavaScript, and Sitecore JSS.\n* **Backend & API Development:** Develop and maintain backend integrations, custom services, and RESTful APIs using C#, .NET Core, ASP.NET Core, ASP.NET MVC, Web API, and SQL Server.\n* **Migration & POC Execution:** Build Proof-of-Concept (POC) prototypes and execute hands-on development tasks for migrating legacy Sitecore implementations to Sitecore XM Cloud.\n* **Code Quality & Best Practices:** Write clean, maintainable, and testable code adhering to Sitecore Helix principles, OOP, SOLID, and standard design patterns.\n* **Search & Experimentation:** Implement and tune search experiences using Solr and SearchStax, and integrate A/B testing workflows using tools like GrowthBook.\n* **DevOps & Local Tooling:** Manage content serialization (Sitecore CLI, Unicorn), local container setups (Docker), source control (Git/Bitbucket), and CI/CD pipelines in Azure DevOps.\n* **Team Collaboration:** Partner with UI/UX designers, product managers, and QA engineers in an Agile environment, participate in code reviews, and troubleshoot production issues.\n\n  **Required Skills & Qualifications**  \n\n* **Experience:** 7-9+ years of hands-on full-stack development experience with a strong focus on Sitecore.\n* **Sitecore Stack:** Proficiency in Sitecore XM Cloud, XM, XP, SXA, Headless (JSS), and Content Hub.\n* **Frontend:** Strong hands-on experience with Next.js, React, TypeScript, JavaScript, and jQuery.\n* **Backend:** Solid experience in C#, .NET Core, ASP.NET Core, ASP.NET MVC, Web API, REST, and SQL Server.\n* **Design & Coding Standards:** Practical experience with Helix principles, OOP, SOLID, and design patterns (Repository, Singleton, Factory, Adapter).\n* **Search & A/B Testing:** Working knowledge of Solr, SearchStax, and experimentation tools like GrowthBook.\n* **DevOps & Tools:** Hands-on familiarity with Azure DevOps, Git, Bitbucket, Sitecore CLI, Unicorn, Docker, IIS, Postman, and Swagger.\n\n  **Good to Have / Certifications**  \n\n**Sitecore Certifications:**   Sitecore XM Cloud Certification, Sitecore 9.3/10 Platform Associate Developer, Sitecore Content Hub Admin & Developer, or Sitecore AI CMS Certification.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "review",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: accessible, across, api, apis, applications",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Contractor - SiteCore - Taniya Malviya",
+    "body": "Dear Hiring Team at Yash Technologies,\n\nI am writing to apply for the Contractor - SiteCore role. I am a Senior Software Engineer, 7+ years, and my background in accessible, across, api matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "8c3472aefd71": {
    "id": "8c3472aefd71",
@@ -24486,15 +24727,35 @@
    "emails": [],
    "description": "About the Company:\n\nNetomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalable management of AI agents for any CX use case. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences. \n\nWant to be part of the AI revolution and transform how the world s largest global brands do business Join us! \n\nWe are looking for a skilled Frontend Engineer with strong expertise in modern JavaScript frameworks, hands-on experience in building scalable and responsive web applications, and a solid understanding of frontend architecture, performance optimization, and UI/UX best practices.\n\nResponsibilities:\n\n* Ownership of key UI modules\n* Own front-end build and test systems\n* Ensure the technical feasibility of UI/UX designs and implement them.\n* Translating designs and wireframes into high-quality code\n* Building reusable components and front-end libraries for future use\n* Working with Backend, Data Science and DevOps engineers for API implementation and design.\n* Optimize UI application for optimal performance and scalability\n\nRequirements:\n\n* 3-6 years experience in building UI heavy features, preferably for a highly used B2B SaaS application\n* Mastery of JavaScript or TypeScript, HTML5 and CSS3\n* Hands-on experience with Vue.js or React.\n* Knowledge of NodeJS as a backend for web applications is a plus\n* Great knowledge of common web services technologies such REST and Web Hooks.\n* Experience with one or more unit, component and integration testing tools such as Jasmine, Karma, Jest, Mocha, Cypress.io etc.\n* Great knowledge of UI code compilation, packing and distribution management\n* B.E. or B.Tech in Computer Science or related fields\n\nNetomi is an equal opportunity employer committed to diversity in the workplace. We evaluate qualified applicants without regard to race, color, religion, sex, sexual orientation, disability, veteran status, and other protected characteristics.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "review",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "review",
+     "note": "score 75"
     }
-   ]
+   ],
+   "score": 75,
+   "reasons": [
+    "Matched: Contracts, Integration, Backend, Integration testing, Automation",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Packaging",
+    "CSS"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for SDE II Frontend (Contract) - Taniya Malviya",
+    "body": "Dear Hiring Team at Netomi,\n\nI am writing to apply for the SDE II Frontend (Contract) role. I am a Senior Software Engineer, 7+ years, and my background in Contracts, Integration, Backend matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "cd4fcbe0c995": {
    "id": "cd4fcbe0c995",
@@ -24510,15 +24771,39 @@
    "emails": [],
    "description": "### Job Summary\n\nOddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives of millions of people by bringing quality software to the federal space.\n\nWere looking for a **Front End Accessibility Engineer** to join our team, building accessible web interfaces for a Defense Health Agency data environment.\n\n### What You ll Be Doing:\n\n* Build and maintain user interfaces using **HTML**, **CSS**, and **JavaScript**\n* Make accessibility a core part of the work, meeting **Section 508** and **WCAG** standards\n* Test pages and components for accessibility using automated tools and assistive technologies\n* Work with **.NET** and **SharePoint** applications as the team needs\n* Use AI-assisted development tools such as **GitHub Copilot** or **Claude Code** to speed up delivery while keeping quality high\n* Fix bugs and make enhancements, with guidance from senior engineers\n* Take part in code reviews, sprint planning, and Agile ceremonies\n\n### What You ll Bring:\n\n* Hands-on experience with **HTML**, **CSS**, and **JavaScript**, through work, internships, or strong projects\n* Understanding of accessibility standards such as **Section 508**, **WCAG**, and **ARIA**\n* Familiarity with assistive technologies such as screen readers\n* Experience with **.NET** or **SharePoint** is a plus\n* **DHS Trusted Tester** certification is a plus, 508 Compliance Certification is desirable\n* Prior experience with Defense Health Agency (DHA), Enterprise Intelligence & Data Solution (EIDS) is a plus.\n* Familiarity with AI-assisted development tools is a plus\n* Thrives in a remote, collaborative **Agile** environment and genuinely enjoys learning from senior engineers\n* Communicates clearly and openly, whether asking a question or explaining an accessibility issue to a teammate\n* Performs other related duties as assigned\n\n### Requirements:\n\n* Applicants must be authorized to work in the United States. In alignment with federal contract requirements, certain roles may also require U.S. citizenship and the ability to obtain and maintain a federal background investigation and/or a security clearance.\n\n### Education:\n\n* Bachelor s Degree\n\n### Benefits:\n\n* Fully remote\n* Tech & Education Stipend\n* Comprehensive Benefits Package\n* Company Match 401(k) plan\n* Flexible PTO, Paid Holidays\n\n*At Oddball, we may use AI-assisted tools as part of our recruitment process to help review applications, verify applicant information, and identify potentially fraudulent submissions. These tools support our recruiting team in maintaining a fair and secure hiring process. AI-generated findings are reviewed by our recruiting team and are not used as the sole basis for hiring decisions.*\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "low_match",
+     "note": "score 12"
     }
-   ]
+   ],
+   "score": 12,
+   "reasons": [
+    "Matched: Javascript",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Investigation",
+    "Legal",
+    "Team",
+    "Usage",
+    "Front end",
+    "Agile"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Front End Accessibility Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Oddball,\n\nI am writing to apply for the Front End Accessibility Engineer role. I am a Senior Software Engineer, 7+ years, and my background in Javascript matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "70866b189fa5": {
    "id": "70866b189fa5",
@@ -24534,15 +24819,38 @@
    "emails": [],
    "description": "### Job Summary\n\nStrong JavaScript (ES5/ES6) - client & server side Proficient in HTML5, CSS3, and responsive design Solid understanding of SQL concepts and GlideRecord queries Experience with RESTful APIs (consumption & creation) End-to-end development of custom scoped applications Server-side scripting: Business Rules, Script Includes, Schedule\n\n### Skills\n\n* Strong JavaScript (ES5/ES6) - client & server side\n* Proficient in HTML5, CSS3, and responsive design\n* Solid understanding of SQL concepts and GlideRecord queries\n* Experience with RESTful APIs (consumption & creation)\n* End-to-end development of custom scoped applications\n* Server-side scripting: Business Rules, Script Includes, Schedule\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "low_match",
+     "note": "score 38"
     }
-   ]
+   ],
+   "score": 38,
+   "reasons": [
+    "Matched: Incident management, Rest, Development",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "HTML",
+    "SQL Joins",
+    "Elastic Search",
+    "ITSM",
+    "Server SIDE"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for ServiceNow Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Clifyx Technology,\n\nI am writing to apply for the ServiceNow Developer role. I am a Senior Software Engineer, 7+ years, and my background in Incident management, Rest, Development matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "bc804e876637": {
    "id": "bc804e876637",
@@ -24558,15 +24866,36 @@
    "emails": [],
    "description": "### Key Responsibilities\n\n* Design, develop, and maintain web applications using .NET technologies.\n* Develop and deploy applications on Azure PaaS.\n* Build responsive and user-friendly front-end interfaces using React JS.\n* Collaborate with cross-functional teams to define, design, and ship new features.\n* Ensure the performance, quality, and responsi...\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-19T09:34:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-19T09:34:41+00:00",
+   "status": "review",
+   "updated_at": "2026-12-19T09:34:45+00:00",
    "history": [
     {
      "at": "2026-12-19T09:34:41+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-19T09:34:45+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: Angular, Web technologies, AWS, Typescript, Web application",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Node.js",
+    "Bootstrap",
+    "HTML"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full Stack Engineer Azure Pass React - Taniya Malviya",
+    "body": "Dear Hiring Team at Clifyx Technology,\n\nI am writing to apply for the Full Stack Engineer Azure Pass React role. I am a Senior Software Engineer, 7+ years, and my background in Angular, Web technologies, AWS matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   }
  },
  "runs": [
