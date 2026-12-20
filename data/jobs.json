@@ -24896,6 +24896,80 @@
     "subject": "Application for Full Stack Engineer Azure Pass React - Taniya Malviya",
     "body": "Dear Hiring Team at Clifyx Technology,\n\nI am writing to apply for the Full Stack Engineer Azure Pass React role. I am a Senior Software Engineer, 7+ years, and my background in Angular, Web technologies, AWS matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
    }
+  },
+  "468ae2819b8f": {
+   "id": "468ae2819b8f",
+   "site": "naukri",
+   "title": "Forward Deployed Software Engineer",
+   "company": "iAastha Research and Consulting",
+   "location": "Indore(Vijay Nagar ), India",
+   "job_url": "https://www.naukri.com/job-listings-forward-deployed-software-engineer-iaastha-research-and-consulting-indore-3-to-7-years-191226015740",
+   "apply_url": "https://www.naukri.com/job-listings-forward-deployed-software-engineer-iaastha-research-and-consulting-indore-3-to-7-years-191226015740",
+   "date_posted": "2026-12-19",
+   "experience": "3-7 Yrs",
+   "skills": "Continuous Integration, Engineering, Engineering management, Continuous Integration, Zapier, Project, Deployment, Software",
+   "emails": [],
+   "description": "**The role**\n\nA Forward Deployed Engineer (FDE) sits with the client, not behind a ticket queue. You learn how their business actually works, find where AI and automation will move a real number, then build and ship the solution yourself, fast and in production. You are part engineer, part consultant, part product owner. You turn messy, half-defined problems into working systems, and you bring what you learn back so Iaastha can turn one-off fixes into repeatable playbooks.\n\n  \n\n**What you will do**\n\nEmbed with clients. Work on-site or in close contact with client teams to map their workflows, data, systems and pain points.\n\nScope the problem. Turn vague asks into a clear problem statement, success metric and delivery plan, agreed with the client.\n\nBuild and ship. Design, code and deploy solutions end to end: LLM-based agents and copilots, RAG pipelines, workflow automation, integrations, internal tools and dashboards.\n\nIntegrate with what exists. Connect to client ERPs, CRMs, databases, APIs, messaging and social platforms, working inside their security and compliance rules.\n\nProve value. Instrument everything. Show the before-and-after in hours saved, cost cut, errors reduced or revenue added.\n\nOwn production. Monitor, fix and improve what you ship. Handle evaluations, guardrails, cost control and reliability for AI systems.\n\nRun multiple accounts. Handle automation across several client businesses at once, using shared components instead of rebuilding from scratch.\n\nFeed the platform. Turn repeated solutions into reusable modules, templates, SOPs and documentation for the wider Iaastha team.\n\nSupport growth. Join pre-sales calls, build quick demos and proofs of concept, and help write technical proposals.\n\nRecord decisions. Keep decisions, assumptions and changes written down, following Iaasthas operating principles.\n\n  \n\n**What you bring**\n\nMust have\n\n3+ years of hands-on software engineering, with production systems you can point to.\n\nStrong Python and/or TypeScript; comfortable across backend, APIs and light frontend.\n\nPractical experience building with LLMs: prompt design, tool/function calling, RAG, agents and evaluation.\n\nExperience with workflow automation and integrations (REST APIs, webhooks, n8n/Make/Zapier or custom pipelines).\n\nWorking knowledge of SQL, one cloud platform (AWS, Azure or GCP), Git, Docker and CI/CD.\n\nClear communicator in English who can explain technical trade-offs to non-technical founders and managers.\n\nComfort with ambiguity and with owning an outcome, not just a task. Willingness to travel and to work in client time zones when an engagement needs it.\n\n  \n\nGood to have\n\nClient-facing experience in consulting, solutions engineering or a startup.\n\nDomain exposure to any of: financial services/fintech/insurance, healthcare, retail and e-commerce, media and marketing, cybersecurity, energy and industrial, mobility and logistics.\n\nExperience with vector databases, observability tools and LLM cost/latency tuning.\n\nExperience with data protection and compliance (GDPR, SOC 2, ISO 27001) for clients in the US, UK, EU or Middle East.\n\nExperience setting up or working inside a GCC.",
+   "found_at": "2026-12-20T09:41:35+00:00",
+   "status": "new",
+   "updated_at": "2026-12-20T09:41:35+00:00",
+   "history": [
+    {
+     "at": "2026-12-20T09:41:35+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "e90996555b2c": {
+   "id": "e90996555b2c",
+   "site": "indeed",
+   "title": "Python Full Stack Developer II Trading Knowledge must",
+   "company": "Quantified Ante",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=5485dc621caff9fd",
+   "apply_url": "https://in.indeed.com/viewjob?jk=5485dc621caff9fd",
+   "date_posted": "2026-12-18",
+   "experience": "",
+   "skills": "",
+   "emails": [
+    "hr@quantifiedante.com"
+   ],
+   "description": "**\\*\\*Kindly apply those had worked or knowledge on Trading based domain. (Must have)**\n\n**Open Position:** Python Full Stack Developer\n\n**Required Experience:** 3+ Years\n\n**Location:** 6 months consider as remote after that we need a person who is willing to relocate **Pune**\n\n**Key Responsibilities:**\n\n* Design, develop, test, and maintain scalable backend applications using **Python.**\n* Build and maintain RESTful APIs, **WebSocket services,** and integrations with third-party providers.\n* Work with Python frameworks such as **FastAPI,** Flask, or **Django**, including async FastAPI and the Django ORM/admin.\n* Design, manage, and optimize databases such as PostgreSQL and **MongoDB.**\n* Use Redis for live state, caching, and inter-service coordination, and run background work through Celery or an equivalent task queue.\n* Integrate with external HTTP and WebSocket APIs, including brokerage, payment, and data providers (OAuth flows, webhook handling, retry/reconnection logic).\n* Collaborate with frontend developers to integrate backend services with React JS applications.\n* Understand React JS fundamentals, components, hooks, state management, and API integration to support frontend development when required.\n* Develop and integrate AI-powered features using Large Language Models (LLMs), AI APIs, and relevant AI frameworks.\n* Use AI development tools such as ChatGPT, GitHub Copilot, Cursor, or similar to improve coding productivity, debugging, testing, and documentation.\n* Work with AI APIs and tools for chatbot development, automation, and intelligent application features.\n* Write clean, reusable, maintainable, and well-documented code.\n* Identify and resolve bugs, performance bottlenecks, and production incidents, especially in real-time or order-flow paths.\n* Collaborate with designers, frontend developers, and other team members to deliver projects on time.\n* Follow best practices for application security, version control, testing, and deployment.\n* Work knowledge on **React JS and Tailwind CSS** required must have.\n\n**Required Skills:**\n\n* Strong knowledge of Python and backend development.\n* Hands-on production experience with **FastAPI and/or Django.**\n* Working knowledge of React JS and JavaScript, sufficient to make focused frontend changes when a backend change requires it.\n* Experience with **REST APIs, WebSockets,** and relational and in-memory databases (PostgreSQL and Redis).\n* Experience running background work with **Celery** or an equivalent task queue.\n* Familiarity with AI tools, LLMs, and AI API integration.\n* Knowledge of Git, debugging, and code optimization.\n* Strong problem-solving and communication skills.\n* Preferred: Experience with LangChain, RAG, and cloud deployment.\n\n**Desired (but not required) Skills:**\n\n* Experience integrating with brokerage or trading APIs (order placement, fills, position reconciliation) or similar real-time third-party systems.\n* Experience with subscription billing and payment integrations (e.g., Stripe webhooks, pause/resume, proration).\n* Awareness of quantitative or technical-analysis concepts and the ability to translate strategy logic into clean, testable code.\n* Experience with cloud platforms (AWS, GCP, Azure) and containerization (Docker).\n* Familiarity with other high-performance languages.\n* Knowledge of low-latency systems or real-time data processing.\n* Experience with data visualization tools (Matplotlib, Plotly).\n* A portfolio of relevant personal projects on GitHub.\n\n**Education:**\n\n* Bachelor's or Master's degree in Computer Science, Engineering, Mathematics, Physics, or a related quantitative field.\n\n**Interested candidates can share resume on hr@quantifiedante.com**\n\nPay: ₹40,000.00 - ₹80,000.00 per month\n\nWork Location: Remote",
+   "found_at": "2026-12-20T09:41:35+00:00",
+   "status": "new",
+   "updated_at": "2026-12-20T09:41:35+00:00",
+   "history": [
+    {
+     "at": "2026-12-20T09:41:35+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "0632dfacf3a3": {
+   "id": "0632dfacf3a3",
+   "site": "indeed",
+   "title": "Full Stack Developer",
+   "company": "Aho Security Labs",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=019cbe5ca904d6ef",
+   "apply_url": "https://in.indeed.com/viewjob?jk=019cbe5ca904d6ef",
+   "date_posted": "2026-12-17",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "Job Description\n\nRole Overview\n\nWe are looking for a highly skilled Full Stack Developer with strong React and Angular experience to build, enhance, and maintain modern enterprise-grade web applications. This role requires expertise across frontend and backend development, strong architectural thinking, and the ability to work with AI-assisted development tools to accelerate delivery, improve code quality, and optimize engineering workflows.\n\nThe ideal candidate is comfortable working across React, Angular, and .NET technologies while leveraging modern AI coding tools as part of daily development practices.\n\nKey Responsibilities\n\n* Design, develop, and maintain scalable web applications using React, Angular, TypeScript, and backend.\n* Build reusable, maintainable, and high-performance frontend components with best practices\n* Develop and maintain backend APIs, services, and integrations\n* Re-architect and improve existing applications into clean, scalable, and modern solutions\n* Integrate frontend applications securely with backend APIs and databases\n* Use AI-assisted development tools to improve productivity, debugging, refactoring, testing, and code quality\n* Implement responsive, user-friendly, and enterprise-grade UI/UX experiences\n* Optimize application performance, scalability, and maintainability\n* Write clean, testable, and well-documented code\n* Participate in code reviews, technical discussions, and architecture decisions\n* Troubleshoot, debug, and continuously improve existing systems\n\nRequired Skills\n\n* Strong hands-on experience with React, Angular, TypeScript, JavaScript (ES6+)\n* Strong backend development experience\n* Experience with REST APIs, asynchronous programming, and API integrations\n* Solid understanding of state management (Redux, Context API, RxJS, React Query, or similar)\n* Experience with SQL databases and data-driven applications\n* Strong understanding of HTML, CSS/SCSS, responsive UI development\n* Familiarity with modern frontend tooling\n* Experience with Git and collaborative development workflows\n* Strong experience using AI coding assistants and AI-powered developer workflows\n* Ability to independently solve problems and deliver production-quality solutions\n\nPreferred / Plus Skills\n\n* Experience with enterprise web portals or large-scale business applications\n* Knowledge of authentication, authorization, and secure application design\n* Experience with testing frameworks (Jest, React Testing Library, Cypress, or similar)\n* Familiarity with cloud platforms, CI/CD pipelines, and DevOps practices\n* Exposure to UI frameworks such as Material UI, Ant Design, or Chakra UI\n\nSoft Skills & Mindset\n\n* Strong ownership mindset and accountability\n* Excellent problem-solving and communication skills\n* Comfortable working in a fast-moving remote environment\n* Ability to learn quickly and adapt to evolving technologies\n* Strong execution mindset with attention to detail\n\nWhat We Offer\n\n* 100% Work From Home\n* Flexible full-time\n* Competitive compensation and bonus based on experience and contribution\n* Opportunity to work on enterprise-scale and AI-driven products\n* Exposure to modern engineering architecture and AI-assisted development workflows\n\nPay: ₹200,000.00 - ₹300,000.00 per year\n\nBenefits:\n\n* Work from home\n\nApplication Question(s):\n\n* Describe a recent project where you used both React or Angular with a .NET backend. What was your specific contribution to the architecture and implementation?\n* Have you used any AI coding tools or AI-assisted development? If yes, which ones and how did you use?\n* Are you comfortable working independently in a remote environment while handling multiple development tasks and deadlines?\n* Share links to your coding profiles (such as LeetCode, GeeksforGeeks, or HackerRank, etc.,)\n\nWork Location: Remote",
+   "found_at": "2026-12-20T09:41:35+00:00",
+   "status": "new",
+   "updated_at": "2026-12-20T09:41:35+00:00",
+   "history": [
+    {
+     "at": "2026-12-20T09:41:35+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
   }
  },
  "runs": [
