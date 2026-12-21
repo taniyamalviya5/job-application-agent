@@ -25024,6 +25024,102 @@
     "subject": "Application for Full Stack Developer - Taniya Malviya",
     "body": "Dear Hiring Team at Aho Security Labs,\n\nI am writing to apply for the Full Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in across, angular, api matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
    }
+  },
+  "fc70bab15c95": {
+   "id": "fc70bab15c95",
+   "site": "indeed",
+   "title": "Senior DevSecOps Engineer – AWS & Application Security",
+   "company": "Bitcot Technologies pvt ltd",
+   "location": "MP, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=cc9f846c3e8496e4",
+   "apply_url": "https://in.indeed.com/viewjob?jk=cc9f846c3e8496e4",
+   "date_posted": "2026-12-21",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "Senior DevSecOps Engineer – AWS & Application Security\n\n**Key Responsibilities:**\n\n* Integrate security tools (SAST, SCA, and Secrets Scanning) into CI/CD pipelines.\n* Implement automated security checks and risk-based release gates using GitHub Actions.\n* Strengthen AWS security, IAM, secrets management, and cloud configurations.\n* Implement security scanning for Terraform and other Infrastructure as Code.\n* Manage vulnerability tracking, remediation, and verification using Jira.\n* Support application, API, and cloud penetration testing.\n* Automate security processes using Python, Bash, or PowerShell.\n\n**Required Skills:**\n\n* 10+ years of DevOps/Software Development experience.\n* 5+ years of hands-on DevSecOps/Application Security experience.\n* Strong experience with GitHub Actions, AWS, SAST, SCA, and Secrets Detection.\n* Knowledge of Terraform, IAM, CI/CD, and vulnerability management.\n* Experience with security tools such as Wiz, SonarQube, Burp Suite, or OWASP ZAP.\n\n**Preferred:** Container Security, API Security, SBOM, and Jira experience.\n\nPay: ₹2,000,000.00 - ₹2,500,000.00 per hour\n\nWork Location: In person",
+   "found_at": "2026-12-21T11:03:52+00:00",
+   "status": "new",
+   "updated_at": "2026-12-21T11:03:52+00:00",
+   "history": [
+    {
+     "at": "2026-12-21T11:03:52+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "096d7ef09e7d": {
+   "id": "096d7ef09e7d",
+   "site": "naukri",
+   "title": "lead Java Developer | Java with Angular",
+   "company": "Jero Technologies",
+   "location": "Indore, Hyderabad, Ahmedabad, India",
+   "job_url": "https://www.naukri.com/job-listings-lead-java-developer-java-with-angular-jero-technologies-indore-hyderabad-ahmedabad-4-to-8-years-211226911337",
+   "apply_url": "https://www.naukri.com/job-listings-lead-java-developer-java-with-angular-jero-technologies-indore-hyderabad-ahmedabad-4-to-8-years-211226911337",
+   "date_posted": "2026-12-21",
+   "experience": "4-8 Yrs",
+   "skills": "React.js, Microsoft Azure, Repository Management, Front end, End, Communication And Interpersonal Skills, Kubernetes, Communication skills",
+   "emails": [],
+   "description": "Requirements\n\n* Hands-on experience of 4-8 years in Core Java, J2EE.\n* Strong experience on Java 8+. Hands-on experience building Web- API.\n* 2+ years of experience in Angular. Strong understanding of Object-Oriented Programming and Design Patterns such as MVC and other popular design principles\n* Strong experience with Micro services, Kubernetes, Docker.\n* Experience with deployment using DevOps tools on Azure\n* Excellent communication and interpersonal skills\n* Excellent troubleshooting skills, especially in complex application stacks\n* Expert in understanding client requirement and designing solutions.\n* Expert in problem solving, release management, repository management.\n* Good to have Cloud experience of Azure. Good to have Front end experience like React, Angular",
+   "found_at": "2026-12-21T11:03:52+00:00",
+   "status": "new",
+   "updated_at": "2026-12-21T11:03:52+00:00",
+   "history": [
+    {
+     "at": "2026-12-21T11:03:52+00:00",
+     "status": "new",
+     "note": "found on naukri"
+    }
+   ]
+  },
+  "37967b44b7e9": {
+   "id": "37967b44b7e9",
+   "site": "indeed",
+   "title": "Full Stack Developer: React, Node.js, TypeScript",
+   "company": "Clouwood Studio Pvt. Ltd.",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=28834d81382ea0ed",
+   "apply_url": "https://in.indeed.com/viewjob?jk=28834d81382ea0ed",
+   "date_posted": "2026-12-21",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "The role\n\nYou will join the hotel product team as one of two new full stack developers, working alongside frontend and backend developers and QA. You will work across the React app and the Node.js side of our desktop app, and own features end to end, from a written spec to a released build.\n\nYou do not need Electron experience. If you know React and Node.js well, you will learn the desktop side with us. A MERN background is a good fit, but we do not use MongoDB: the app keeps its local data in SQLite, and our server team owns the backend APIs.\n\nWhat you will do\n\n* Build features in the GEP desktop and web app with React 18 and TypeScript\n\n* Build UI with Tailwind CSS and Radix UI components (shadcn/ui style), and forms with React Hook Form and Zod\n\n* Manage app state with Redux Toolkit and server data with TanStack Query\n\n* Write Node.js and TypeScript code in Electron's main process: IPC with the React app, the local encrypted SQLite database, and offline-first sync through a background queue\n\n* Work with hardware from Node.js: NFC and passport chip readers, cameras, and our ID-scanning device on the local network\n\n* Connect to REST APIs and real-time events over Socket.IO\n\n* Write unit and component tests (Vitest, React Testing Library, MSW) and end-to-end tests (Playwright)\n\n* Ship in 6 languages with react-i18next\n\n* Review teammates' pull requests, and fix production issues using logs, Sentry and Datadog\n\nMust have\n\n* 3+ years of professional development with React and Node.js, at least 2 of them with TypeScript\n\n* Strong React fundamentals: hooks, rendering behaviour, performance, forms\n\n* Hands-on Node.js: async code and the event loop, the file system, npm packages, and debugging Node code outside the browser\n\n* Solid web fundamentals: HTML, CSS (flexbox, grid), browser storage, HTTP and REST, and basic web security (XSS, CORS)\n\n* Hands-on experience with Tailwind CSS\n\n* Redux Toolkit or a similar state library, and a data-fetching library such as TanStack Query\n\n* A habit of writing tests with Vitest or Jest and React Testing Library\n\n* Git and a pull-request workflow with code review\n\n* Clear written and spoken English: you will work from written specs, with a distributed team across India and Europe\n\nNice to have\n\n* Electron: main and renderer processes, IPC, packaging with electron-builder, auto-update, code signing\n\n* SQLite (SQL queries, schema changes) or other local storage in offline-first apps, including sync and conflict handling\n\n* WebSockets or Socket.IO\n\n* Talking to hardware from Node.js (NFC, cameras, USB or serial devices)\n\n* Express or another small Node.js HTTP server\n\n* Security-minded work: MFA, certificates, encryption, handling personal data under GDPR\n\n* Vite, Storybook, Playwright\n\n* Accessibility testing (axe)\n\n* Hospitality tech or hotel property management system (PMS) integrations\n\n* Day-to-day use of AI coding tools, with careful review of what they produce\n\nHiring process\n\n1. A short screening call with HR\n\n2. A technical interview with the team\n\n3. A full-time paid trial of 1 to 2 weeks, working on real tasks with the team\n\n4. An offer at the end of a successful trial\n\nBecause of the trial, we can only consider candidates who are not working anywhere right now and can start within a week.\n\nHow we work\n\n* Remote, on IST working hours, with some overlap with Europe\n\n* Spec-driven development: each feature starts from a written, reviewed spec\n\n* Small pull requests, reviewed before merge, with CI on GitHub Actions\n\n* Continuous delivery: every merge produces a new build\n\nPay: ₹65,000.00 - ₹1,200,000.00 per month\n\nBenefits:\n\n* Work from home\n\nWork Location: Remote",
+   "found_at": "2026-12-21T11:03:52+00:00",
+   "status": "new",
+   "updated_at": "2026-12-21T11:03:52+00:00",
+   "history": [
+    {
+     "at": "2026-12-21T11:03:52+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
+  },
+  "c239c643603f": {
+   "id": "c239c643603f",
+   "site": "indeed",
+   "title": "Python Full Stack Developer",
+   "company": "Technology Next",
+   "location": "Remote, India",
+   "job_url": "https://in.indeed.com/viewjob?jk=792fe7e49aea9b07",
+   "apply_url": "https://in.indeed.com/viewjob?jk=792fe7e49aea9b07",
+   "date_posted": "2026-12-21",
+   "experience": "",
+   "skills": "",
+   "emails": [],
+   "description": "Job Title:Python Full Stack Lead Engineer  \nExperience: 8–10 Years  \nEmployment Type: Contract / C2C  \nWork Mode:Remote – PAN India\n\nJob Overview\n\nWe are looking for an experienced \\*\\*Python Full Stack Lead Engineer\\*\\* with 8–10 years of hands-on experience in designing, developing, and delivering scalable web applications. The ideal candidate should have strong expertise in Python backend development, modern frontend technologies, REST APIs, microservices, and cloud-based application architecture.\n\nThe candidate will be responsible for leading technical development, mentoring team members, and driving end-to-end application delivery.\n\nKey Responsibilities\n\n- Lead the design, development, and implementation of full-stack applications.\n\n- Develop scalable backend services using Python, Django, Flask, or FastAPI.\n\n- Build responsive and user-friendly frontend applications using React.js or Angular.\n\n- Design and integrate RESTful APIs and microservices.\n\n- Work with relational and NoSQL databases, including PostgreSQL, MySQL, and MongoDB.\n\n- Implement application security, authentication, and authorization.\n\n- Lead code reviews, technical discussions, and architecture decisions.\n\n- Optimize application performance, scalability, and reliability.\n\n- Collaborate with cross-functional teams, product owners, and stakeholders.\n\n- Mentor developers and ensure coding standards and best practices.\n\n- Manage CI/CD pipelines, deployments, and cloud integrations.\n\nMandatory Technical Skills\n\n- Backend:Python, Django, Flask, FastAPI\n\n-Frontend: React.js / Angular, JavaScript, TypeScript, HTML5, CSS3\n\n- Database: PostgreSQL, MySQL, MongoDB\n\n- API Development:REST APIs, Microservices, API Integration\n\n- Cloud: AWS / Azure / GCP\n\nDevOps:Docker, Kubernetes, CI/CD, Git\n\nArchitecture: Scalable Applications, System Design, Design Patterns\n\nRequired Experience\n\n- 8–10 years of overall experience in software development.\n\n- Strong hands-on experience in Python Full Stack Development.\n\n- Proven experience leading technical teams or projects.\n\n- Experience in end-to-end application development and deployment.\n\n- Strong problem-solving, debugging, and communication skills.\n\n### Preferred Skills\n\n- Experience with Redis, Celery, Kafka or RabbitMQ.\n\n- Knowledge of AI/ML integration with Python applications.\n\n- Experience with serverless architecture.\n\n- Knowledge of automated testing frameworks such as PyTest.\n\nPay: ₹80,000.00 - ₹100,000.00 per month\n\nExperience:\n\n* Python: 8 years (Required)\n\nWork Location: Remote",
+   "found_at": "2026-12-21T11:03:52+00:00",
+   "status": "new",
+   "updated_at": "2026-12-21T11:03:52+00:00",
+   "history": [
+    {
+     "at": "2026-12-21T11:03:52+00:00",
+     "status": "new",
+     "note": "found on indeed"
+    }
+   ]
   }
  },
  "runs": [
