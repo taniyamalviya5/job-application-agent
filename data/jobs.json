@@ -25597,25 +25597,6 @@
  "runs": [
   {
    "command": "run",
-   "at": "2026-11-22T15:58:21+00:00",
-   "ai": false,
-   "new_jobs": 1,
-   "scored": {
-    "review": 10,
-    "low_match": 15
-   },
-   "send": {
-    "sent": 0,
-    "failed": 0
-   },
-   "track": {
-    "replied": 0,
-    "follow_up_due": 0
-   },
-   "pruned": 0
-  },
-  {
-   "command": "run",
    "at": "2026-11-22T16:00:12+00:00",
    "ai": false,
    "new_jobs": 0,
@@ -26154,6 +26135,25 @@
    "scored": {
     "review": 2,
     "low_match": 2
+   },
+   "send": {
+    "sent": 0,
+    "failed": 0
+   },
+   "track": {
+    "replied": 0,
+    "follow_up_due": 0
+   },
+   "pruned": 0
+  },
+  {
+   "command": "run",
+   "at": "2026-12-22T10:39:49+00:00",
+   "ai": false,
+   "new_jobs": 9,
+   "scored": {
+    "review": 5,
+    "low_match": 4
    },
    "send": {
     "sent": 0,
