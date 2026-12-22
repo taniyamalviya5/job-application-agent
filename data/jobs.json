@@ -25209,15 +25209,32 @@
    "emails": [],
    "description": "We are looking for a *Senior Software Engineer I* who is passionate about building scalable, reliable, and cloud-native software systems. While this role is primarily focused on backend engineering, we are seeking engineers who are comfortable contributing across the stack when needed and are excited to leverage AI-powered development tools to accelerate delivery and innovation.  \n  \nYou will play a key role in designing and developing backend services that power mission-critical voice processing application while collaborating closely with frontend, product, QA, and platform engineering teams. We value engineers who can adapt quickly, learn continuously, and use modern AI-assisted development practices to improve productivity and software quality.\n\n### **What you’ll do**\n\n* Design, develop, and maintain scalable, secure, and high-performance backend services using Java and Spring Boot.\n* Develop and maintain Infrastructure as Code (IaC) using Salt and Terraform to provision, manage, and support AWS infrastructure for SaaS applications.\n* Build and evolve RESTful APIs, microservices, and event-driven systems that support business-critical workflows.\n* Collaborate with cross-functional teams, including frontend engineers, to deliver seamless end-to-end product experiences.\n* Leverage AI-assisted development tools and practices to accelerate coding, testing, debugging, documentation, and code reviews while maintaining high standards of quality and security.\n* Drive observability, reliability, automation, and operational excellence across services, including monitoring, incident response, troubleshooting, and performance optimization.\n* Participate in architecture discussions, technical design reviews, and engineering best-practice initiatives.\n* Support production systems through on-call participation, incident management, and continuous service improvements.\nMentor and support engineers through code reviews, technical guidance, and knowledge-sharing activities.\n\n### **What you'll bring:**\n\n* 5+ years of professional software engineering experience building enterprise-grade applications.\n* Strong expertise in Java and Spring Boot development.\n* Strong expertise in Infrastructure as Code (IaC), with hands-on experience using Salt and Terraform.\n* Experience designing and building cloud-native backend systems using RESTful APIs, microservices, Docker, Kubernetes, and related container orchestration technologies.\n* Strong understanding of distributed systems, scalability, performance, reliability, and secure software design principles.\n* Experience with cloud platforms such as AWS.\n* Hands-on experience with CI/CD pipelines, automated testing, and modern DevOps practices.\n* Experience using AI-powered development tools such as GitHub Copilot, Cursor, Claude Code, Codex, Windsurf, Kiro, or similar platforms.\n* Ability to critically evaluate, validate, and improve AI-generated code while maintaining quality, security, and maintainability standards.\n* Interest in continuously learning and applying emerging AI-assisted development practices.\n* Excellent problem-solving, debugging, and analytical skills.\n* Experience with observability, monitoring, and production support practices.\n* Ability to work effectively in Agile/Scrum environments.\n\n### **Nice-to-Have Experience**\n\n* Working knowledge of and modern frontend development practices.\n* Building AI-enabled applications, agents, automation workflows.\n\n#LI-BK1\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
    "found_at": "2026-12-22T10:40:09+00:00",
-   "status": "new",
-   "updated_at": "2026-12-22T10:40:09+00:00",
+   "status": "review",
+   "updated_at": "2026-12-22T10:40:12+00:00",
    "history": [
     {
      "at": "2026-12-22T10:40:09+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-22T10:40:12+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: across, apis, application, applications., architecture",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Senior Software Engineer I – Backend & AI-Enabled - Taniya Malviya",
+    "body": "Dear Hiring Team at Everbridge,\n\nI am writing to apply for the Senior Software Engineer I – Backend & AI-Enabled role. I am a Senior Software Engineer, 7+ years, and my background in across, apis, application matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "7e107d043617": {
    "id": "7e107d043617",
@@ -25233,15 +25250,32 @@
    "emails": [],
    "description": "**Everbridge,** a global leader in critical communications and enterprise safety solutions, is on the lookout for a **Senior Full Stack Developer**  \n  \n**Developer** to join our team in Bangalore . This is a remote/home-based position to be based anywhere in India .\n\nWe are looking for a **Senior Software Engineer II** who is passionate about building scalable, reliable, and high-quality on-premises software systems. As a Senior Full-Stack Developer, you will contribute to the development of our next-generation platform and play an important role within a cross-functional Agile team, delivering features that help our customers protect lives and keep critical operations running.\n\nYou will be part of our integrated Public Warning platform, whose mission is to help keep people safe and enable faster, more effective emergency operations. In this role, you will design and develop full-stack services that power the platform while collaborating closely with multiple Scrum teams. We value engineers who are adaptable, committed to continuous learning, and comfortable using modern AI-assisted development practices to improve productivity, code quality, and overall software delivery.\n\n### **What you’ll do**\n\n* Design, develop, and maintain scalable, secure, and high-performance backend services using Java and Scala.\n* Build and evolve GraphQL APIs, RESTful APIs, microservices, and event-driven systems that support business-critical workflows.\n* Design, develop and develop high-performance frontend services using Angular 19, TypeScript, RxJS, NgRx.\n* Develop micro-services interacting within clusters using GraphQL, Restful APIs (ie. OpenAPI).\n* Design, develop and maintain integration with Keycloak IAM to support secure user authentication and authorization.\n* Leverage AI-assisted development tools and practices to accelerate coding, testing, debugging, documentation, and code reviews while maintaining high standards of quality and security.\n* Drive observability, reliability, automation, and operational excellence across services, including monitoring, incident response, troubleshooting, and performance optimization.\n* Participate in architecture discussions, technical design reviews, and engineering best-practice initiatives.\n* Support production systems through on-call participation, incident management, and continuous service improvements.\n* Mentor and support engineers through code reviews, technical guidance, and knowledge-\n\n### **What you'll bring:**\n\n* 12+ years of professional software engineering experience building enterprise-grade applications.\n* Strong expertise in Java and Scala development.\n* Strong expertise in Frontend development using Angular 19, TypeScript, RxJS, NgRx\n* Experience designing and building on-premise system using Angular, GraphQL APIs, RESTful APIs, microservices, Docker, Kubernetes, and related container orchestration technologies.\n* Strong understanding of distributed systems, scalability, performance, reliability, and secure software design principles.\n* Hands-on experience with CI/CD pipelines, automated testing, and modern DevOps practices.\n* Experience using AI-powered development tools such as GitHub Copilot, Cursor, Claude Code, Codex, Windsurf, Kiro, or similar platforms.\n* Ability to critically evaluate, validate, and improve AI-generated code while maintaining quality, security, and maintainability standards.\n* Interest in continuously learning and applying emerging AI-assisted development practices.\n* Excellent problem-solving, debugging, and analytical skills.\n* Experience with observability, monitoring, and production support practices.\n* Ability to work effectively in Agile/Scrum environments.\n* Experience in large code-base products or enterprise grade software.\n\n### **Nice-to-Have Experience**\n\n* Working knowledge of and modern frontend development practices.\n* Building AI-enabled applications, agents, automation workflows.\n* Experience with cloud platforms such as AWS.\n\n#LI-BK1\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
    "found_at": "2026-12-22T10:40:09+00:00",
-   "status": "new",
-   "updated_at": "2026-12-22T10:40:09+00:00",
+   "status": "review",
+   "updated_at": "2026-12-22T10:40:12+00:00",
    "history": [
     {
      "at": "2026-12-22T10:40:09+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-22T10:40:12+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: across, angular, apis, applications., architecture",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Senior Full Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Everbridge,\n\nI am writing to apply for the Senior Full Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in across, angular, apis matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "86d65e6a3cf3": {
    "id": "86d65e6a3cf3",
@@ -25257,15 +25291,32 @@
    "emails": [],
    "description": "Forward Deployed Engineer (FDE) – Salesforce & AI Engineering\n\nRole: Senior Forward Deployed Engineer\n\nTechnology: Salesforce, Generative AI, Agentic AI, AI-Assisted Development\n\nLocation:Remote (US)\n\nExperience: 7–12+ Years\n\nEmployment Type: Full-Time / Contract\n\nRole Overview\n\nWe are seeking a highly skilled, hands-on Forward Deployed Engineer (FDE) to accelerate engineering delivery and innovation for a large enterprise Salesforce customer.\n\nThe ideal candidate combines strong Salesforce engineering expertise with practical experience leveraging AI-powered development tools such as Devin, Claude, Claude Code, GitHub Copilot, and other agentic coding platforms.\n\nThis role requires an engineer who can work directly with customer stakeholders, understand complex business and technical challenges, rapidly develop solutions, and leverage AI to improve development productivity, code quality, testing, and deployment efficiency.\n\nUnlike traditional Salesforce developer roles, this position requires a product-oriented, AI-first engineering mindset, with the ability to independently solve problems, build working solutions, and drive measurable engineering outcomes.\n\nKey Responsibilities\n\n1. Forward Deployed Engineering & Customer Collaboration\n\nWork closely with customer engineering teams, architects, and business stakeholders to translate requirements into working Salesforce solutions.\n\nTake end-to-end ownership of engineering tasks, from solution design and development through testing and deployment.\n\nRapidly prototype, validate, and implement solutions to address complex customer challenges.\n\nTroubleshoot production issues, resolve technical bottlenecks, and improve application performance.\n\nOperate effectively in a fast-paced, customer-facing environment with minimal supervision.\n\n2. AI-Driven Software Engineering\n\nLeverage AI-powered development tools such as Devin, Claude Code, Claude, and GitHub Copilot to accelerate engineering activities.\n\nApply agentic AI capabilities across the software development lifecycle, including:\n\nRequirements analysis and technical design\n\nCode generation and refactoring\n\nAutomated unit test development\n\nCode reviews and defect resolution\n\nTechnical documentation\n\nLegacy code modernization\n\nDevelop effective prompting strategies and reusable AI-assisted engineering workflows.\n\nEvaluate AI-generated code for correctness, security, maintainability, and Salesforce platform compliance.\n\nIdentify opportunities to automate repetitive engineering activities and improve developer productivity.\n\nDemonstrate measurable improvements in engineering throughput, quality, and delivery speed through AI adoption.\n\n3. Salesforce Engineering & Solution Development\n\nDesign, develop, and optimize Salesforce solutions using:\n\nApex, Lightning Web Components (LWC), SOQL, and Flows\n\nSalesforce APIs and integration frameworks\n\nSalesforce DX and modern development practices\n\nREST APIs, event-driven integrations, and middleware\n\nBuild scalable, reusable components aligned with Salesforce engineering best practices.\n\nSupport Salesforce multi-cloud implementations involving Service Cloud, Sales Cloud, Health Cloud, or Experience Cloud.\n\nDevelop and maintain integrations between Salesforce and enterprise applications.\n\nApply strong engineering practices covering performance optimization, security, scalability, and maintainability.\n\n4. DevOps, Automation & Engineering Productivity\n\nWork with Git-based development workflows, CI/CD pipelines, and Salesforce deployment automation.\n\nLeverage AI-assisted engineering to accelerate code reviews, testing, troubleshooting, and release preparation.\n\nAutomate repetitive development and operational tasks using scripts, APIs, and AI agents.\n\nImprove engineering workflows through reusable accelerators, templates, and automation.\n\nCollaborate with DevOps and platform engineering teams to streamline deployments and environment management.\n\n5. Innovation & Continuous Improvement\n\nIdentify practical use cases for agentic AI within Salesforce engineering and delivery.\n\nExperiment with emerging AI coding assistants and autonomous development agents.\n\nBuild reusable engineering accelerators to improve delivery productivity.\n\nShare best practices and coach engineering teams on responsible AI-assisted development.\n\nEstablish appropriate human review, testing, and security controls for AI-generated code and autonomous agents.\n\nRequired Qualifications\n\nSkill Area, Requirements, Overall Experience\\_\n\n7–12+ years in enterprise software engineering\n\nSalesforce Development\n\n4+ years of hands-on Salesforce development\n\nAI Coding Tools\n\nHands-on experience using Claude Code, Devin, GitHub Copilot, or comparable AI coding agents\n\nAgentic Engineering\n\nPractical understanding of AI-assisted coding, autonomous development workflows, and prompt engineering\n\nSalesforce Technical Skills\n\nStrong Apex, LWC, SOQL, Flows, APIs, and integration experience\n\nSoftware Engineering\n\nStrong programming fundamentals, debugging, code optimization, and problem-solving capabilities\n\nDevOps\n\nExperience with Git, CI/CD, Salesforce DX, and automated testing\n\nIntegration\n\nExperience with REST APIs, middleware, and enterprise application integrations\n\nCustomer Engagement\n\nAbility to work directly with customer engineering teams and independently drive solutions\n\nWork Model\n\nAbility to collaborate effectively with distributed teams in a fully remote environment\n\nPreferred Qualifications\n\nExperience with Devin AI or Claude Code in real-world enterprise development projects.\n\nExperience building custom AI agents or agent-assisted engineering workflows.\n\nFamiliarity with Model Context Protocol (MCP), LLM APIs, and agent orchestration frameworks.\n\nExperience with Salesforce Agentforce and Einstein capabilities.\n\nExposure to Salesforce Health Cloud and US healthcare industry implementations.\n\nExperience with Python, JavaScript, TypeScript, or Node.js.\n\nFamiliarity with Copado, Gearset, or other Salesforce DevOps platforms.\n\nExperience delivering solutions in large-scale, multi-team enterprise environments\n\n1) Health Cloud,\n\n2) Payer domain (preferred),\n\n3) AI utilization experience (preferred Devin but Claude is good to start provided candidate put effort for Devin learning before customer interview),\n\nCertifications:\n\nFDE Trailhead certification; or Hold certifications in both Agentic AI and Data Cloud, Agent force\n\nTimezone: US Shift (Remote)\n\nPay: ₹116,500.00 - ₹123,000.00 per month\n\nWork Location: Remote",
    "found_at": "2026-12-22T10:40:09+00:00",
-   "status": "new",
-   "updated_at": "2026-12-22T10:40:09+00:00",
+   "status": "review",
+   "updated_at": "2026-12-22T10:40:12+00:00",
    "history": [
     {
      "at": "2026-12-22T10:40:09+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-22T10:40:12+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: across, adoption., apis, application, automated",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Senior Forward Deployed Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Sarvavyapt Technology,\n\nI am writing to apply for the Senior Forward Deployed Engineer role. I am a Senior Software Engineer, 7+ years, and my background in across, adoption., apis matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "c31e9e138a01": {
    "id": "c31e9e138a01",
@@ -25281,15 +25332,35 @@
    "emails": [],
    "description": "",
    "found_at": "2026-12-22T10:40:09+00:00",
-   "status": "new",
-   "updated_at": "2026-12-22T10:40:09+00:00",
+   "status": "review",
+   "updated_at": "2026-12-22T10:40:12+00:00",
    "history": [
     {
      "at": "2026-12-22T10:40:09+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-22T10:40:12+00:00",
+     "status": "review",
+     "note": "score 75"
     }
-   ]
+   ],
+   "score": 75,
+   "reasons": [
+    "Matched: Automation testing, Software, API, Application testing, AWS",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Data Verification",
+    "Backlog Refinement"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr Software Engineer - QA Automation - Taniya Malviya",
+    "body": "Dear Hiring Team at MoneyGram,\n\nI am writing to apply for the Sr Software Engineer - QA Automation role. I am a Senior Software Engineer, 7+ years, and my background in Automation testing, Software, API matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "3e5e9f9c8988": {
    "id": "3e5e9f9c8988",
@@ -25305,15 +25376,37 @@
    "emails": [],
    "description": "",
    "found_at": "2026-12-22T10:40:09+00:00",
-   "status": "new",
-   "updated_at": "2026-12-22T10:40:09+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-22T10:40:12+00:00",
    "history": [
     {
      "at": "2026-12-22T10:40:09+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-22T10:40:12+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: Artificial Intelligence, Code review, API, AWS",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "IDE",
+    "Biotechnology",
+    "Beverage",
+    "Container"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Agentic DevOps Lead - Taniya Malviya",
+    "body": "Dear Hiring Team at Starlims,\n\nI am writing to apply for the Agentic DevOps Lead role. I am a Senior Software Engineer, 7+ years, and my background in Artificial Intelligence, Code review, API matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "4098a669023e": {
    "id": "4098a669023e",
@@ -25329,15 +25422,38 @@
    "emails": [],
    "description": "",
    "found_at": "2026-12-22T10:40:09+00:00",
-   "status": "new",
-   "updated_at": "2026-12-22T10:40:09+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-22T10:40:12+00:00",
    "history": [
     {
      "at": "2026-12-22T10:40:09+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-22T10:40:12+00:00",
+     "status": "low_match",
+     "note": "score 38"
     }
-   ]
+   ],
+   "score": 38,
+   "reasons": [
+    "Matched: AWS, Automation, Software testing",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "SR",
+    "Cloudstack",
+    "Buying",
+    "Checkpoint",
+    "Governance"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr Security Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Porch,\n\nI am writing to apply for the Sr Security Engineer role. I am a Senior Software Engineer, 7+ years, and my background in AWS, Automation, Software testing matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "1a484cc9aede": {
    "id": "1a484cc9aede",
@@ -25353,15 +25469,36 @@
    "emails": [],
    "description": "",
    "found_at": "2026-12-22T10:40:09+00:00",
-   "status": "new",
-   "updated_at": "2026-12-22T10:40:09+00:00",
+   "status": "review",
+   "updated_at": "2026-12-22T10:40:12+00:00",
    "history": [
     {
      "at": "2026-12-22T10:40:09+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-22T10:40:12+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: Artificial Intelligence, Software, Open source, Development, Javascript",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Desktop",
+    "IOT",
+    "Kernel"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu - Taniya Malviya",
+    "body": "Dear Hiring Team at LaunchPD,\n\nI am writing to apply for the Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu role. I am a Senior Software Engineer, 7+ years, and my background in Artificial Intelligence, Software, Open source matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "c2c0b84e6bb9": {
    "id": "c2c0b84e6bb9",
@@ -25377,15 +25514,38 @@
    "emails": [],
    "description": "",
    "found_at": "2026-12-22T10:40:09+00:00",
-   "status": "new",
-   "updated_at": "2026-12-22T10:40:09+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-22T10:40:12+00:00",
    "history": [
     {
      "at": "2026-12-22T10:40:09+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-22T10:40:12+00:00",
+     "status": "low_match",
+     "note": "score 38"
     }
-   ]
+   ],
+   "score": 38,
+   "reasons": [
+    "Matched: AWS, Food And Beverage, Healthcare",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Containerization",
+    "Biotechnology",
+    "Debugging",
+    "Chemical",
+    "Coding"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Engineering Manager, AI - Taniya Malviya",
+    "body": "Dear Hiring Team at Starlims,\n\nI am writing to apply for the Engineering Manager, AI role. I am a Senior Software Engineer, 7+ years, and my background in AWS, Food And Beverage, Healthcare matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "6ae9b49abc10": {
    "id": "6ae9b49abc10",
@@ -25401,15 +25561,37 @@
    "emails": [],
    "description": "",
    "found_at": "2026-12-22T10:40:09+00:00",
-   "status": "new",
-   "updated_at": "2026-12-22T10:40:09+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-22T10:40:12+00:00",
    "history": [
     {
      "at": "2026-12-22T10:40:09+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-22T10:40:12+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: AWS, Javascript, Development, Angularjs",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "React.js",
+    "Microservices",
+    "Spring",
+    "Bootstrap"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Abit Corp,\n\nI am writing to apply for the Full Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in AWS, Javascript, Development matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   }
  },
  "runs": [
