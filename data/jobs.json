@@ -26274,15 +26274,35 @@
    "emails": [],
    "description": "**About Us**\n\nSystango Technologies Limited (NSE: SYSTANGO) is a digital engineering company delivering enterprise-grade IT consulting, product engineering, and digital transformation services to global clients. We specialize in Generative AI, AI/ML, Cloud, Data Engineering, and Enterprise Software Development, helping businesses build scalable and future-ready digital products.   \n **Job Description**\n\nWe are looking for an experienced  **Associate Technical Architect**  to design, build, and scale high-performance, secure, and reliable enterprise applications. The ideal candidate should be technology agnostic, possess strong expertise in  **NodeJS, modern Web technologies, cloud-native architectures, and distributed systems** , and be capable of owning architecture decisions while providing technical leadership to engineering teams.\n\nThe candidate should also have a good understanding of  **AI-enabled Software Development Lifecycle (AI SDLC)**  and modern AI-assisted engineering practices.\n\n**Key Responsibilities**\n\n* Own and drive architecture for scalable, secure, and high-performing enterprise applications.\n* Translate business requirements into technical architecture, solution blueprints, and implementation strategies.\n* Define architecture for microservices, APIs, event-driven systems, and cloud-native applications.\n* Lead architecture reviews, technical discussions, and engineering best practices.\n* Review code and ensure adherence to quality, security, scalability, and performance standards.\n* Collaborate with Product Managers, Delivery teams, Clients, and Business stakeholders to deliver optimal technical solutions.\n* Mentor engineering teams and provide technical guidance across projects.\n* Participate in technical solutioning, estimations, POCs, and feasibility assessments.\n* Evaluate emerging technologies and recommend suitable architectural approaches.\n* Drive adoption of AI-assisted engineering practices across the Software Development Lifecycle.\n\n**Technical Skills Requirements** Core Technologies\n\n* Strong hands-on expertise in  **NodeJS** , particularly for backend development.\n* Recent  **5+ years of experience working extensively with NodeJS** .\n* Experience with modern NodeJS frameworks such as  **Express.js, NestJS, or similar frameworks** .\n* Good understanding of modern Web technologies and API-based application development.\n* Exposure to Java is a plus; however, the candidate must not be limited to only Java or only .NET throughout their career.\n\n**Architecture Design**\n\n* Strong expertise in  **High-Level Design (HLD) and Low-Level Design (LLD)** .\n* Deep understanding of  **Microservices Architecture, REST APIs, API Gateway, and Event-Driven Architecture** .\n* Strong knowledge of  **Design Patterns, SOLID Principles, Distributed Systems, Scalability, Security, and Performance Optimization** .\n* Experience designing enterprise-scale applications and taking ownership of architecture decisions.\n\n**Cloud DevOps**\n\n* Experience with  **AWS, Azure, or GCP** .\n* Knowledge of  **Docker, Kubernetes, CI/CD pipelines** , and DevOps best practices.\n* Good understanding of cloud-native architecture and deployment practices.\n\n**Databases**\n\n* Strong experience with  **SQL NoSQL databases**  including PostgreSQL, MySQL, MongoDB, and Redis.\n* Understanding of database design, optimization, scalability, and caching strategies.\n\n**AI Modern Engineering**\n\n* Working knowledge of  **AI-enabled Software Development Lifecycle (AI SDLC)** .\n* Familiarity with  **AI-assisted development tools**  and modern AI-enabled engineering workflows.\n\n**Mandatory Eligibility**\n\n* **10+ years of software engineering experience with recent 5+ years in NodeJS as backend development.**\n* Significant experience in  **software architecture and solution design** , with demonstrated ownership of architecture decisions.\n* **Technology-agnostic mindset is mandatory.**\n* Candidates whose career has been exclusively focused on only  **Java or only .NET**  are not eligible.\n* Experience designing  **enterprise-scale applications**  and providing technical leadership to engineering teams.\n* Strong understanding of  **HLD, LLD, Microservices, Distributed Systems, APIs, Cloud, Scalability, Security, and Performance Optimization** .\n* **Knowledge of AI SDLC is mandatory.**\n* Web3/Blockchain experience is not required.\n\n**Why Join Systango**\n\n* Own the architecture of enterprise-scale digital products for global clients.\n* Work with cutting-edge  **AI and cloud technologies** .\n* Collaborate with highly skilled engineering teams.\n* Drive architecture decisions and technical innovation across projects.\n* Build expertise in AI-enabled software engineering and modern development practices.\n* Be part of a fast-growing digital engineering company building scalable and future-ready technology solutions.\n\nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-24T10:50:23+00:00",
-   "status": "new",
-   "updated_at": "2026-12-24T10:50:23+00:00",
+   "status": "review",
+   "updated_at": "2026-12-24T10:50:25+00:00",
    "history": [
     {
      "at": "2026-12-24T10:50:23+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-24T10:50:25+00:00",
+     "status": "review",
+     "note": "score 75"
     }
-   ]
+   ],
+   "score": 75,
+   "reasons": [
+    "Matched: Distribution system, Technical architecture, Backend, Application development, Development",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "SDLC",
+    "SQL"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Associate- Technical Architect (Backend) - Taniya Malviya",
+    "body": "Dear Hiring Team at Systango,\n\nI am writing to apply for the Associate- Technical Architect (Backend) role. I am a Senior Software Engineer, 7+ years, and my background in Distribution system, Technical architecture, Backend matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "f9664ce72844": {
    "id": "f9664ce72844",
@@ -26300,15 +26320,32 @@
    ],
    "description": "Full-time, fully remote, as a contractor\n\n**About Reemoat**\n\nAI coding agents can now work for hours without a person beside them, but a session still tends to live in one terminal on one laptop, and it stops when the lid closes. Reemoat takes the agents out of that terminal. A daemon on a machine you own runs Claude Code, Codex, OpenCode, Kimi Code, Grok Build and Cursor as long-lived sessions, and one app on your laptop and your phone starts them, follows them and answers what they ask, wherever you are.\n\nWe opened the source in August 2026 and shipped fourteen releases in the four months that followed. Now we are building a private, paid part around the open core. We are a small team in a fast-growing company, and we are raising investment.\n\n**The role**\n\nYou will lead the development of Reemoat: the open-source repository, and the private, paid part we are building around it. This is a hands-on job. You will write code, review a lot of it, and decide what goes in. You will get an outcome and its constraints, not a list of tickets, and how to get there is yours to work out.\n\nThe work is varied. One week it may be a tunnel that drops when a phone moves from Wi-Fi to LTE. The next, a vendor changes how its agent asks for permission, or an old daemon has to go on talking to a new app.\n\n**What you will do**\n\n* Own the architecture of the daemon, the control plane, the relay and the app, and write down why it is the way it is.\n* Lead the private, paid part from its first design to a product people rely on.\n* Turn product goals into a plan: start with the risky part, cut what can wait.\n* Review the code that people and agents write, and keep the tests honest.\n* Look after the security model: end-to-end encryption, device-bound tokens and the keys that sign them.\n* Keep Reemoat working with six agents whose vendors change them at their own pace.\n* Ship releases, with upgrade paths for people who host Reemoat themselves.\n* Help the other engineers take on harder problems.\n\n**What we look for**\n\n* You have 5+ years of experience in software development.\n* You have led the development of a product, or of a large part of one, that people relied on.\n* You are strong in TypeScript on both sides: services in Node.js and interfaces in React.\n* You have built systems that live on a network: long connections, reconnects, and versions that have to go on understanding each other.\n* You think about security as you design, not after.\n* You have advanced skills in automating development with AI: you hand real work to coding agents, and you know where they are confidently wrong.\n* Your English is B2 or higher.\n* You run your own work remotely and say early when something is off course.\n\n**Nice to have**\n\n* Knowledge of ACP, the Agent Client Protocol.\n* Android or iOS development.\n* An open-source project you have maintained.\n\n**How to apply**\n\nSend your CV to jobs@reemoat.com with a few lines about something you led: what it was, what you decided, and how it turned out.\n\nPay: ₹3,000,000.00 - ₹4,800,000.00 per year\n\nWork Location: Remote",
    "found_at": "2026-12-24T10:50:23+00:00",
-   "status": "new",
-   "updated_at": "2026-12-24T10:50:23+00:00",
+   "status": "review",
+   "updated_at": "2026-12-24T10:50:25+00:00",
    "history": [
     {
      "at": "2026-12-24T10:50:23+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-24T10:50:25+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: agent, agents, app, architecture, building",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "jobs@reemoat.com",
+    "subject": "Application for Senior Software Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Reemoat,\n\nI am writing to apply for the Senior Software Engineer role. I am a Senior Software Engineer, 7+ years, and my background in agent, agents, app matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "21459937e477": {
    "id": "21459937e477",
@@ -26326,15 +26363,32 @@
    ],
    "description": "Senior DevOps / Cloud Platform Engineer\n\n**Job Details**\n\n**Reference Code:** AZ26 / AE26 – [Confirm applicable code]  \n**Employment Type:** Contract  \n**Experience:** 8+ Years  \n**Work Mode:** Remote  \n**Shift:** Afternoon Shift\n\nApplication Instructions\n\nInterested candidates with relevant hands-on experience can share their updated resumes at:\n\n**Email:** resume@fiddleleafsolutions.com\n\n**WhatsApp:** 6301615248\n\n**Job Summary**\n\nWe are looking for an experienced Senior DevOps / Cloud Platform Engineer with 10+ years of hands-on experience designing, developing, deploying and supporting cloud-native platforms.\n\nThe ideal candidate should have strong expertise in AWS, Kubernetes, OpenShift, GitLab CI/CD, Infrastructure as Code and platform automation.\n\nThis is a hands-on engineering role requiring active development, configuration, testing and code check-ins to GitLab repositories. Candidates should also have practical experience using AI-assisted engineering tools such as Kiro and GitLab Duo to improve development productivity and automation.\n\nExperience in large-scale banking, financial services or payment environments will be an advantage.\n\nKey Responsibilities\n\n* Design, build, deploy and maintain secure, scalable and highly available cloud and container platforms.\n* Develop and maintain DevOps scripts, pipeline configurations and Infrastructure as Code.\n* Create, modify, review and commit code directly to GitLab repositories.\n* Implement and maintain CI/CD pipelines using GitLab CI/CD, Jenkins, Helm and Terraform.\n* Use AI-assisted engineering tools such as Kiro and GitLab Duo for development, code reviews and automation.\n* Engineer and support containerised workloads across OpenShift, Kubernetes, AWS and Pivotal Cloud Foundry (PCF).\n* Support application modernisation, microservices adoption and containerisation initiatives.\n* Implement messaging and event-driven solutions using Kafka and RabbitMQ.\n* Establish monitoring, alerting and observability using Splunk, Datadog, DxAPM and OpenTelemetry.\n* Implement security and access management using Vault, IAM, PingFederate and Qualys.\n* Perform Linux/RHEL administration and troubleshoot infrastructure and platform issues.\n* Support production incidents, root-cause analysis, service recovery and disaster recovery.\n* Improve automation, platform reliability, security and deployment efficiency.\n* Collaborate with development, infrastructure, security, architecture and production-support teams.\n\nMandatory Technical Skills\n\n**Cloud Platform**\n\n* AWS\n\n**Container Platforms**\n\n* OpenShift\n* Kubernetes\n* Pivotal Cloud Foundry (PCF)\n\n**CI/CD & Version Control**\n\n* GitLab\n* GitLab CI/CD\n* Jenkins\n* Git-based development workflows, branching, merge requests and code reviews\n\n**Infrastructure as Code & Automation**\n\n* Terraform\n* Helm\n\n**AI-Assisted Engineering**\n\n* Kiro\n* GitLab Duo\n\n**Messaging & Event Streaming**\n\n* Kafka\n* RabbitMQ\n\n**Monitoring & Observability**\n\n* Splunk\n* Datadog\n* DxAPM\n* OpenTelemetry\n\n**Security & Identity Management**\n\n* Vault\n* IAM\n* PingFederate\n* Qualys\n\n**Operating Systems**\n\n* Linux / RHEL\n\n**Additional Technical Knowledge**\n\n* Microservices architecture\n* Cloud-native engineering\n* Containerisation\n* Platform resilience and high availability\n* Automated software delivery\n\nExperience & Candidate Requirements\n\n* 8+ years of relevant experience in DevOps, Cloud Platform Engineering, Infrastructure Engineering or Site Reliability Engineering.\n* Strong hands-on experience engineering and supporting large-scale, business-critical platforms.\n* Proven experience developing and maintaining production-grade CI/CD pipelines.\n* Strong practical knowledge of GitLab workflows, including code development, repository check-ins, merge requests and peer reviews.\n* Hands-on experience with Infrastructure as Code and automation.\n* Experience operating highly available platforms with security, monitoring, resilience and disaster recovery requirements.\n* Strong troubleshooting and problem-solving skills across application, platform, infrastructure and deployment layers.\n* Ability to work independently and collaborate with cross-functional engineering teams.\n* Banking, financial services or payment platform experience is highly preferred.\n\nImportant Role Expectation\n\nThis is a hands-on engineering and delivery position, not an advisory-only, governance or architecture-focused role.\n\nCandidates must be comfortable with:\n\n* Writing and modifying DevOps code and configuration.\n* Directly committing changes to GitLab repositories.\n* Building and maintaining CI/CD automation.\n* Troubleshooting cloud and container platform issues.\n* Using Kiro and GitLab Duo in day-to-day engineering activities.\n\n**Practical experience with AI-assisted engineering tools and direct GitLab code contributions is essential.**\n\nPay: Up to ₹130,000.00 per month\n\nExperience:\n\n* OpenShift: 5 years (Required)\n* Kubernetes: 5 years (Required)\n\nWork Location: Remote",
    "found_at": "2026-12-24T10:50:23+00:00",
-   "status": "new",
-   "updated_at": "2026-12-24T10:50:23+00:00",
+   "status": "review",
+   "updated_at": "2026-12-24T10:50:25+00:00",
    "history": [
     {
      "at": "2026-12-24T10:50:23+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-24T10:50:25+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: across, also, application, architecture, automation",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "resume@fiddleleafsolutions.com",
+    "subject": "Application for Senior DevOps Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Fiddle Leaf Solutions,\n\nI am writing to apply for the Senior DevOps Engineer role. I am a Senior Software Engineer, 7+ years, and my background in across, also, application matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "61735ebd1f98": {
    "id": "61735ebd1f98",
@@ -26350,15 +26404,39 @@
    "emails": [],
    "description": "### Job Summary\n\nWe are looking for an experienced and ambitious Senior Software Engineer with strong Java, Spring Boot SQL skills, and solid C#/.NET competence, to join our growing global and distributed product development team. As a tech-savvy software craftsman, you must have a deep understanding of coding principles, understand object-oriented programming and appreciate the agile development way of working. All developers are encouraged to consistently assist in innovation of the software development in terms of agility, DevOps and modern development technologies.\n\nThis role is anything but your average Senior Software Engineer job; you will have the opportunity to work on exciting new solutions in Warehouse Slotting and Warehouse Simulation (CLASS). We operate daily stand-ups, sprint retros and Scrum tactics. We pride ourselves as being an innovative company and provide you with all the modern tools that you will need to be successful in your lifelong career with us.\n\n#### What a day in the life looks like:\n\n* Develop and maintain applications using C#/.NET, PostgreSQL, and TypeScript.\n\n* Contribute to solution design, architecture, and technical decision-making.\n* Deliver high-quality, tested code following Agile and SOLID principles.\n* Resolve defects, support production issues, and implement enhancements\n* Support Azure DevOps, CI/CD pipelines, and development best practices.\n* Mentor junior engineers and participate in code reviews and estimations.\n\n#### What you bring to the team\n\n* 5+ years of software development experience.\n* Hands-on experience with **C#/.NET** development.\n* Proficiency in **JavaScript/TypeScript, HTML, and CSS**.\n* Solid understanding of **OOP, design patterns, ORM frameworks, and REST APIs**.\n* Experience with **Azure DevOps, Git, and Agile methodologies**.\n* Strong communication and problem-solving skills.\n\n#### Preferred Qualifications\n\n* Experience with **Kubernetes, CI/CD pipelines, and cloud-native applications**.\n* Knowledge of **OWASP security practices** and containerized deployments.\n* Experience with **AI-assisted development tools** (e.g., Claude, Kiro).\n* Exposure to **retail, logistics, or supply chain software domains**.\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-24T10:50:23+00:00",
-   "status": "new",
-   "updated_at": "2026-12-24T10:50:23+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-24T10:50:25+00:00",
    "history": [
     {
      "at": "2026-12-24T10:50:23+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-24T10:50:25+00:00",
+     "status": "low_match",
+     "note": "score 12"
     }
-   ]
+   ],
+   "score": 12,
+   "reasons": [
+    "Matched: Software",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Program",
+    "SR",
+    "Operations",
+    "OOPS",
+    "HTML",
+    "Agile methodology"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr Software Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Infios,\n\nI am writing to apply for the Sr Software Developer role. I am a Senior Software Engineer, 7+ years, and my background in Software matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "5670198021f9": {
    "id": "5670198021f9",
@@ -26374,15 +26452,35 @@
    "emails": [],
    "description": "We re looking for an experienced engineer to own solutions from application code through production. You ll build and maintain Python applications, manage AWS and Linux environments, improve CI/CD and deployment reliability, and use AI-assisted development tools to deliver software safely.\n\nThis is a hands-on role spanning application development, cloud infrastructure, deployments, and production support.\n\nWhat You ll Do\n\n* Develop and maintain applications using Python, Django, and Django REST Framework.\n* Build APIs, background workers, integrations, and AWS Lambda functions.\n* Support legacy Python applications and Python 3.x environments.\n* Manage AWS services, Linux environments, application servers, and deployments.\n* Maintain infrastructure automation using SaltStack, Packer, Docker, and Serverless Framework.\n* Build and improve Jenkins-based CI/CD and release pipelines.\n* Improve system reliability through monitoring, canary deployments, rollback, retry, and recovery practices.\n* Maintain database, messaging, authentication, security, and external-service integrations.\n* Manage Python dependencies, runtime environments, package builds, and reproducible deployments.\n* Use AI tools for code analysis, development, refactoring, troubleshooting, and documentation.\n* Review AI-generated work through human review, security checks, and engineering approval.\n\nWhat You ll bring\n\n* 7+ years of software engineering experience.\n* Strong expertise in Python, Django, and Django REST Framework.\n* Hands-on AWS experience, particularly with Lambda and event-driven services.\n* Experience managing Linux-based application environments.\n* Strong knowledge of CI/CD, Jenkins, Docker, deployment automation, and production support.\n* Experience with SaltStack or a similar configuration-management tool.\n* Knowledge of MySQL or RDS, REST APIs, queues, authentication, TLS, and application security.\n* Practical experience with AI coding assistants, LLMs, or AI-enabled engineering workflows.\n* Strong debugging, problem-solving, communication, and ownership skills.\n\nAdditional experience we value\n\n* Python 2-to-3 upgrades and dependency management.\n* Ubuntu or Amazon Linux, Packer, AMIs, Gunicorn, Nginx, Apache, or systemd.\n* AWS services such as S3, SQS, SNS, SES, Kinesis, IAM, Route 53, and CloudFront.\n* Messaging, notification, GIS, XML, cryptography, or third-party API integrations.\n* Secure development, secrets management, vulnerability scanning, and production observability.\n* Supporting high-availability or business-critical systems.\n\nWhy Choose Us Dive into a World Where Innovation Meets Impact!\n\n* **Ignite**  Your  **Passion**  with Thriving  **Innovation**  : Step into an environment where  **energy**  and  **forward-thinking**  are the norms, not the exception. Were not just about keeping up; were about  **leading the charge**  . Immerse yourself in a culture that  **breathes creativity**  , values  **continuous learning**  , and thrives on  **staying several steps ahead**  in the technology race.\n* Shape the Future with  **Significant Impact**  : Here, your work doesnt just add value-it sets the direction. Be at the heart of driving our technological evolution, where every  **contribution**  you make leaves a lasting imprint on our projects and echoes in the  **satisfaction**  of our users. Its not just about being part of the journey; its about  **leading the way**  .\n* Experience the Power of Unified Collaboration: Join forces with a band of skilled visionaries-  **product managers, designers**  , and  **developers**  who share a boundless passion for excellence and a  **relentless drive**  to deliver nothing but the best. Our unity is our strength, fostering a  **collaborative spirit**  that turns innovative  **ideas into reality**  .\n* Be a Pioneer of Innovation: With us,  **agility**  is more than a buzzword; its our essence. We  **embrace change**  , turning  **challenges into opportunities**  with our dynamic approach. Our commitment to your growth is unwavering, offering flexible schedules, personalized training, and a  **purpose-driven career**  path that encourages every team member to flourish.\n* A  **Culture**  That Cares: Beyond just creating innovative solutions, we cultivate a positive atmosphere where  **mistakes are stepping stones to mastery**  , not missteps to be feared. We offer  **comprehensive benefits**  , including health and term insurance, alongside rewards and recognitions that celebrate your hard work and dedication.\n* Live by Our \"CLIP\" Values:  **Customer First, Learning, Integrity, People**  -these values guide us, shining as our North Star, inspiring us to grow, innovate, and lead with conviction, and are driven by  **passions**  and relish in  **crafting high-quality software**  .\n* Join Our Journey: Embark on a path where  **no two days are the same**  , if coding is your refuge and excellence your standard, your search ends here.\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-24T10:50:23+00:00",
-   "status": "new",
-   "updated_at": "2026-12-24T10:50:23+00:00",
+   "status": "review",
+   "updated_at": "2026-12-24T10:50:25+00:00",
    "history": [
     {
      "at": "2026-12-24T10:50:23+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-24T10:50:25+00:00",
+     "status": "review",
+     "note": "score 75"
     }
-   ]
+   ],
+   "score": 75,
+   "reasons": [
+    "Matched: Security, Artificial Intelligence, Cloud Infrastructure, Code review, API",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Server",
+    "Lambda Expressions"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr Python, Cloud Infrastructure & AI Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Everbridge Inc.,\n\nI am writing to apply for the Sr Python, Cloud Infrastructure & AI Engineer role. I am a Senior Software Engineer, 7+ years, and my background in Security, Artificial Intelligence, Cloud Infrastructure matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "0f97ec4f5a6c": {
    "id": "0f97ec4f5a6c",
@@ -26398,15 +26496,37 @@
    "emails": [],
    "description": "**Job Summary**    \n\nTogether AI is building the AI Native Cloud, an end-to-end platform for the full generative AI lifecycle, combining the fastest LLM inference engine with state-of-the-art GPU cloud infrastructure. The Together Cloud team builds the Together GPU Clusters flagship IaaS product that provides high-performance, AI-ready GPU clusters through a self-serve cloud console, along with the virtualized infrastructure layer powering Togethers inference, RL, and fine-tuning products.\n\nAs a Senior Software Engineer focusing on AI Compute in the Together Cloud org, you will build and own major components of the next generation AI cloud platform - a highly available, global cloud infrastructure with cutting-edge virtualization of the latest ML hardware: GB300s/VRs, BlueField DPUs, InfiniBand and dual/quad-plane RoCEv2 fabrics. That virtualized computing platform powers our own SaaS products - inference, RL, and fine-tuning - and serves external cloud customers through self-serve offerings such as on-demand/reserved Kubernetes/Slurm clusters, across dozens of data centers and hundreds of thousands of GPUs.\n\nThe hard problems in rapidly scaling heterogeneous GPU fleets are software problems: fully automated bootstrapping of GPU data centers, high-performance virtualization of GPU compute and DC networking without compromising isolation or portability, and fault-tolerant decentralized control planes. We solve them by building global and in-DC services, Kubernetes operators, and high-performance SDN libraries, forking hypervisors and Linux kernels, and building infra tailored to inference and fine-tuning. Youll own massive greenfield projects across their full lifecycle - scoping the problem and writing PRDs with our PMs, designing the system, and building it through to GA launch.\n\nTo be successful, youll need to be deeply technical, ready to own projects truly end-to-end, and an excellent communicator - strong software development fundamentals, strong systems knowledge and troubleshooting instincts, and the collaboration and diplomacy skills to work across teams.\n\n  \n   \n  **Responsibilities**    \n\n* **Build the GPU and network virtualization stack:**  the hypervisor, kernel, and SDN work that makes GPU compute and DC networking high-performance, portable, and strongly isolated across heterogeneous hardware.\n* **Build and maintain our in-DC IaaS layer:**  the services, Kubernetes operators, and libraries that provision and manage compute, storage, and networks in our data centers, including VMs, parallel filesystems, VPCs, and InfiniBand partitions. Implement and harden the bring-up path for a new Vera Rubin data center with thousands of GPUs.\n* **Scale the distributed GPU scheduling and global management plane:**  the control-plane services behind on-demand and reserved clusters, including the automation that onboards new capacity and raises per-cluster limits.\n* **Harden the monitoring and automated remediation layer for fault tolerance:**  automated detection, isolation, and recovery of failed nodes that keeps distributed pretraining and large-scale inference fault-tolerant.\n* **Own your components end-to-end:**  write the design docs, break the work into milestones that ship incrementally, and improve the reliability of whats already in production.\n* **Raise the bar around you:**  code review, design feedback, and mentoring junior engineers.\n* **Build the tooling other teams rely on:**  testing frameworks, developer tools, and documentation that make our systems robust and usable across teams, plus contributions to the core, open-source Together AI platform.\n\n **Requirements**    \n\n* 5+ years of professional software development experience, with strong proficiency in at least one backend programming language (Golang desired).\n* Demonstrated ownership of large-scale projects driven end-to-end to completion, writing high-performance, well-tested, production-quality code.\n* Demonstrated experience building and operating high-performance and/or globally distributed micro-service architectures across one or more cloud providers (AWS, Azure, GCP).\n* Strong systems knowledge across compute, networking, and storage, including concurrency, memory management, performant I/O, and scale.\n* Excellent communication skills - able to write clear design docs and work effectively with both technical and non-technical team members.\n* Experience building and operating reliable, customer-facing production systems at scale, and owning the infrastructure automation (Terraform, Ansible), observability (Prometheus, Grafana), and CI/CD (GitHub Actions, ArgoCD) that keep them healthy.\n\n **Preferred Qualifications**    \n\n* Proficiency with Kubernetes internals, such as implementing non-trivial Kubernetes operators, device/storage/network plugins, custom schedulers, or patches to Kubernetes itself\n* Proficiency with VMs/hypervisors, such as QEMU/KVM, cloud-hypervisor, VFIO, virtio, PCIE passthrough, Kubevirt, SR-IOV\n* Proficiency with DC networking tech + solutions, such as VLAN, VXLAN, VPN, VPC, OVS/OVN\n* Experience with Cluster API or similar\n* Experience working on high-performance compute, networking, and/or storage\n* Experience virtualizing GPUs and/or InfiniBand\n* Experience building IaaS or PaaS systems at scale\n* Experience with DPUs/SmartNICs\n* GPU programming, NCCL, CUDA knowledge\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-24T10:50:23+00:00",
-   "status": "new",
-   "updated_at": "2026-12-24T10:50:23+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-24T10:50:25+00:00",
    "history": [
     {
      "at": "2026-12-24T10:50:23+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-24T10:50:25+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: Artificial Intelligence, Software, Cloud Infrastructure, Languages",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Microsoft Azure",
+    "Frontier",
+    "GCP",
+    "Tolerance"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr Software Engineer - AI Compute - Taniya Malviya",
+    "body": "Dear Hiring Team at Togetherai,\n\nI am writing to apply for the Sr Software Engineer - AI Compute role. I am a Senior Software Engineer, 7+ years, and my background in Artificial Intelligence, Software, Cloud Infrastructure matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "43d0eff8aeb4": {
    "id": "43d0eff8aeb4",
@@ -26422,15 +26542,32 @@
    "emails": [],
    "description": "##### **Project description**\n\nThe ideal candidate will have a strong understanding of Customer ID & Profile Core Support and will be responsible for eyes-on-glass monitoring, incident triage and ownership, troubleshooting and restoration, app enhancements, cross-team collaboration, platform and application stack awareness, and service quality and process excellence\n\n##### **Responsibilities**\n\nTriage & Incident Ownership\n\nPerform rapid intake, triage, and prioritization of alerts, tickets, and incidents.\n\nAct as Incident Owner during high-severity events, ensuring clear communication, timely updates, and swift restoration of service.\n\nMaintain accurate, real-time incident timelines and post-incident documentation.\n\nTroubleshooting & Restoration\n\nExecute root-cause isolation across application, middleware, APIs, data, and infrastructure layers.\n\nUse observability and monitoring platforms to correlate logs, metrics, and traces; identify anomalies, performance bottlenecks, and failure patterns.\n\nPerform targeted mitigations, rollbacks, configuration fixes, and coordinate hotfixes to restore service quickly.\n\nApplication development/enhancement\n\nDeveloping features, enhancements, and bug fixes\n\nCross-Team Collaboration\n\nEngage with Application Development, DevOps, Database, Network, Security, QA, and vendor partners to drive efficient problem resolution.\n\nProvide clear technical context, hypothesis-driven analysis, and evidence from monitoring platforms to accelerate fixes.\n\nFacilitate postmortems and continuous improvement actions.\n\nPlatform & Application Stack Awareness\n\nIdentify and recognize the application stack, including UI/front end, backend services, APIs, queues, databases, caches, containers, orchestration, and networking, for each impacted service to quickly isolate the source of issues.\n\nMaintain runbooks, service maps, and dependency diagrams to speed up diagnosis.\n\nService Quality & Process Excellence\n\nContribute to automation and self-healing routines, including alert tuning, auto-remediation, and runbooks.\n\nIdentify monitoring gaps and opportunities to improve observability.\n\n##### **Skills**\n\nMust have\n\nJava: Expertise in Java 25 and demonstrated experience developing enterprise systems using Java.\n\nPython: Strong knowledge of Python and experience with Python frameworks.\n\nCloud ETL: Experience with any cloud ETL platform and data integration processes that extract data from multiple sources, transform it into a structured format, and load it into a target system. AWS Glue and Apache Spark are examples.\n\nAWS: Solid understanding of AWS cloud services and integration, including services such as Lambda and DynamoDB.\n\nWeb services: Solid understanding of SOAP, REST, and Web API-based service protocols.\n\nMessaging: Experience with integration using any message broker and an understanding of event-based systems, including publish/subscribe, event streaming, loosely coupled architectures, and asynchronous integrations.\n\nObservability: Awareness of and hands-on experience using any observability platform for monitoring, logging, metrics, traces, anomaly detection, and troubleshooting.\n\nVersion control: Knowledge of Git.\n\nCandidate should be trainable, flexible to learn and have a zeal / curiosity of “what/why/how\n\nNice to have\n\nExperience with FastAPI.\n\nExperience with Amazon Neptune.\n\nExperience with .NET.\n\nExceptional triage and situational analysis skills for production support.\n\nEffective verbal and written communication skills.\n\nAirline domain knowledge is a plus.\n\n##### **Other**\n\nLanguages\n\nEnglish: C1 Advanced\n\nSeniority\n\nSenior\n\n  \n\nRemote India, India\n\nReq. VR-125517\n\nJava Full Stack\n\nCross Industry Solutions\n\n23/12/2026\n\nReq. VR-125517",
    "found_at": "2026-12-24T10:50:23+00:00",
-   "status": "new",
-   "updated_at": "2026-12-24T10:50:23+00:00",
+   "status": "review",
+   "updated_at": "2026-12-24T10:50:25+00:00",
    "history": [
     {
      "at": "2026-12-24T10:50:23+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-24T10:50:25+00:00",
+     "status": "review",
+     "note": "score 98"
     }
-   ]
+   ],
+   "score": 98,
+   "reasons": [
+    "Matched: across, api, apis, app, application",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Java Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Luxoft,\n\nI am writing to apply for the Java Developer role. I am a Senior Software Engineer, 7+ years, and my background in across, api, apis matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "fb1f1721a0f1": {
    "id": "fb1f1721a0f1",
@@ -26446,15 +26583,38 @@
    "emails": [],
    "description": "### Job Summary\n\nJob Title: GTM Engineer (Clay Specialist)\n\nLocation: Remote\n\nRole Type: Full-Time\n\nWorking Hours: 9AM - 6PM Sydney Time (AEST), Monday to Friday\n\n### Responsibilities\n\nWere seeking an experienced GTM Engineer to join a fast-growing enterprise SaaS company building out their outbound and revenue operations function. This role sits at the intersection of go-to-market strategy and technical execution: you'll architect lead enrichment workflows, design account scoring models, build signal-based outbound plays, and operationalise the full GTM stack to drive qualified pipeline into the sales team.\n\nClay is the core of this role. You'll be expected to design and ship complex Clay tables that combine multiple data providers, AI agents, and webhook integrations to surface accounts and contacts that match tightly defined ICPs. You'll also connect Clay outputs into the broader stack (sequencers, CRM, Slack, and BI tools) so the sales team has clean, prioritised, contextual data to act on every day.\n\nThis isn't a list-builder role. You're expected to think like a GTM strategist: understand the buying committee in enterprise SaaS deals, map account hierarchies, identify trigger events that signal buying intent, and translate that thinking into automated workflows that produce measurable pipeline.\n\n**What success looks like:** By the end of month one, you'll have audited the existing GTM stack, identified the highest-leverage workflows to rebuild or ship, and have at least two signal-based plays running in production. By month three, you'll own the inbound and outbound data layer end-to-end, with the SDR and AE teams trusting your enrichment, scoring, and routing logic to drive their daily activity.\n\nThis role suits operators who get excited about combining GTM thinking with technical craft, want real ownership over revenue infrastructure, and want a seat where their work directly moves pipeline numbers.\n\n### Requirements\n\n* Excellent spoken and written English with strong, proactive communication skills (this role requires direct collaboration with sales, marketing, and RevOps stakeholders)\n* 3-5 years hands-on experience in a GTM Engineering, RevOps, or Growth Engineering role\n* Expert-level proficiency in Clay, including complex table architecture, conditional logic, AI columns, custom JavaScript, HTTP API integrations, and waterfall enrichment strategies\n* Deep understanding of enterprise SaaS GTM motions: ICP definition, account-based outbound, buying committee mapping, intent data, and signal-based selling\n* Proven track record building outbound or lead enrichment systems that drove measurable pipeline impact in a B2B SaaS environment\n* Strong working knowledge of the modern GTM stack: Salesforce or HubSpot, Outreach or Salesloft, Apollo, ZoomInfo, LinkedIn Sales Navigator, 6sense or Bombora, Slack\n* Comfortable writing API calls, working with webhooks, and reading basic JSON and JavaScript to extend Clay's native capabilities\n* Strong diagnostic thinking: ability to look at a leaking funnel and identify whether the issue is data quality, targeting, messaging, or routing logic\n* Understanding of how enrichment and scoring connect to downstream sales activity and pipeline conversion\n* Confident presenting your work and reasoning to senior commercial stakeholders; you can explain why a workflow is built the way it is and defend trade-offs\n* Ability to self-manage documentation, workflow ownership, and stakeholder updates without heavy oversight\n* Availability for full-time hours Monday to Friday with Sydney business hour overlap\n* Responsiveness on Slack within working hours and active participation in daily standups and weekly GTM reviews\n* Fast and reliable internet connection; your own laptop or desktop suitable for the role; a quiet working environment; a good quality microphone or headset\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-24T10:50:23+00:00",
-   "status": "new",
-   "updated_at": "2026-12-24T10:50:23+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-24T10:50:25+00:00",
    "history": [
     {
      "at": "2026-12-24T10:50:23+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-24T10:50:25+00:00",
+     "status": "low_match",
+     "note": "score 38"
     }
-   ]
+   ],
+   "score": 38,
+   "reasons": [
+    "Matched: Artificial Intelligence, API, Data quality",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Calling",
+    "Calls",
+    "Hubspot",
+    "Navigation",
+    "Gtm"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for GTM Engineer (Clay Specialist) - Taniya Malviya",
+    "body": "Dear Hiring Team at Secure Iq Services,\n\nI am writing to apply for the GTM Engineer (Clay Specialist) role. I am a Senior Software Engineer, 7+ years, and my background in Artificial Intelligence, API, Data quality matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "7c7433e87f73": {
    "id": "7c7433e87f73",
@@ -26470,15 +26630,35 @@
    "emails": [],
    "description": "Job Summary\n\nWe are looking for an experienced Senior IBM Integration Developer with strong hands-on expertise in IBM API Connect and IBM DataPower to design, develop, implement and support enterprise-level integration solutions.\n\nThe ideal candidate should have extensive experience in API development, integration architecture, API security, data transformation and middleware technologies, preferably within the banking or financial services domain.\n\nKey Responsibilities\n\n* Design, develop and implement enterprise integration solutions using IBM API Connect and IBM DataPower.\n* Develop, configure and manage RESTful and SOAP APIs.\n* Work on API lifecycle management, including API creation, publishing, deployment and migration.\n* Configure API security policies, including OAuth 2.0, JWT, Mutual TLS and WS-Security.\n* Develop custom policies and API logic using GatewayScript and XSLT.\n* Implement API rate limiting, authentication, authorisation and traffic management policies.\n* Configure IBM DataPower Multi-Protocol Gateway (MPG) and XML Firewall.\n* Perform XML/JSON data transformation, payload validation and message processing.\n* Work with IBM App Connect Enterprise (ACE) and IBM MQ for enterprise application integration.\n* Develop REST/JSON services and Node.js-based APIs.\n* Provide L2/L3 production support, troubleshooting and root cause analysis.\n* Monitor middleware services, analyse logs and ensure high availability of integration platforms.\n\nRequired Technical Skills\n\n* Strong hands-on experience with **IBM API Connect (APIC)**.\n* Extensive experience with **IBM DataPower Gateway**.\n* Proficiency in GatewayScript and XSLT.\n* Strong understanding of REST, SOAP, XML and JSON.\n* Experience implementing OAuth 2.0, JWT, Mutual TLS and WS-Security.\n* Experience with IBM ACE and IBM MQ.\n* Knowledge of API management, gateway configuration and security policies.\n* Experience with Node.js and API development.\n* Familiarity with Oracle, MySQL, Git, GitHub, Postman and SoapUI.\n* Experience with API Connect migration, preferably V5 to V10.\n\nPreferred Qualifications\n\n* Bachelors degree in Computer Science, Information Technology or a related discipline.\n* Previous experience working on banking or financial services integration projects.\n* Experience supporting enterprise-scale middleware and API integration environments.\n\nWhat Were Looking For\n\nA hands-on integration specialist who can independently manage API development, middleware integration, security implementation and production support within complex enterprise banking environments.\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-24T10:50:23+00:00",
-   "status": "new",
-   "updated_at": "2026-12-24T10:50:23+00:00",
+   "status": "review",
+   "updated_at": "2026-12-24T10:50:25+00:00",
    "history": [
     {
      "at": "2026-12-24T10:50:23+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-24T10:50:25+00:00",
+     "status": "review",
+     "note": "score 75"
     }
-   ]
+   ],
+   "score": 75,
+   "reasons": [
+    "Matched: API, Management, API Management, Enterprise integration, Architecture",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Data Transformation",
+    "Connect"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr IBM Integration Developer - API Connect & DataPower - Taniya Malviya",
+    "body": "Dear Hiring Team at Gsstech Group,\n\nI am writing to apply for the Sr IBM Integration Developer - API Connect & DataPower role. I am a Senior Software Engineer, 7+ years, and my background in API, Management, API Management matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "855a3ed6782d": {
    "id": "855a3ed6782d",
@@ -26494,15 +26674,39 @@
    "emails": [],
    "description": "**Full Stack Lead**\n\n**Experience:** 8+ Years  \n **Location:** Remote  \n **Employment Type:** Full-time\n\n**About the Role**\n\nWe are looking for an experienced Full Stack Developer with strong expertise in Node.js, TypeScript, and Next.js to join our engineering team.\n\nYou will be responsible for building scalable web applications, developing backend APIs, creating responsive frontend interfaces, and integrating third-party services.\n\nYou will work closely with product managers, designers, and other engineers to build and maintain production-ready applications used by real customers.\n\nWe are also developing AI-powered applications and agent-based solutions, so experience with LLMs, RAG, and AI development frameworks will be a significant advantage.\n\nWhat Youll Do\n\n* Develop and maintain backend services using Node.js and TypeScript.\n* Build responsive and user-friendly frontend applications using Next.js and React.\n* Design, develop, and integrate REST APIs and third-party services.\n* Work with SQL and NoSQL databases, including database design, queries, and performance optimisation.\n* Build reusable frontend components and manage application state.\n* Write unit and integration tests to ensure application quality.\n* Debug and resolve issues across frontend and backend systems.\n* Collaborate with product managers, designers, and engineering teams.\n* Participate in code reviews and contribute to technical architecture decisions.\n* Work with cloud environments to deploy, monitor, and maintain applications.\n* Develop and integrate AI-powered features using LLMs, vector databases, and agent orchestration frameworks.\n\n**Must-Have Skills Experience**\n\n* 5+ years of professional software development experience with Node.js and TypeScript.\n* Strong hands-on experience with Next.js (App Router or Pages Router).\n* Good understanding of React, component architecture, hooks, and state management (Redux, Zustand, or similar).\n* Strong knowledge of REST API development and integration.\n* Understanding of asynchronous programming, promises, async/await, and event-driven architecture.\n* Experience working with at least one major database such as PostgreSQL, MySQL, or MongoDB.\n* Experience with vector databases such as Pinecone, Weaviate, pgvector, or Azure AI Search, particularly for RAG applications.\n* Experience with AI orchestration frameworks such as LangChain and LangGraph.\n* Familiarity with Langfuse or similar LLM monitoring and observability tools.\n* Experience with Git, code reviews, and CI/CD pipelines.\n* Working knowledge of cloud platforms such as AWS, Azure, or GCP.\n* Strong debugging, problem-solving, and communication skills.\n\n**Good to Have**\n\n* Experience with Docker and Kubernetes.\n* Knowledge of message queues such as Kafka, RabbitMQ, AWS SQS, or Azure Service Bus.\n* Understanding of OAuth 2.0, OIDC, and authentication platforms such as Microsoft Entra ID or Okta.\n* Experience with testing frameworks such as Jest, Playwright, or Cypress.\n* Hands-on experience integrating LLM APIs such as OpenAI, Azure OpenAI, or Anthropic.\n* Experience building AI agents with guardrails, content safety checks, cost controls, and human approval workflows.\n* Experience integrating enterprise platforms such as SAP or ServiceNow.\n* Familiarity with long-running workflow engines such as Temporal or Azure Durable Functions.\n\n**Why Join Us**\n\n* Work remotely with a flexible working environment.\n* Build production-grade applications using modern technologies.\n* Work on real-world AI, LLM, and agentic AI solutions.\n* Collaborate with experienced product and engineering teams.\n* Opportunity to contribute to architecture, technology decisions, and product development.\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-24T10:50:23+00:00",
-   "status": "new",
-   "updated_at": "2026-12-24T10:50:23+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-24T10:50:25+00:00",
    "history": [
     {
      "at": "2026-12-24T10:50:23+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-24T10:50:25+00:00",
+     "status": "low_match",
+     "note": "score 25"
     }
-   ]
+   ],
+   "score": 25,
+   "reasons": [
+    "Matched: Azure Service Bus, AWS",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Debugging",
+    "Bus",
+    "Docker",
+    "Cypress",
+    "Asynchronous",
+    "DBMS"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full Stack Lead - Taniya Malviya",
+    "body": "Dear Hiring Team at Deservely,\n\nI am writing to apply for the Full Stack Lead role. I am a Senior Software Engineer, 7+ years, and my background in Azure Service Bus, AWS matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   }
  },
  "runs": [
