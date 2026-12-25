@@ -26722,15 +26722,32 @@
    "emails": [],
    "description": "Remote senior software engineer contract, US$23.08 an hour\n\nMoniSa Enterprise is looking for senior software engineers for a remote contract.\n\nThe work: review and improve code written by AI. You find bugs and weak design, fix them, and explain your reasons in clear English. This is a software engineering job, not a testing job.  \nPay: US$23.08 an hour.  \nTime: 3 months, 40 hours a week, with 4 hours a day overlapping US Pacific time.  \nYou need: at least 7 years of professional software engineering, strong skills in a language such as Python, JavaScript, Java, C++ or Go, code review experience, and a LinkedIn profile.  \nYou must live in: Bangladesh, Brazil, Colombia, Egypt, Ghana, India, Indonesia, Nigeria, Pakistan or Turkey.\n\nApply here: https://docs.google.com/forms/d/e/1FAIpQLSflNbXX2OWBO75a-K0nE57yAVHhVbuCH3kgYaWBKFYFF9rf0g/viewform\n\nYou need a Google account to upload your CV.\n\nPay: Up to ₹2,145.00 per hour\n\nExpected hours: No more than 40.0 per week\n\nWork Location: Remote",
    "found_at": "2026-12-25T10:59:03+00:00",
-   "status": "new",
-   "updated_at": "2026-12-25T10:59:03+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-25T10:59:06+00:00",
    "history": [
     {
      "at": "2026-12-25T10:59:03+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-25T10:59:06+00:00",
+     "status": "low_match",
+     "note": "score 42"
     }
-   ]
+   ],
+   "score": 42,
+   "reasons": [
+    "Matched: code, contract, design, engineer, engineering",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Remote senior software engineer contract - Taniya Malviya",
+    "body": "Dear Hiring Team at MoniSa Enterprises Pvt. Ltd.,\n\nI am writing to apply for the Remote senior software engineer contract role. I am a Senior Software Engineer, 7+ years, and my background in code, contract, design matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "c59889bc78ae": {
    "id": "c59889bc78ae",
@@ -26746,15 +26763,34 @@
    "emails": [],
    "description": "**Job Summary**    \n\nThe Wikimedia Foundation is looking for a Senior Software Engineer to join the Product Safety and Integrity team (PSI) and build new security features to protect Wikipedia and our other projects. This is a very hands-on engineering role, working alongside a team of engineers and product managers to design and implement new features to protect and reassure our users and to ensure the platform remains resilient against attacks.\n\nYou are a seasoned software engineer with experience building security features in large-scale systems. You understand the importance of testing and documentation, and common pitfalls in developing secure web applications. You have a passion for the WMF mission. We operate in a highly transparent manner, and the work we do touches thousands of editors every day.\n\nYou will be working primarily on the MediaWiki platform which powers Wikipedia. As a top 10 website, we must meet stringent performance standards while addressing new security challenges such as supporting modern authentication technologies, detecting and preventing platform abuse from bots, and planning and rolling out improvements to our security architecture by defending against emerging threats.\n\n**Must be available for team meetings and synchronous collaboration from 15:00 UTC and 21:00 UTC.**\n\n  \n   \n  **Responsibilities**    \n\n* **Delivery and enablement**  - Consistently leads the team in the delivery of medium complexity security initiatives (with support) from technical discovery through delivery. Breaks down initiatives into features, drive estimation and manage scope. Identifies risks early, and helps the team make pragmatic tradeoffs across quality, velocity, maintainability, and user impact.\n* **Implementation**  - Takes ownership of improving the security of a product that serves a global, multilingual audience across web and app surfaces. Leads system design for medium-sized projects and can design and build accessible, adaptable, scalable components.\n* **Production support**  - Consistently leads successful response and follow up to production issues and incidents affecting the team, and communicates in a clear and timely way about impact and resolution. Ensures the team learns from problems and adjusts accordingly.\n* **Quality, testing and observability**  - Consistently builds and improves systems & software that is secure, easy to test, observe and debug. Instruments features that enable deeper analysis by Product Analysts. Contributes to healthier testing, software quality and secure development practices in the organization.\n* **Cross-functional collaboration**  - Partners with product managers, designers, analysts, and engineers to shape pragmatic solutions that balance security considerations and privacy with user needs, technical constraints, platform expectations, and delivery timelines.\n* **Prioritisation**  - Proactively identifies high-impact technical opportunities and risks across a quarter, partners with the team to shape priorities and sequencing. Actively keeps the team aligned on outcomes, capacity, and shared goals.\n* **Mentorship**  - Actively supports the growth and success of others. Mentors engineers through thoughtful security and code review, technical design, pairing, delegation of meaningful ownership, and modeling strong engineering judgment. Encourage team mates to ask questions and raise concerns.\n* **Culture and standards**  - Raises team standards in security and code review, technical design, testing, documentation, accessibility, observability, and decision-making - fostering transparency, empathy, and collaboration.\n* **Operational Awareness**  - Plans work with awareness of downstream or upstream effects. Actively supports hiring and onboarding.\n\n  \n   \n  **Qualities that are important to us**    \n\n* **Clear communicator**  - You can explain your ideas simply and adapt your communication to different audiences across engineering, product, and non-technical audiences in both synchronous and asynchronous channels.\n* **Autonomy**  - Operates with high autonomy in a team setting and builds autonomy in cross-team settings. You own your work end-to-end and help establish a culture of responsibility and follow-through.\n* **Feedback**  - You create a feedback-friendly environment. Models giving and receiving feedback with curiosity and empathy. Helps others resolve misunderstandings productively.\n* **Builds strong relationships**  - Proactively brings the right people into discussions, identifies process improvements, and facilitates team ceremonies.\n* **Comfortable with ambiguity**  - You are comfortable with ambiguity and can collaborate to solve complex problems with pragmatic solutions. Connects ideas and can regularly balance trade-offs across related domains to create well-rounded solutions.\n* **Continuous Learning**  - You adapt to ambiguity with desire to learn and discover by self-directing your learning in depth and breadth. You encourage and support learning in others. You proactively share knowledge to make it easier for others to contribute.\n* **Knowledge sharing**  - Strengthens team knowledge-sharing practices and consistently helps others understand and apply shared knowledge. You enjoy working with others to solve problems and are open to feedback. You inspire trust and progress through support, example, and thoughtful contributions.\n* **Outcome-oriented**  - You prioritise work that delivers value to users and aligns with organizational goals. You balance ideal solutions with the constraints of legacy, user expectations and delivery needs.\n\n **Skills And Experience**    \n\nWe value the right mindset and potential over a checklist of specific experiences, and these are the traits we've identified that make great additions to our team so far.\n\n* 5+ years of experience as a software engineer, ideally with focus on security or privacy\n* Experience using contemporary AI-based tools for security analysis and software development.\n* Ability to work effectively in a modern web application - ours is mostly PHP and JavaScript\n* Deep PHP experience isn't required, if you have enough experience in engineering, and back-end web development, to learn it and be useful\n* Driving technical quality and operational excellence by defining and reinforcing standards in testing, observability, and system reliability;\n* Comfortably and autonomously creating proofs of concept, writing design documents, and breaking down complex projects into actionable tasks to support less experienced team members\n* Experience in developing secure software or security and privacy-related product features\n* A strong interest in working with a talented security team and learning more specialist security skills such as exploiting and mitigating application-level vulnerabilities\n* Ability to explain complex security issues and their implications on privacy and risk to non-technical audiences\n* Sensitivity to the security and privacy challenges faced by participants in a large, international project\n* Experience working in a remote, distributed team\n\n **Additionally, we'd love it if you have**    \n\n* Experience working on anti-abuse mechanisms, such as detecting bots or coordinated activity\n* Previous experience building security countermeasures against attacks on technologies at the web, backend, and database level\n* Experience finding and fixing security bugs and reviewing code for security gaps\n* A working knowledge of threat modeling, secure design patterns and privacy by design\n* Prior experience with MediaWiki or Wikimedia projects\n* Contributions to open-source software\n\n  \n  \nDisclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-25T10:59:03+00:00",
-   "status": "new",
-   "updated_at": "2026-12-25T10:59:03+00:00",
+   "status": "review",
+   "updated_at": "2026-12-25T10:59:06+00:00",
    "history": [
     {
      "at": "2026-12-25T10:59:03+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-25T10:59:06+00:00",
+     "status": "review",
+     "note": "score 88"
     }
-   ]
+   ],
+   "score": 88,
+   "reasons": [
+    "Matched: Security analysis, Security Engineering, Security, Artificial Intelligence, Software",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "PHP"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr Software Engineer (Security) - Taniya Malviya",
+    "body": "Dear Hiring Team at Wikimedia Foundation,\n\nI am writing to apply for the Sr Software Engineer (Security) role. I am a Senior Software Engineer, 7+ years, and my background in Security analysis, Security Engineering, Security matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "30d03b8b673b": {
    "id": "30d03b8b673b",
@@ -26770,15 +26806,36 @@
    "emails": [],
    "description": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives of millions of people by bringing quality software to the federal space.\n\nWere looking for a **Digital Solutions Architect** to join our Oddball Labs team, developing and designing the technical solutions that win federal contracts and establishing a library of products and solution patterns that work for our broad federal customer base.\n\n### What youll be doing:\n\n* Support pre-RFP capture through solution whiteboarding, customer meetings, and concept development\n* Partner with capture managers, architects, designers, product partners, and engineers to explore new ideas and technical approaches build compelling narratives and supporting visuals\n* Support continuing capture, proposal, and pricing efforts throughout the qualification and response submission cycle\n* Lead the architecture, design, and build on software solutions ranging from prototypes to production systems\n* Deconstruct **RFPs, pws/sows**, and **Section L/M** criteria to drive compliant, responsive technical solutions\n* Write and contribute to technical volumes including architecture, DevSecOps, data strategy, and AI/ML approaches\n* Ensure solutions align with federal IT standards including **NIST 800-53, fedramp, fisma**, and **Section 508**\n* Build and maintain a library of products, reusable solution patterns, technical approaches, and past performance mappings\n* Stay current on federal digital services trends, AI/ML regulation, and govcon procurement dynamics\n* Write clean, maintainable, well-tested code and help establish good engineering practices within Labs\n* Performs other related duties as assigned\n\n### What you ll bring:\n\n* 7+ years in IT or software engineering with at least 3 years in a solutions architect or technical lead role supporting federal proposals\n* Proven track record developing winning technical solutions for government clients\n* Deep understanding of **Agile** delivery methods, **DevSecOps** principles, and **AI/ML** model lifecycle\n* Familiarity with **FAR, idiq/bpa** structures, and federal evaluation criteria\n* Comfortable with **AWS, Azure, Google Cloud**, and cloud-native architecture patterns\n* Strong written communication skills - you can translate complex technical ideas into clear, compelling proposal language\n* Thrives under deadline pressure, across teams, and in ambiguous environments\n* Communicates clearly and openly, whether leading a whiteboard session or writing a technical volume\n* Strong general software engineering experience with the ability to work across different tech stacks\n* Comfort operating in ambiguous problem spaces with evolving requirements\n* Experience designing and building modern applications, services, or platforms\n\n### Requirements:\n\n* Applicants must be authorized to work in the United States. In alignment with federal contract requirements, certain roles may also require U.S. citizenship and the ability to obtain and maintain a federal background investigation and/or a security clearance.\n\n### Education:\n\n* Bachelor s Degree\n\n*At Oddball, we may use AI-assisted tools as part of our recruitment process to help review applications, verify applicant information, and identify potentially fraudulent submissions. These tools support our recruiting team in maintaining a fair and secure hiring process. AI-generated findings are reviewed by our recruiting team and are not used as the sole basis for hiring decisions.*\n\n  \n  \nDisclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-25T10:59:03+00:00",
-   "status": "new",
-   "updated_at": "2026-12-25T10:59:03+00:00",
+   "status": "review",
+   "updated_at": "2026-12-25T10:59:06+00:00",
    "history": [
     {
      "at": "2026-12-25T10:59:03+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-25T10:59:06+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: Artificial Intelligence, Software, Google, Digital Services, AWS",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Microsoft Azure",
+    "GCP",
+    "Nist"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Digital Solutions Architect - Taniya Malviya",
+    "body": "Dear Hiring Team at Oddball,\n\nI am writing to apply for the Digital Solutions Architect role. I am a Senior Software Engineer, 7+ years, and my background in Artificial Intelligence, Software, Google matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "603fe9e4a4f7": {
    "id": "603fe9e4a4f7",
@@ -26794,15 +26851,35 @@
    "emails": [],
    "description": "**Work type:**\n\nOffice/Remote \n\n**Technical Level:**\n\nMiddle\n\n**Job Category:**\n\nSoftware Development\n\n**N-iX**  is a global software development service company that helps businesses across the globe create next-generation software products. Founded in 2002, we unite 2,400+ tech-savvy professionals across 40+ countries, working on impactful projects for industry leaders and Fortune 500 companies. Our expertise spans cloud, data, AI/ML, embedded software,   IoT  , and more, driving digital transformation across finance, manufacturing, telecom, healthcare, and other industries. Join N-iX and become part of a team where your ideas make a real impact.\n\n**About the Role**\n\nWe are looking for a Middle Frontend Engineer with strong experience in React and TypeScript to support and maintain production web applications. In this role, you will take ownership of client support requests, investigate and resolve production issues, and ensure fixes are successfully deployed and verified.\n\nYou will work across multiple branded deployments, shared libraries, and multi-tenant applications, diagnosing issues in existing code and collaborating with product and engineering teams to identify root causes and prevent recurring problems.\n\nThis role requires hands-on experience with AI-assisted engineering tools and agentic coding workflows to support debugging, root-cause analysis, testing, and issue resolution. It is an ownership-driven engineering position, not a junior or first-line helpdesk role.\n\n**Key Responsibilities**\n\n* Own client support requests end to end, from the initial report to a verified fix in production.\n* Triage, reproduce, investigate, diagnose, and resolve issues across multiple branded deployments.\n* Read, debug, and safely modify existing code to fix production issues and improve application stability.\n* Identify root causes of issues across frontend components, shared libraries, configurations, feature flags, translations, and backend integrations.\n* Communicate issue status, investigation progress, and resolutions to non-technical stakeholders using clear business language.\n* Maintain regular updates and document all communication and progress within Jira tickets.\n* Take fixes through the complete development lifecycle, including implementation, regression testing, pull requests, code reviews, CI checks, deployment, and production verification.\n* Identify recurring issues and collaborate with product teams to implement long-term root-cause fixes, improve documentation, and develop reusable AI agent skills.\n* Work with product and engineering teams to improve application reliability and support processes.\n* Manage multiple support tickets simultaneously, prioritise tasks, provide timely updates, and ensure issues are properly tracked.\n* Balance production support activities with new feature development, with an approximate 50% focus on support and 50% on new features.\n\n  **Technical Skills**\n\n  + Strong hands-on experience with React 19, React Hooks, Context API, component trees, and custom hooks.\n  + Good knowledge of TypeScript 5.9, including generics, discriminated unions, and strict typing.\n  + Experience with TanStack React Query and Axios, including debugging query keys, caching, invalidation, and API integrations.\n  + Experience with React Hook Form, including validation, default values, and dynamic forms.\n  + Familiarity with React Router v7, nested routes, loaders, and query parameter management.\n  + Experience with Material UI (MUI), Emotion, and tss-react, including themes, component overrides, and responsive styling.\n  + Understanding of Vite 6, environment configuration, code splitting, and build troubleshooting.\n  + Hands-on experience with Vitest and React Testing Library, including writing regression tests and mocking APIs.\n  + Understanding of frontend accessibility standards, WCAG basics, and performance optimisation.\n  + Experience with production debugging using Sentry, browser developer tools, network traces, stack traces, breadcrumbs, and source maps.\n  + Knowledge of internationalization tools such as i18next and Locize, feature flag platforms such as Flagsmith, and analytics tools such as Google Tag Manager.\n  + Experience working with large multi-application monorepos using Nx, pnpm workspaces, shared libraries, and dependency management.\n  + Understanding of layered architecture, including API, data, domain, and UI packages.\n  + Familiarity with plugin architecture, micro-frontends, runtime-loaded ESM modules, and white-label multi-tenant applications.\n  + Experience with GitHub Actions, CI/CD pipelines, automated checks, linting, type checking, testing, and release management.\n  + Strong hands-on experience with AI-assisted coding tools such as Claude Code, Cursor Agent, GitHub Copilot Agent, Codex, Windsurf, or Aider.\n  + Experience using AI agents for ticket investigation, debugging, root-cause analysis, regression testing, code reviews, and technical documentation.\n  + Understanding of MCP servers, reusable agent workflows, project instructions, AI skills, slash commands, subagents, and hooks.\n\n    **Requirements**\n\n    - 3+ years of professional frontend development experience.\n    - At least 2 years of hands-on experience with React and TypeScript in production environments.\n    - Proven experience identifying, investigating, and fixing production issues in existing codebases, including code originally written by other developers.\n    - Experience working with large multi-application monorepos, layered architecture, and shared libraries.\n    - At least 6 months of daily, hands-on experience using agentic AI coding tools on real production code. Chat-only AI usage does not meet this requirement.\n    - Ability to demonstrate practical examples of bugs investigated and resolved, pull requests, or migrations delivered using AI-assisted development.\n    - Experience using AI agents to explore unfamiliar codebases, trace issues across application layers, analyse logs and stack traces, and identify regression-causing changes.\n    - Familiarity with creating project-level AI instructions such as CLAUDE.md, AGENTS.md, Cursor rules, or GitHub Copilot instructions.\n    - Experience creating or customising reusable AI workflows, including skills, slash commands, subagents, hooks, and prompt templates.\n    - Understanding of MCP integrations with tools such as Jira, GitHub, Sentry, browser, or Figma.\n    - Ability to verify AI-generated solutions through reproduction, testing, code reviews, and production validation.\n    - Strong understanding of frontend troubleshooting, regression testing, and safe code changes in shared libraries and multi-tenant applications.\n    - Experience managing multiple tickets, estimating work, coordinating releases, and taking ownership of issues through production verification.\n\n      **Nice-to-Have Skills**\n\n      * Previous experience in production support, L3 support, or production on-call engineering for multi-tenant applications.\n      * Experience delivering frontend features and an interest in transitioning into product engineering.\n      * Familiarity with Playwright and end-to-end testing.\n      * Experience with AWS Amplify, CometChat, or other real-time communication SDKs.\n      * Knowledge of CASL or similar permission management frameworks.\n      * Experience with Web Push, OneSignal, and Progressive Web Applications (PWA).\n      * Familiarity with Figma-to-code workflows, design tokens, and Storybook.\n      * Experience building MCP servers, Claude Code plugins, or using the Claude Agent SDK.\n      * Experience integrating LLM capabilities into software products.\n      * Experience working on marketing, loyalty, community, or creator platforms.\n\n        **We offer:**\n\n        + Flexible working format - remote, office-based or flexible\n        + A competitive salary and good compensation package\n        + Personalized career growth\n        + Professional development tools (mentorshi",
    "found_at": "2026-12-25T10:59:03+00:00",
-   "status": "new",
-   "updated_at": "2026-12-25T10:59:03+00:00",
+   "status": "review",
+   "updated_at": "2026-12-25T10:59:06+00:00",
    "history": [
     {
      "at": "2026-12-25T10:59:03+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-25T10:59:06+00:00",
+     "status": "review",
+     "note": "score 75"
     }
-   ]
+   ],
+   "score": 75,
+   "reasons": [
+    "Matched: Artificial Intelligence, Software, Client, API, Analytics",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "React.js",
+    "Front end"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Middle Frontend Engineer (React, TypeScript) (#6188) - Taniya Malviya",
+    "body": "Dear Hiring Team at N-iX LTD,\n\nI am writing to apply for the Middle Frontend Engineer (React, TypeScript) (#6188) role. I am a Senior Software Engineer, 7+ years, and my background in Artificial Intelligence, Software, Client matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "6968705403b7": {
    "id": "6968705403b7",
@@ -26818,15 +26895,36 @@
    "emails": [],
    "description": "### Job Summary\n\nJoin our engineering team to build and scale the platform that makes travel magic happen. You'll work on everything from our booking engine to trip management tools to traveler-facing apps. We're a small team that ships fast, so you'll have significant ownership and impact from day one. Our stack includes React, Node.js, Python, and PostgreSQL, running on AWS. We care deeply about user experience, so you'll work closely with design to create interfaces that are as beautiful as they are functional. We also value clean code, thoughtful architecture, and sustainable pace. Build the technology that powers seamless travel experiences for thousands of adventurers worldwide.\n\n### Responsibilities\n\n* Design and implement features across our web and mobile platforms\n* Build and maintain APIs that power our booking and trip management systems\n* Collaborate with product and design to define technical solutions\n* Write clean, tested, documented code\n* Participate in code reviews and technical planning\n* Improve performance, reliability, and scalability of existing systems\n* Contribute to technical decisions and architecture\n* Join our engineering team to build and scale the platform that makes travel magic happen\n* You'll work on everything from our booking engine to trip management tools to traveler-facing apps\n* We're a small team that ships fast, so you'll have significant ownership and impact from day one\n* Our stack includes React, Node.js, Python, and PostgreSQL, running on AWS\n* We care deeply about user experience, so you'll work closely with design to create interfaces that are as beautiful as they are functional\n* We also value clean code, thoughtful architecture, and sustainable pace\n* Build the technology that powers seamless travel experiences for thousands of adventurers worldwide\n\n### Requirements\n\n* Experience with travel/booking platforms\n* Mobile development (React Native)\n* DevOps and infrastructure experience\n* Interest in AI/ML applications for travel\n* Strong experience with React and modern JavaScript/TypeScript\n* Backend experience with Node.js, Python, or similar\n* Database design and optimization (PostgreSQL, MongoDB)\n* API design and integration experience\n* Understanding of cloud services (AWS preferred)\n\n  \n  \nDisclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-25T10:59:03+00:00",
-   "status": "new",
-   "updated_at": "2026-12-25T10:59:03+00:00",
+   "status": "review",
+   "updated_at": "2026-12-25T10:59:06+00:00",
    "history": [
     {
      "at": "2026-12-25T10:59:03+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-25T10:59:06+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: API, Mobile development, Architecture, Stack, Design",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Coding",
+    "Engine",
+    "Broking"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Ofunstay,\n\nI am writing to apply for the Full Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in API, Mobile development, Architecture matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "62539d9daf87": {
    "id": "62539d9daf87",
@@ -26842,15 +26940,37 @@
    "emails": [],
    "description": "About NodeShift\n\nNodeShift is a fast-growing AI infrastructure startup headquartered in Al Maryah Island, Abu Dhabi, the UAE s most prestigious innovation and financial district with a second office in Qatar Financial Centre (QFC), Doha.\n\nWe design and operate sovereign cloud and generative AI platforms for governments, banks, and national enterprises that require full data control and compliance. Our customers include the Ministry of Economy of the UAE, the Qatar Development Bank, and the Central Bank of the UAE, among others.\n\nNodeShift AI - an enterprise-grade, on-premise generative AI platform featuring 140+ Arabic and English models, built-in governance, and over 80 enterprise integrations, enabling organizations to create secure, private ChatGPT-like environments within their own infrastructure.\n\nFounded by a leadership team from Microsoft, X (formerly Twitter), Tesla, and Cisco, and built by a world-class engineering team including Oxford graduates, NodeShift combines global expertise with regional purpose.\n\nWe re expanding rapidly across the GCC, supporting central banks, ministries, telecoms, and data center operators and shaping the next era of sovereign AI and cloud computing in the region.\n\nJoining NodeShift means joining a team that s building the infrastructure of national AI sovereignty - innovative, impactful, and proudly homegrown in the Gulf.\n\nRead more about us on TechCrunch .\n\nRole Description\n\nThe ideal candidate has experience with React and TypeScript, experience working with designers to build beautiful user interfaces, and has exceptional communication skills (both written and verbal). This position is completely remote, although some amount of overlap with US timezones is required.\n\nResponsibilities:\n\n* Frontend Web Development\n* NodeJS microservices development\n* Building new ideas from scratch\n* Working with product designers and other developers to build and release new features as a team\n* Building high-quality, accessible, and performant interfaces using designs and wireframes in Figma\n* Working with backend engineers to implement APIs\n* Testing your work to ensure high-quality experiences\n* Writing reusable libraries and custom logic ensuring solid test coverage\n* Participating in code reviews\n* Minimizing tech debt while strategically pushing for progress with new features\n* Help scale the team and create our engineering culture\n\nSkills:\n\n* 3+ years experience building complex web apps from scratch, using Javascript, React, TypeScript, HTML, and CSS.\n* Experience with Node.js back-end development (preferably Typescript)\n* Experience with test frameworks such as Cypress, Jest or Playwright.\n* Degree in Computer Science, required\n* Able to meet deadlines deliverables\n* You enjoy learning and digging into open source code, committing on other projects\n* You can organize yourself well, and can work in an agile manner\n* You enjoy a healthy balance between working autonomously and collaborating closely with peers through pairing sessions and architecture design meetings\n* You enjoy analyzing solutions and can participate in defining good architecture\n* Good written communication in English is essential\n* Previous experience working remotely and/or leading teams is a plus\n* Previous experience maintaining open source software (particularly libraries and/or frameworks), a plus\n* You are passionate about cloud computing and believe in the opportunity of decentralization and blockchains to change how the infrastructure world works today\n* You thrive in a startup environment and feel best working in a small, cross-functional team where you can roll up your sleeves and be hands on\n* You have an interest in working in a self organizing environment and bring creativity to start your own initiatives\n\nWhat do we have to offer you\n\n* Hybrid office / remote-working practices\n* Competitive salary and equity\n* Learning and Development budget\n* 24 days PTO\n* Become part of the founding team\n* Real career opportunities with opportunity to grow quickly in seniority as the team scales\n* Disrupting the industry and being part of the Web3 revolution\n* Work colleagues that are as smart, hardworking and driven with backgrounds from FAANG companies and leading universities\n* Transparent company culture, open to feedback where you can wear multiple hats at once\n\n  \n  \nDisclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-25T10:59:03+00:00",
-   "status": "new",
-   "updated_at": "2026-12-25T10:59:03+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-25T10:59:06+00:00",
    "history": [
     {
      "at": "2026-12-25T10:59:03+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-25T10:59:06+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: Integration, Web technologies, Cloud computing, Frontend Web Development",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Equity",
+    "Cypress",
+    "Computation",
+    "HTML"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Middle Frontend Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Nodeshift,\n\nI am writing to apply for the Middle Frontend Engineer role. I am a Senior Software Engineer, 7+ years, and my background in Integration, Web technologies, Cloud computing matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   }
  },
  "runs": [
