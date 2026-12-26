@@ -26986,15 +26986,32 @@
    "emails": [],
    "description": "Vishtik is hiring a Full Stack Developer with 4–5 years of experience building production SaaS, CRM, or ERP products.\n\nAbout the role  \nYou will build and run features end-to-end: interface, APIs, database, and deployment. You will work mainly with React, Next.js, TypeScript, Node.js, PostgreSQL and AWS.\n\nKey responsibilities\n\nBuild responsive web interfaces with React.js, Next.js and TypeScript\n\nDesign and develop secure, scalable APIs and services in Node.js\n\nModel data and tune queries in PostgreSQL\n\nDeploy and monitor applications on AWS\n\nMaintain Docker builds and CI/CD pipelines\n\nTurn SaaS, CRM, or ERP business needs into working features with the team\n\nReview code, write tests, and fix production issues\n\nRequirements\n\n4–5 years of full-stack development experience\n\nHands-on work on a production SaaS, CRM, or ERP product\n\nStrong React.js, Next.js, TypeScript, and Node.js skills\n\nGood command of PostgreSQL, including schema design\n\nWorking experience with AWS, Docker, and CI/CD\n\nClear problem-solving and ownership of delivered features\n\nPay: ₹40,000.00 - ₹70,000.00 per month\n\nBenefits:\n\n* Provident Fund\n* Work from home\n\nApplication Question(s):\n\n* What is your current CTC?\n* What is your expected CTC?\n* How soon can you join the company?\n\nEducation:\n\n* Bachelor's (Required)\n\nExperience:\n\n* Stack Developer: 1 year (Required)\n\nWork Location: Remote",
    "found_at": "2026-12-26T10:30:41+00:00",
-   "status": "new",
-   "updated_at": "2026-12-26T10:30:41+00:00",
+   "status": "review",
+   "updated_at": "2026-12-26T10:30:44+00:00",
    "history": [
     {
      "at": "2026-12-26T10:30:41+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-26T10:30:44+00:00",
+     "status": "review",
+     "note": "score 85"
     }
-   ]
+   ],
+   "score": 85,
+   "reasons": [
+    "Matched: apis, application, applications, aws, bachelor",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Varka Solar,\n\nI am writing to apply for the Full Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in apis, application, applications matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   }
  },
  "runs": [
