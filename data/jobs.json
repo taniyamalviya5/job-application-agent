@@ -27109,15 +27109,39 @@
    "emails": [],
    "description": "**Summary:**\n\n  \n\nSenior DevOps Engineer with 5+ years of experience in Python programming and development, specializing in automation, scripting, API integration, and tool development, alongside AWS, Terraform, Ansible, Jenkins, CI/CD, Docker, and Infrastructure as Code.\n\n  \n\n**Role & responsibilities:**\n\n* Develop and maintain infrastructure automation using TypeScript, Python, and Bash across the CI/CD toolchain (Ansible, CloudFormation, Terraform, Jenkins).\n* Write automated tests to validate infrastructure changes, integrating test coverage into CI/CD pipeline.\n* Define and execute test strategies aligned with Agile development practices, ensuring high-quality infrastructure code delivery.\n* Integrate test automation into CI/CD pipelines and ensure test coverage across infrastructure components.\n* Participate in the road mapping and planning of automation solutions.\n* Provide technical skillsets for DevOps related projects and be involved in technical planning and / or execution activities.\n* Design and engineer reusable solutions for rote tasks.\n* Anticipate, identify, mitigate, and resolve issues relating to client facing infrastructure.\n* Practice configuration management, including maintenance of component inventory and related documentation per policies and procedures.\n* Perform daily system monitoring, verifying the integrity and availability of the systems and applications, including review system and application logs and verifying the completion of schedule jobs.\n* Remain informed on regional laws, trends and issues, including current and emerging technologies and best practices, ensuring this knowledge is communicated and shared with the team and managers as appropriate.\n* Mentor junior members of the team to contribute to solutions and produce high quality code.\n\n  \n\n**Preferred candidate profile:**\n\n* 5+ years of experience in **DevOps, Cloud Infrastructure & Software Engineering.**\n* Proficient in **Python, Typescript, Bash and CI/CD automation.**\n* Strong hands-on experience with **AWS, Terraform, Ansible and Infrastructure as Code.**\n* Strong experience in **infrastructure test automation and Agile SDLC practices.**\n* Good knowledge of **AWS, Docker, networking, Linux and configuration Management.**\n* Experience building **scalable, secure, reliable, and reusable cloud formation.**\n* Ability to mentor juniors engineer and work effectively with cross-functional team.\n\n  \n\nThis is a remote position with working hours aligned to international team operation and business requirement.",
    "found_at": "2026-12-28T12:13:06+00:00",
-   "status": "new",
-   "updated_at": "2026-12-28T12:13:06+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-28T12:13:09+00:00",
    "history": [
     {
      "at": "2026-12-28T12:13:06+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-28T12:13:09+00:00",
+     "status": "low_match",
+     "note": "score 12"
     }
-   ]
+   ],
+   "score": 12,
+   "reasons": [
+    "Matched: Pipeline",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Kubernetes",
+    "Senior",
+    "Cd",
+    "Terraform",
+    "Devops",
+    "Python"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Senior DevOps Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Everestek Technosoft Solutions,\n\nI am writing to apply for the Senior DevOps Engineer role. I am a Senior Software Engineer, 7+ years, and my background in Pipeline matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "8c81c2ea162a": {
    "id": "8c81c2ea162a",
@@ -27133,15 +27157,38 @@
    "emails": [],
    "description": "**Job Summary**\n\nWe are looking for a highly experienced Java Architect with 15+ years of overall IT experience and strong expertise in designing large-scale, enterprise-grade applications.\n\nThe candidate will be responsible for defining end-to-end application architecture, designing scalable and secure solutions, leading microservices-based implementations and driving technology decisions across complex enterprise projects.\n\nThe role requires a combination of strong architectural expertise, hands-on technical knowledge, leadership capabilities and experience working with international clients and globally distributed teams.\n\n  \n\n**Key Responsibilities**\n\n* Define and lead end-to-end architecture for large-scale enterprise Java applications.\n* Design scalable, secure and high-performance solutions using Java, Spring Boot and Spring Framework.\n* Architect microservices-based applications and distributed systems.\n* Drive REST API design, enterprise application integration and event-driven architectures.\n* Define cloud-native architecture and deployment strategies across cloud platforms.\n* Establish architecture standards, governance practices and technical design guidelines.\n* Conduct architecture reviews and ensure adherence to coding and design standards.\n* Evaluate emerging technologies and recommend suitable technology stacks.\n* Provide technical leadership and mentor senior developers and technical leads.\n* Collaborate with clients, business stakeholders and global delivery teams to translate business requirements into technical solutions.\n* Identify performance bottlenecks and drive application optimisation, scalability and high availability.\n* Lead technology modernisation initiatives, including legacy application transformation.\n\n  \n\n**Mandatory Skills & Requirements**\n\n* 15+ years of overall IT experience with extensive experience in Java architecture and enterprise application development.\n* Expert-level knowledge of Java, Spring Boot and Spring Framework.\n* Strong hands-on experience in Microservices Architecture and Distributed Systems.\n* Expertise in REST APIs, API design and enterprise integration patterns.\n* Strong understanding of design patterns, data structures and performance optimisation.\n* Experience working with SQL and NoSQL databases.\n* Knowledge of Docker and Kubernetes for containerisation and orchestration.\n* Experience with at least one major cloud platform: AWS, Azure or GCP.\n* Strong understanding of application security, scalability, high availability and system performance.\n* Proven experience in architectural decision-making, technical leadership and design reviews.\n* Excellent communication and stakeholder management skills.\n\n  \n\n**Good-to-Have Skills**\n\n* Experience with event-driven architecture using Kafka or other messaging platforms.\n* Knowledge of DevOps, CI/CD pipelines and Infrastructure as Code (IaC).\n* Understanding of Domain-Driven Design (DDD) and Event Sourcing.\n* Exposure to enterprise architecture frameworks and architecture governance.\n* Experience in legacy application modernisation and large-scale digital transformation programmes.\n* Experience working with international clients and globally distributed delivery teams.\n\n  \n\n**Ideal Candidate Profile**\n\n* 15+ years of overall IT experience with proven expertise in enterprise Java architecture.\n* Strong track record of designing and architecting complex, large-scale applications.\n* Ability to drive technical decisions and define enterprise-level architecture strategies.\n* Strong problem-solving and technical decision-making capabilities.\n* Ability to communicate architecture decisions effectively to senior business and technical stakeholders.\n* Experience handling international clients and global delivery teams.\n* A technology leader who can provide architectural direction while remaining hands-on when required.",
    "found_at": "2026-12-28T12:13:06+00:00",
-   "status": "new",
-   "updated_at": "2026-12-28T12:13:06+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-28T12:13:09+00:00",
    "history": [
     {
      "at": "2026-12-28T12:13:06+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-28T12:13:09+00:00",
+     "status": "low_match",
+     "note": "score 38"
     }
-   ]
+   ],
+   "score": 38,
+   "reasons": [
+    "Matched: Continuous Integration, API, Technical architecture",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Microsoft Azure",
+    "NoSQL",
+    "GCP",
+    "Microservices",
+    "Spring"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Senior Java Architect - Taniya Malviya",
+    "body": "Dear Hiring Team at OGCS Technologies,\n\nI am writing to apply for the Senior Java Architect role. I am a Senior Software Engineer, 7+ years, and my background in Continuous Integration, API, Technical architecture matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "970b9481a6ec": {
    "id": "970b9481a6ec",
@@ -27157,15 +27204,34 @@
    "emails": [],
    "description": "About the Role\n\nYou will build AI solutions that enterprise teams use every day. Working inside a small delivery pod, you take a defined specification and turn it into something that runs: connected to the customer's real systems, grounded in their real data, and held to their standards for accuracy and governance.\n\nMost of the work sits on enterprise AI platforms such as WRITER, Microsoft Copilot Studio, and ServiceNow AI Platform, extended with custom Python and API development where the platform alone is not enough. You will configure connectors into systems like Microsoft 365, Salesforce, Snowflake, and SharePoint, structure the knowledge sources an agent draws on, author reusable skills and workflows, and iterate until output meets written acceptance criteria. A senior engineer reviews your work and an architect owns the customer relationship, so you have air cover while you build depth quickly.\n\nWhat You Will Do\n\n* Build AI use cases end to end against an accepted specification, in both sandbox and production environments\n* Configure and test platform connectors into enterprise systems, including authentication, permissions, and access scoping\n* Structure and load the knowledge sources that ground an agent's answers, and validate that the grounding actually works\n* Author reusable skills, behavioral and tone profiles, and multi-step workflows on the client's AI platform\n* Iterate prompts and configuration against written acceptance criteria until output passes review\n* Write custom Python services and API integrations that extend the platform beyond configuration\n* Test AI output for grounding, accuracy, and regressions, and help maintain the evaluation sets that show quality holds over time\n* Build AI features securely, with access controls, guardrails, and logging so every action is traceable\n* Write clear build documentation and keep a clean record of decisions, so work is reviewable and repeatable\n* Raise questions early when a specification is unclear rather than guessing\n\nWhat You Need\n\n* Two to four years of professional software engineering experience\n* Solid Pythonyou can read someone else's code, extend it, and debug it without hand-holding\n* Practical experience integrating REST and JSON APIs, including authentication patterns such as OAuth2, service accounts, and API keys\n* Hands-on work with LLM APIs or enterprise AI platforms, including custom Python and API code beyond platform configuration\n* Working familiarity with at least one cloud platform (AWS, Azure, or GCP) and with Git-based development\n* Practical experience evaluating LLM output for grounding and accuracy, and catching regressions when prompts, data, or models change\n* Awareness of secure AI implementation, including access controls, guardrails, and audit logging\n* Clear written English, as much of your communication with senior engineers and client counterparts is asynchronous and in writing\n* Comfort with ambiguity in outputAI systems are not deterministic, and you need the patience to test, measure, and iterate rather than expecting a fix to be final\n\nNice to Have\n\nNone of the following is required, and a candidate strong on the essentials will be considered without them.\n\n* Experience with an enterprise AI platform such as WRITER, Glean, Microsoft Copilot Studio, or similar\n* Exposure to MCP (Model Context Protocol) or comparable tool and connector frameworks\n* Retrieval-augmented generation, vector search, or knowledge graph work\n* Familiarity with ML frameworks such as PyTorch, TensorFlow, or JAX\n* Understanding of deep learning architectures, transformer internals, or model fine-tuning\n* Exposure to MLOps tooling and the model lifecycle\n* Awareness of responsible AI practice, including evaluation, explainability, and bias detection\n* Prior client-facing or consulting delivery experience\n* Enterprise SaaS domain knowledge in Salesforce, Microsoft 365, Snowflake, or ServiceNow",
    "found_at": "2026-12-28T12:13:06+00:00",
-   "status": "new",
-   "updated_at": "2026-12-28T12:13:06+00:00",
+   "status": "review",
+   "updated_at": "2026-12-28T12:13:09+00:00",
    "history": [
     {
      "at": "2026-12-28T12:13:06+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-28T12:13:09+00:00",
+     "status": "review",
+     "note": "score 88"
     }
-   ]
+   ],
+   "score": 88,
+   "reasons": [
+    "Matched: Generation, Integration, GIT, Enterprise, Enterprise integration",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Python"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for AI Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Avyka,\n\nI am writing to apply for the AI Engineer role. I am a Senior Software Engineer, 7+ years, and my background in Generation, Integration, GIT matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "f0ab43146311": {
    "id": "f0ab43146311",
@@ -27181,15 +27247,35 @@
    "emails": [],
    "description": "Full Stack Developer\n\nRole purpose\n\nThe Junior Full-Stack Developer will contribute to the design, build, testing, deployment, and support of well-scoped web application features on Cognite Data Fusion (CDF). Working with guidance from experienced engineers, the role connects React-based user experiences with Python backend services, GraphQL and CDF APIs, governed data products, and Azure DevOps delivery practices.\n\n**What success looks like**\n\nReliable, well-tested features delivered to agreed standards; clear documentation; effective use of feedback; secure coding habits; and steady growth toward independent end-to-end delivery\n\nKey responsibilities\n\nProduct & Front-End Engineering\n\n* Build production-ready **React.JS** applications within the Cognite custom-app ecosystem.\n* Develop responsive interfaces for maps, site profiles, portfolio views, capacity-demand analysis, workflows, search, and AI-assisted experiences.\n* Apply approved design systems, including **Cognite Aura**, with reusable, maintainable components.\n* Optimize application performance for large datasets and global users.\n\nBackend & Cognite Integration\n\n* Develop secure backend services and APIs using **Python**\n* Integrate applications with **CDF** using REST, GraphQL, and Cognite SDKs.\n* Work with CDF data models, assets, files, time series, transformations, functions, and workflows.\n* Implement authentication, authorization, validation, logging, error handling, and secrets management.\n* Reuse governed enterprise data products and avoid unnecessary data duplication.\n\nAzure DevOps & Delivery\n\n* Manage development through **Azure Boards, Repos, Git, and CI/CD pipelines**.\n* Maintain disciplined branching, pull requests, code reviews, testing, and work-item traceability.\n* Build YAML pipelines supporting controlled deployment across development, QA, pre-production, and production.\n* Support configuration-as-code, Cognite Toolkit, release controls, rollback, documentation, and reusable standards.\n\n4. Quality, Security & Operations\n\n* Build unit, integration, API, end-to-end, regression, and UAT capabilities.\n* Follow secure-coding, least-privilege, dependency, and secrets-management practices.\n* Monitor application health, troubleshoot incidents, perform root-cause analysis, and implement corrective actions.\n* Maintain solution designs, deployment notes, runbooks, and support documentation.\n* Participate in Agile planning, estimation, demos, retrospectives, and release-readiness activities.\n\nRequired qualifications and experience**Capability**\n\n**Minimum expectation**\n\n**Experience**\n\n2-4 years of professional software-development experience, including ownership of applications through design, build, test, deployment, and support.\n\n**Front end**\n\nStrong hands-on experience with React, TypeScript/JavaScript, HTML5, CSS, responsive design, reusable component architecture, and modern testing frameworks.\n\n**Backend**\n\nProduction experience with Python API design, asynchronous processing, authentication, validation, logging, and error handling.\n\n**Cognite**\n\nHands-on exposure to Cognite Data Fusion, its APIs/SDKs, data modeling, transformations/functions/workflows, or demonstrably similar industrial data platforms with the ability to ramp up quickly.\n\n**DevOps**\n\nStrong working knowledge of Azure Boards, Repos, Pipelines, Git, pull requests, YAML CI/CD, environment promotion, release management, and artifact/version control.\n\n**Data**\n\nStrong SQL skills and practical understanding of relational, NoSQL, and graph-oriented data patterns; ability to consume governed data products.\n\n**Testing & quality**\n\nExperience with automated unit, integration, API, and browser/end-to-end testing; code review and static quality/security checks.\n\n**Collaboration**\n\nAbility to turn ambiguous business needs into clear technical designs and work effectively with product, UX, data, architecture, security, QA, and support teams.\n\n**Education**\n\nBachelors degree in Computer Science, Software Engineering, Information Technology, Data Engineering, or a related discipline, or equivalent practical experience.\n\nCore technical stack  \nPrimary technologies\n\n* Experience layer: React, TypeScript, Aura, HTML/CSS\n* Service layer: Python\n* CDF layer: CDF APIs, JavaScript/Python SDKs, GraphQL, Cognite Toolkit\n* Delivery layer: Azure Boards, Azure Repos, Azure Pipelines, Git, YAML\n* Quality & operations: Jest/Vitest, Playwright/Cypress, Pytest/xUnit, logging/monitoring\n\nWays of working and behaviors\n\n* Product mindset: starts with the user outcome, then selects the simplest maintainable technical approach.\n* Engineering discipline: values code quality, testability, documentation, traceability, security, and operational ownership.\n* Reuse before rebuild: actively looks for existing data products, components, APIs, pipelines, and platform patterns.\n* Constructive collaboration: communicates trade-offs clearly, seeks early review, and works across business and technical teams.\n* Continuous improvement: learns rapidly, shares knowledge, and reduces recurring manual work through automation.**Role & responsibilities**\n\n  \n  \n\n**Preferred candidate profile**\n\n  \n  \n\n**Perks and benefits**",
    "found_at": "2026-12-28T12:13:06+00:00",
-   "status": "new",
-   "updated_at": "2026-12-28T12:13:06+00:00",
+   "status": "review",
+   "updated_at": "2026-12-28T12:13:09+00:00",
    "history": [
     {
      "at": "2026-12-28T12:13:06+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-28T12:13:09+00:00",
+     "status": "review",
+     "note": "score 67"
     }
-   ]
+   ],
+   "score": 67,
+   "reasons": [
+    "Matched: Development, Fullstack Development, Javascript, Full Stack",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "React.js",
+    "Python"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Fullstack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Becton Dickinson,\n\nI am writing to apply for the Fullstack Developer role. I am a Senior Software Engineer, 7+ years, and my background in Development, Fullstack Development, Javascript matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "e355402e8f4d": {
    "id": "e355402e8f4d",
@@ -27205,15 +27291,39 @@
    "emails": [],
    "description": "Full-time (part-time also available). Remote, India. INR 80,000 a month.\n\n  \n\nABOUT US\n\nAsk Ainstein is a learning management system for regulated industries. We work with schools and corporations in India, the GCC, North Africa and North America, helping them train their people and keep track of required learning.\n\n  \n\nTHE ROLE\n\nYou'll own the technical side of our product: building it, reviewing it, keeping it secure and running the infrastructure behind it. This is a hands-on role, and you'll work directly with the founder.\n\n  \n\nWHAT YOU'LL DO\n\n  \n\nBuild\n\n• Take features from approved design to working, tested software, across backend, web and mobile\n\n• Develop our multi-tenant platform so each customer's data, users and settings stay separate\n\n• Connect our platform with customers' own systems, such as single sign-on, HR systems and SCORM courses\n\n• Make the architecture decisions and explain the trade-offs simply\n\n  \n\nReview and quality\n\n• Review and approve all code before it's released\n\n• Work closely with QA: agree what needs testing, fix what they find, and release only when it passes\n\n  \n\nInfrastructure and releases\n\n• Run our cloud infrastructure, databases and monitoring across development, staging and production\n\n• Keep backups working and test that we can recover from them\n\n• Manage version control and release versions, with clear release notes and a safe way to roll back\n\n• Manage releases to production and the iPhone and Android app stores\n\n• Find and fix production problems quickly\n\n• Keep the product fast and its running costs under control\n\n  \n\nSecurity and ISO 27001\n\n• Lead the technical work towards ISO 27001 certification\n\n• Look after access controls and data protection, and act on what our security scans find\n\n  \n\nOUR TECHNOLOGY\n\n• Backend: Python, FastAPI, MongoDB and Redis\n\n• Web and mobile: React and Next.js, with Capacitor for the iPhone and Android apps\n\n• Cloud and releases: Google Cloud Run, Docker, Terraform and GitHub Actions\n\n• AI: OpenAI and Google Gemini models\n\n  \n\nWHAT WE'RE LOOKING FOR\n\n• 6+ years in software engineering, including 2+ making technical decisions for a live product\n\n• Strong Python/FastAPI and React/Next.js, with MongoDB or similar\n\n• Experience with software that serves many customers securely from one system (multi-tenant SaaS)\n\n• Experience running cloud infrastructure, ideally Google Cloud, with automated testing and releases, ideally GitHub Actions\n\n• Experience building features that use AI models\n\n• A solid understanding of application security\n\n• Skilled use of AI coding tools, and the judgement to check their output\n\n• Able to work independently and explain technical risk in plain language\n\n  \n\nA PLUS\n\nISO 27001 work, Terraform, single sign-on or HR system integrations, mobile app releases, or learning products.\n\n  \n\nHOW WE WORK\n\nThis is a results-oriented role. You have flexibility in how you work, and in return we expect you to be responsive, reliable and accountable for your commitments.\n\n• Working hours: Monday to Friday, 10:00 AM to 7:00 PM IST. This is when we coordinate and need your support, so you need to be reachable and respond quickly. In exceptional cases, work can spill over outside these hours.\n\n• Daily team call: 12:00 to 12:45 PM IST, Monday to Friday. Attendance is required.\n\n  \n\nHOW YOU'LL BE ASSESSED\n\n• Deadlines: we plan in one-week sprints. Work you commit to must be delivered by the committed date. If something puts that date at risk, tell us early, not on the day.\n\n• Urgent matters: production problems, security issues and other urgent requests must be handled immediately.\n\n• Responsiveness: you reply quickly during working hours and keep us updated without being chased.\n\n• Quality: what you deliver is tested, secure and ready to release.\n\n  \n\nHOW TO APPLY\n\nApply here on Naukri and answer every question. If you've been involved in ISO 27001 work, tell us what you personally did. If you look like a good match, we'll email you a short form.Role & responsibilities\n\n  \n  \n\nPreferred candidate profile\n\n  \n  \n\nPerks and benefits",
    "found_at": "2026-12-28T12:13:06+00:00",
-   "status": "new",
-   "updated_at": "2026-12-28T12:13:06+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-28T12:13:09+00:00",
    "history": [
     {
      "at": "2026-12-28T12:13:06+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-28T12:13:09+00:00",
+     "status": "low_match",
+     "note": "score 25"
     }
-   ]
+   ],
+   "score": 25,
+   "reasons": [
+    "Matched: API, Nextjs",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "React.js",
+    "Technical",
+    "GCP",
+    "MongoDB",
+    "Technical leadership",
+    "Terraform"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Technical Lead (Python, React), Part-time also available - Taniya Malviya",
+    "body": "Dear Hiring Team at Ask Ainstein,\n\nI am writing to apply for the Technical Lead (Python, React), Part-time also available role. I am a Senior Software Engineer, 7+ years, and my background in API, Nextjs matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "140c9077cb6e": {
    "id": "140c9077cb6e",
@@ -27229,15 +27339,38 @@
    "emails": [],
    "description": "**Role & responsibilities**\n\n* Lead the design, development and implementation of scalable, reliable and high-performance data engineering solutions.\n* Define data engineering architecture, technical standards and best practices aligned with business requirements.\n* Design, build and maintain end-to-end ETL/ELT pipelines for batch and real-time data processing.\n* Lead the development of enterprise data lakes, data warehouses and lakehouse architectures.\n* Manage data integration across multiple sources, including databases, APIs, cloud platforms and enterprise applications.\n* Develop and optimize data pipelines using Python, SQL, PySpark, Apache Spark and other big data technologies.\n* Implement and manage cloud-based data engineering solutions across AWS, Azure or Google Cloud.\n* Design and manage data processing workflows using Apache Airflow, Azure Data Factory, Databricks or similar orchestration tools.\n* Establish data quality, data governance, data security and data lineage standards.\n* Optimize data pipeline performance, processing efficiency, storage utilization and cloud infrastructure costs.\n* Lead data migration, data transformation and data modernization initiatives.\n* Collaborate with Data Scientists, BI Developers, Data Analysts and Software Engineering teams.\n* Implement CI/CD, automated testing and DevOps practices for data engineering workflows.\n* Monitor data pipelines, troubleshoot failures and perform root cause analysis.\n* Evaluate emerging data technologies and recommend suitable tools and platforms.\n* Manage engineering resources, mentor junior engineers and conduct technical reviews.\n* Ensure data platforms meet scalability, availability, reliability and compliance requirements.\n\n  \n\n**Preferred candidate profile**\n\n* Bachelor's or Master's degree in Computer Science, Information Technology, Engineering, Data Science or a related discipline.\n* 5 to 10 years of experience in Data Engineering, Big Data Engineering or Data Platform Development.\n* Strong hands-on expertise in Python, SQL, PySpark and Apache Spark.\n* Proven experience designing and managing complex ETL/ELT pipelines and enterprise data platforms.\n* Strong understanding of data warehousing, data lakes, lakehouse architecture and distributed computing.\n* Hands-on experience with at least one major cloud platform: AWS, Azure or GCP.\n* Experience with modern data platforms such as Databricks, Snowflake, BigQuery or Microsoft Fabric.\n* Knowledge of data orchestration tools such as Apache Airflow, Azure Data Factory or AWS Glue.\n* Experience implementing batch and real-time data processing solutions using Kafka or similar technologies.\n* Strong understanding of data modelling, database design and query optimization.\n* Experience implementing data governance, data quality, data security and metadata management.\n* Familiarity with Docker, Kubernetes, Terraform, Git and CI/CD pipelines.\n* Proven ability to lead technical teams, conduct code reviews and establish engineering best practices.\n* Experience collaborating with cross-functional teams and translating business requirements into technical solutions.\n* Strong analytical, troubleshooting, communication and problem-solving skills.\n* Ability to manage multiple projects, mentor junior engineers and drive technical innovation.",
    "found_at": "2026-12-28T12:13:06+00:00",
-   "status": "new",
-   "updated_at": "2026-12-28T12:13:06+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-28T12:13:09+00:00",
    "history": [
     {
      "at": "2026-12-28T12:13:06+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-28T12:13:09+00:00",
+     "status": "low_match",
+     "note": "score 38"
     }
-   ]
+   ],
+   "score": 38,
+   "reasons": [
+    "Matched: Google, Analytics, AWS",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Microsoft Azure",
+    "GCP",
+    "Microsoft",
+    "Glue",
+    "Snowflake"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Data Engineering Lead - Taniya Malviya",
+    "body": "Dear Hiring Team at Good co India,\n\nI am writing to apply for the Data Engineering Lead role. I am a Senior Software Engineer, 7+ years, and my background in Google, Analytics, AWS matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "73fc9b437642": {
    "id": "73fc9b437642",
@@ -27255,15 +27388,37 @@
    ],
    "description": "**About the Role:**\n\nWe are looking for an **AI/LLM Engineer** with hands-on experience in building and deploying Generative AI applications powered by **Large Language Models (LLMs)**. The ideal candidate should have strong Python programming skills and practical experience with **RAG pipelines**, AI agents, LLM frameworks, and integrating AI solutions into real-world applications.\n\n  \n\n**Key Responsibilities:**\n\n* Design, develop, and deploy LLM-powered applications using Python.\n* Build and optimize Retrieval-Augmented Generation (RAG) pipelines.\n* Work with LLMs such as OpenAI, Llama, and other open-source models.\n* Develop AI agents and multi-agent workflows using LangChain and LangGraph.\n* Integrate LLM APIs into existing applications and backend systems.\n* Work with vector databases for embeddings, semantic search, and information retrieval.\n* Implement prompt engineering techniques to improve response accuracy and performance.\n* Optimize LLM applications for scalability, latency, cost, and reliability.\n* Collaborate with cross-functional teams to deliver production-ready AI solutions.\n\n  \n\n**Required Skills & Qualifications:**\n\n* **3-4 years** of experience in **Python development** and **AI/LLM application development.**\n* Hands-on experience with **Large Language Models (LLMs)** and **Generative AI.**\n* Strong understanding of **RAG architecture**, **embeddings, and vector databases**.\n* Practical experience with **LangChain, LangGraph, or LlamaIndex**.\n* Experience integrating **OpenAI APIs** or other **LLM APIs.**\n* Knowledge of prompt engineering, NLP, and semantic search.\n* Experience with vector databases such as Pinecone, FAISS, or ChromaDB.\n* Familiarity with **FastAPI, REST APIs**, and backend integration.\n* Understanding of deploying and maintaining AI-powered applications.\n\n  \n\n**Good to Have:**\n\n* Experience with Hugging Face and open-source LLMs.\n* Knowledge of Agentic AI and multi-agent systems.\n* Exposure to Docker, AWS, and cloud-based deployments.\n* Experience with LLM evaluation, monitoring, and fine-tuning.\n\n  \n\n**What We Are Looking For:**\n\nSomeone who enjoys experimenting with emerging AI technologies, solving real-world problems, and building intelligent applications that deliver measurable business value.\n\n  \n\n**Interested candidates can share their updated resumes at career@codezilla.io**\n\n  \n\n**Let's create! | Codezilla Technology & Consultancy Pvt. Ltd.**",
    "found_at": "2026-12-28T12:13:06+00:00",
-   "status": "new",
-   "updated_at": "2026-12-28T12:13:06+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-28T12:13:09+00:00",
    "history": [
     {
      "at": "2026-12-28T12:13:06+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-28T12:13:09+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: API, Generation, Artificial Intelligence, Languages",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Db",
+    "Processing",
+    "Python",
+    "Process"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "career@codezilla.io",
+    "subject": "Application for AI/LLM Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Codezilla Technology And Consultancy,\n\nI am writing to apply for the AI/LLM Engineer role. I am a Senior Software Engineer, 7+ years, and my background in API, Generation, Artificial Intelligence matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "529678eab1fd": {
    "id": "529678eab1fd",
@@ -27281,15 +27436,32 @@
    ],
    "description": "Freelance Software Development Technical Interviewer – Backend, Frontend & Full Stack\n\n**Company:** Excel Interviewers  \n**Job Type:** Freelance / Contract / Part-time  \n**Work Mode:** Remote – Work from Home  \n**Experience Required:** 5+ Years  \n**Engagement:** Flexible / Part-Time  \n**Compensation:** ₹250 per 30-minute interview | ₹400 per 60-minute interview  \n**Payment Cycle:** 30 Days\n\nAbout the Role\n\nExcel Interviewers is looking for experienced Software Development professionals to join our freelance technical interviewer network.\n\nWe are seeking experienced Backend Developers, Frontend Developers and Full Stack Engineers who can independently conduct technical interviews based on client-provided job descriptions, evaluate candidates' technical capabilities and provide structured assessment reports.\n\nRequired Skills & Experience\n\n* Minimum 5 years of professional experience in Software Development.\n* Strong hands-on experience in Backend, Frontend or Full Stack Development.\n* Experience with Java, Spring Boot and related backend technologies.\n* Experience with Node.js, Express.js and JavaScript/TypeScript.\n* Knowledge of React.js, Angular or Vue.js.\n* Strong understanding of HTML5, CSS3 and modern frontend development.\n* Experience developing REST APIs and integrating third-party services.\n* Knowledge of Microservices Architecture and Distributed Systems.\n* Experience with SQL and NoSQL databases such as MySQL, PostgreSQL and MongoDB.\n* Understanding of Object-Oriented Programming, Data Structures and Design Patterns.\n* Experience with Git, version control and application deployment.\n* Knowledge of application performance optimisation, debugging and troubleshooting.\n* Strong technical communication and candidate evaluation skills.\n* Previous technical interviewing or mentoring experience is preferred.\n\nRoles & Responsibilities\n\n* Conduct technical interviews based on client-provided job descriptions and requirements.\n* Evaluate candidates' practical software development knowledge and project experience.\n* Assess backend, frontend and full stack development capabilities.\n* Conduct coding exercises and scenario-based technical assessments where applicable.\n* Evaluate programming concepts, application architecture and problem-solving skills.\n* Provide objective candidate evaluations and structured interview feedback.\n* Submit interview feedback within the agreed turnaround time.\n* Maintain interview quality, confidentiality and professional standards.\n\nWhat We Offer\n\n* 100% remote freelance opportunity.\n* Flexible interview schedules.\n* Additional income alongside your current employment.\n* No fixed working hours.\n* Opportunity to work with multiple hiring partners.\n* Flexible engagement based on availability and interview requirements.\n\nCompensation & Payment\n\n* ₹250 per successfully completed 30-minute interview.\n* ₹400 per successfully completed 60-minute interview.\n* Payment processed within 30 days.\n* Payment applies to successfully completed interviews meeting quality requirements.\n\nThis is a freelance engagement with no fixed monthly salary or guaranteed interview volume. Assignments depend on client requirements and interviewer availability.\n\nHow to Apply\n\nInterested professionals can share their updated resume and LinkedIn profile at:\n\n**Email:** info@excelinterviewers.com\n\nPlease mention:\n\n* Total years of software development experience.\n* Primary specialisation (Backend / Frontend / Full Stack).\n* Key programming languages and frameworks.\n* Current designation.\n* Previous interviewing or mentoring experience.\n* Weekly availability for freelance interviews.\n\n**Email Subject:** Freelance Technical Interviewer – Software Development\n\n**Company:** Excel Interviewers  \n**Website:** https://excelinterviewers.com  \n**Work Location:** Remote\n\n**Benefits:** Flexible Schedule | Work From Home\n\nPay: Up to ₹400.00 per hour\n\nWork Location: Remote",
    "found_at": "2026-12-28T12:13:06+00:00",
-   "status": "new",
-   "updated_at": "2026-12-28T12:13:06+00:00",
+   "status": "review",
+   "updated_at": "2026-12-28T12:13:09+00:00",
    "history": [
     {
      "at": "2026-12-28T12:13:06+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-28T12:13:09+00:00",
+     "status": "review",
+     "note": "score 85"
     }
-   ]
+   ],
+   "score": 85,
+   "reasons": [
+    "Matched: angular, apis, application, architecture, backend",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "info@excelinterviewers.com",
+    "subject": "Application for Freelance Software Development Technical Interviewer – Backend, Frontend & Full Stack - Taniya Malviya",
+    "body": "Dear Hiring Team at Excel Interviewers,\n\nI am writing to apply for the Freelance Software Development Technical Interviewer – Backend, Frontend & Full Stack role. I am a Senior Software Engineer, 7+ years, and my background in angular, apis, application matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "312b440e90f0": {
    "id": "312b440e90f0",
@@ -27305,15 +27477,32 @@
    "emails": [],
    "description": "**Company:** Minutrix  \n**Location:** Remote, 100% work from home  \n**Job type:** Full-time  \n**Experience:** 4+ years  \n**Salary:** Will be discussed in the interview\n\n**About us**  \nMinutrix helps businesses become AI-native. We build practical AI solutions that save time on everyday work.\n\n**What you'll do**\n\n* Design, build and launch web applications and AI solutions from start to finish\n* Make key technical decisions and plan how systems are built\n* Review code and guide junior developers\n* Integrate AI models, APIs and third-party tools\n* Keep applications secure, fast and reliable\n* Turn business needs into clear technical plans\n\n**What we're looking for**\n\n* Strong hands-on experience with **[tech stack]**\n* Good knowledge of databases, APIs and cloud platforms **[AWS / Azure / other]**\n* Experience taking live projects from idea to launch\n* Experience reviewing code or mentoring developers\n* Clear communication and ownership of your work\n\n**Good to have**\n\n* Experience with AI APIs, chatbots or workflow automation\n* Previous remote work experience\n\nPay: ₹500,000.00 - ₹600,000.00 per year\n\nWork Location: Remote",
    "found_at": "2026-12-28T12:13:06+00:00",
-   "status": "new",
-   "updated_at": "2026-12-28T12:13:06+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-28T12:13:09+00:00",
    "history": [
     {
      "at": "2026-12-28T12:13:06+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-28T12:13:09+00:00",
+     "status": "low_match",
+     "note": "score 55"
     }
-   ]
+   ],
+   "score": 55,
+   "reasons": [
+    "Matched: apis, applications, automation, aws, business",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Senior Developer (Remote) - Taniya Malviya",
+    "body": "Dear Hiring Team at Minutrix,\n\nI am writing to apply for the Senior Developer (Remote) role. I am a Senior Software Engineer, 7+ years, and my background in apis, applications, automation matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "bdfb7b14756c": {
    "id": "bdfb7b14756c",
@@ -27331,15 +27520,37 @@
    ],
    "description": "**Position:** Java Full Stack Developer  \n**Experience:** 10+ Years  \n**Employment Type:** Part-Time / Freelance  \n**Work Mode:** 100% Remote  \n**Gender Preference:** Female\n\n**Required Skills**  \n**.**Strong experience in Java, Spring Boot, and Microservices.  \n**.**Frontend experience with Angular or React.  \n**.**Hands-on experience with REST APIs and Hibernate.  \n**.**Knowledge of SQL/NoSQL databases.  \n**.**Experience with cloud platforms and Git.  \n**.**Strong problem-solving and communication skills.\n\n**Responsibilities:**  \n**.**Design, develop, and maintain full-stack applications.  \n**.**Build scalable backend services and responsive frontend solutions.  \n**.**Collaborate with teams and deliver projects on time.  \n**.**Contact & Application\n\n**Interested candidates can share their updated resumes through:**\n\n**Email:** **Basavaraj@platinustech.com**  \n**Contact:** +91 97043 00622  \n**Apply Now!**",
    "found_at": "2026-12-28T12:13:06+00:00",
-   "status": "new",
-   "updated_at": "2026-12-28T12:13:06+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-28T12:13:09+00:00",
    "history": [
     {
      "at": "2026-12-28T12:13:06+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-28T12:13:09+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: Development, Stack, Angularjs, Angular",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "React.js",
+    "Java Fullstack",
+    "Node.js",
+    "Bootstrap"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "basavaraj@platinustech.com",
+    "subject": "Application for Java Full Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Platinus Technologies,\n\nI am writing to apply for the Java Full Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in Development, Stack, Angularjs matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "bbf403bbff72": {
    "id": "bbf403bbff72",
@@ -27355,15 +27566,39 @@
    "emails": [],
    "description": "We at **IMRIEL (An Allata Company)** have cultivated an exceptional environment with advanced technologies and driven by a culture of continuous learning, collaboration, and engineering excellence. We are looking for a smart, passionate, and analytical **Application Support Engineer (L2/L3)** who thrives on solving complex problems, optimizing high-performing systems, and maintaining production resilience for enterprise-grade applications.\n\n  \n\nIf you are energized by deep technical troubleshooting, modern cloud architecture, and continuously sharpening your skills with cutting-edge engineering tools, this opportunity is for you.\n\n  \n\n**Experience: 4 to 8 years.**\n\n**Location: Pune/ Remote**\n\n  \n\n**Key Responsibilities:**\n\n* L2/L3 Support & Multi-Project Triage: Support and own incident triage, root-cause analysis (RCA), log analysis, and defect resolution across multiple concurrent client projects, APIs, microservices, and Azure cloud infrastructure.\n* .NET & Frontend Engineering: Maintain and enhance backend APIs and web applications built with .NET 8/7/6, C#, ASP.NET Core, EF Core, and modern frontend frameworks (Angular or React).\n* AI-Assisted Development (AIED): Leverage AI tools (GitHub Copilot, Claude, Cursor) to accelerate debugging, code refactoring, log analysis, automated testing, and RCA documentation.\n* Performance Tuning & Observability: Optimize SQL Server queries, execution plans, indexing, and caching; monitor application health using App Insights, New Relic, or ELK.\n* Cloud, DevOps & Containers: Support Azure services (App Services, Functions, Key Vault, Service Bus), maintain Azure DevOps / GitHub Actions CI/CD pipelines, and support Docker/Kubernetes container deployments.\n* Operations, Security & Mentorship: Adhere to ITSM/SLA standards using Helpdesk tools, enforce OWASP security and OAuth 2.0 practices, maintain runbooks/SOPs, and mentor junior engineers.\n\n  \n\n**What you need:**\n\n**Basic Skills & Qualifications**\n\n* Experience & Support: 4 to 8 years in .NET development/L2-L3 support covering SLA management, incident triage, log analysis, RCA, and managing support across multiple parallel project workstreams.\n* Core Tech Stack: C#, .NET 8/7/6, ASP.NET Core, Web API, Entity Framework Core, LINQ, and modern frontend frameworks (Angular or React) with TypeScript, HTML5, and CSS3.\n* Database Mastery: SQL Server/T-SQL expertise, including query tuning, indexing, stored procedures, and execution plan analysis.\n* Architecture & Clean Code: Strong understanding of OOP, SOLID principles, Clean Architecture, and secure coding practices (OWASP, OAuth 2.0, OpenID Connect).\n* Cloud & DevOps: Experience with Microsoft Azure (App Services, Functions, Key Vault, Service Bus), CI/CD pipelines (Azure DevOps/GitHub Actions), Git, Docker, and Kubernetes basics.\n* Observability & AI Tools: Hands-on experience with monitoring platforms (App Insights, New Relic, ELK) and AI-assisted engineering tools (GitHub Copilot, Claude, Cursor).\n* Soft Skills & Process: Excellent communication skills, active participation in Agile ceremonies, experience mentoring junior engineers, and readiness for US-aligned night shifts.\n\n  \n\n**Good to Have**\n\n* Microservices, Domain-Driven Design (DDD), CQRS, and event-driven architecture.\n* Redis, RabbitMQ, Kafka, or NoSQL (MongoDB).\n* Infrastructure as Code (Terraform/Bicep) and SRE deployment strategies (Blue/Green, Canary).\n* Active Azure, AWS, or GCP certifications.\n\n  \n\n**Personal Attributes**\n\n* Multi-Tasking & Ownership: Strong ability to prioritize, context-switch seamlessly, and maintain strict SLAs across multiple live application environments simultaneously.\n* Resilience & Growth: Strong accountability for production uptime, analytical troubleshooting, and eagerness to adopt modern AI tools and engineering practices.\n* Intellectual curiosity and willingness to adopt new tools, technologies, frameworks, and engineering practices.",
    "found_at": "2026-12-28T12:13:06+00:00",
-   "status": "new",
-   "updated_at": "2026-12-28T12:13:06+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-28T12:13:09+00:00",
    "history": [
     {
      "at": "2026-12-28T12:13:06+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-28T12:13:09+00:00",
+     "status": "low_match",
+     "note": "score 25"
     }
-   ]
+   ],
+   "score": 25,
+   "reasons": [
+    "Matched: Application support, Continuous Integration",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Analysis",
+    "L3",
+    "Cd",
+    ".Net Core",
+    "Root cause analysis",
+    "Root cause"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Application Support Engineer (L2/L3) - .NET Fullstack - Taniya Malviya",
+    "body": "Dear Hiring Team at IMRIEL Technology Solutions Private Limited,\n\nI am writing to apply for the Application Support Engineer (L2/L3) - .NET Fullstack role. I am a Senior Software Engineer, 7+ years, and my background in Application support, Continuous Integration matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   }
  },
  "runs": [
