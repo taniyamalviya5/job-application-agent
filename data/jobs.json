@@ -27614,15 +27614,32 @@
    "emails": [],
    "description": "**Responsibilities**:\n\n* You're the first and most important contact person for our clients with regards to any issues, product feature change request, or inquiries.\n* Proactive monitoring of the issues reported by clients on various channels such as email, phone, chat, or support portal.\n* Identify and analyze the reported issues on priority basis, troubleshoot and resolve them\n\nwith utmost client satisfaction.\n\n* You will be taking ownership of technical issues, understanding customer requirements\n\nand workflow.\n\n* Working with various teams to resolve issues and cater client's feature change request.\n* Strong acumen to propose any workarounds to the client for any breakage in product or\n\nservices.\n\n* Document issues reported by clients in the ticket which can serve the purpose of\n\nrepository or considered as details for escalating issues internally.\n\n* Provide timely and relevant updates to clients on movement of their issue or development in their requirements.\n\n**Required Skills:**\n\n* 2-5 years of relevant work experience in Software Technical Support.\n* Understanding of Linux Server and sound knowledge of the command lines.\n* Acumen to do log analysis on Linux Server, debug the error/exceptions found in the servers.\n* Basic knowledge of Networking Hardware - Switches, Routers, AP & Firewalls.\n* Knowledge of databases like MySQL, MongoDB to fetch data through SQL query.\n* XML/JSON, Postman understanding will be an added advantage.\n* Server Health monitoring using enterprise tools like Grafana, Prometheus, Nagios.\n* Basic understanding of serial communication and device automation and API integrations.\n* You should be flexible to work in rotational shifts, including weekends and public holidays.\n* Hands-on knowledge of service desk software like Jira and Zoho Desk.\n\n**Personality Attributes**:\n\n* You're a confident person, with good communication skills, and wear a go-getter\n\nattitude.\n\n* Team player with positive attitude and knack to learn anything that come your way.\n\n**Brownie Points on:**\n\n* Working experience on Hospitality Software Products, or IT support in standard hotels.\n* Understanding of Networking standards such as TCP/UDP, IP Routing, Bonding, VLANs, Bridging, DHCP, DNS, FTP, SSH, IP Routing Troubleshooting, Packet Loss/Jitter.",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "review",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "review",
+     "note": "score 68"
     }
-   ]
+   ],
+   "score": 68,
+   "reasons": [
+    "Matched: added, analyze, api, automation, can",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Senior Product Support Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Digivalet,\n\nI am writing to apply for the Senior Product Support Engineer role. I am a Senior Software Engineer, 7+ years, and my background in added, analyze, api matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "34ac0119f8b6": {
    "id": "34ac0119f8b6",
@@ -27638,15 +27655,36 @@
    "emails": [],
    "description": "**Software Development Engineer in Test (SDET)**\n\n**About the Role**\n\nTrivelta powers sportsbook and casino platforms used by operators around the world. As we continue to scale our global offering, we re looking for a hands-on Software Development Engineer in Test (SDET) to help us build quality into our product from day one. As an early member of our engineering team, you ll play a key role in shaping our testing strategy, tooling, and quality culture as we scale.\n\nThis role is ideal for someone who thrives in fast-moving environments, enjoys wearing multiple hats, and wants real ownership over how quality is engineered-not just validated.\n\n**Responsibilities:**\n\n* Build and evolve our automated testing strategy from the ground up\n* Design, develop, and maintain automated tests for APIs, backend services, and front-end applications\n* Partner closely with product managers and engineers to define requirements, edge cases, and acceptance criteria early\n* Embed automated testing into our CI/CD pipeline to support rapid, confident releases\n* Balance automation with lightweight manual testing when needed to keep velocity high\n* Identify quality risks early and propose pragmatic solutions-not bureaucracy\n* Help establish best practices for testability, reliability, and observability\n* Influence product and engineering decisions with a strong quality mindset\n\n**Qualifications:**\n\n* 3+ years of experience in SDET, QA engineering, or software engineering with a strong testing focus\n* Strong coding skills in at least one modern language (e.g., Python, JavaScript/TypeScript, Java, or similar)\n* Hands-on experience with modern test automation tools (e.g., Playwright, Cypress, Selenium, REST/API testing frameworks)\n* Experience testing APIs, backend systems, and distributed services\n* Familiarity with CI/CD pipelines and version control (Git)\n* Comfort working with ambiguity and evolving requirements\n* A proactive, ownership-driven mindset-you see problems and fix them\n\n**Nice to Have:**\n\n* Startup or early-stage company experience\n* Experience with cloud infrastructure (AWS, GCP, or Azure)\n* Exposure to performance or load testing\n* Experience working with microservices, event-driven systems, or data-heavy applications\n* Ability to influence quality culture beyond just test execution\n\n**Why Join Us:**\n\n* High impact: your work directly shapes product quality and customer trust\n* Ownership: you ll define how testing works here, not inherit legacy systems\n* Speed: small teams, fast decisions, and minimal process overhead\n* Growth: real opportunity to expand your scope as the company scales\n* Competitive compensation\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "review",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: Software, Product quality, AWS, Quality, Cloud Infrastructure",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Python",
+    "Cypress",
+    "Java"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Software Development Engineer in Test (SDET) - Taniya Malviya",
+    "body": "Dear Hiring Team at Trivelta,\n\nI am writing to apply for the Software Development Engineer in Test (SDET) role. I am a Senior Software Engineer, 7+ years, and my background in Software, Product quality, AWS matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "1ddf1f7d59b0": {
    "id": "1ddf1f7d59b0",
@@ -27662,15 +27700,36 @@
    "emails": [],
    "description": "This is an archived description of a previous Signimus role, preserved for reference. It is not a current job advertisement.\n\nHistorical responsibilities and qualifications; current hiring terms, location, selection process and eligibility may differ.\n\nRole overview\n-------------\n\nThe earlier role description concerned a Django Developer who is extremely knowledgeable and a driven individual to assist the organization in designing and programming web applications. You will look after the developing backend code which efficiently and effectively interfaces with front-end code to transact data. You will need to liaise with front-end developers extremely regularly, so being a good communicator and collaborator is extremely important.\n\nSkills and responsibilities\n---------------------------\n\n* Backend development using Python Django, Node Js, and other technologies.\n\n* Write effective, scalable code.\n\n* Design application architecture as required by clients for their applications.\n\n* Look into web and mobile-based applications.\n\n* Develop backend applications with scalability and performance.\n\n* Improve functionality of existing systems.\n\n* Implement security and data protection solutions.\n\n* Assess and prioritize feature requests.\n\n### You have/are :\n\n* 1-3 Years of experience\n\n* Must be good in logic and coding abilities.\n\n* Should be a quick learner, sincere with leadership ability.\n\n* Should be able to tackle any kind of problem that may come up while developing.\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "review",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: Development, Backend, Backend Development, Web application, Application",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Python",
+    "Selection process",
+    "Process"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for DRF Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Signimus,\n\nI am writing to apply for the DRF Developer role. I am a Senior Software Engineer, 7+ years, and my background in Development, Backend, Backend Development matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "db4f40456b33": {
    "id": "db4f40456b33",
@@ -27686,15 +27745,32 @@
    "emails": [],
    "description": "##### **Project description**\n\nWe are building CoreIgnite Banking, our own core banking platform at DXC Technology. It is a cloud-native system that runs the heart of a bank: ledger, deposits, lending, and cards. At its center is a real-time ledger that must be fast, always available, and correct to the last cent. Around it are a product catalog, a business rules engine, and an integration platform. AI agents are part of our daily work, from design to writing code and fixing bugs. The platform grows out of the modernization of Hogan, DXC's mainframe core banking system that has run large banks for decades.\n\n##### **Responsibilities**\n\nAs a Staff Engineer, you will be one of the key technical voices shaping the platform's architecture. You will take part in designing core components from the ground up, set engineering standards across teams, and turn complex banking requirements into systems that scale.\n\nYou will report directly to the Engineering Lead and work closely with product, architecture, and delivery teams. This is a hands-on role: you design, you prototype, and you write production code where it matters most.\n\nWhat you'll do\n\nDesign high-throughput, low-latency services for the ledger, deposits, lending, and card processing.\n\nOwn critical architecture decisions and document them in design docs and ADRs.\n\nDefine patterns for consistency, idempotency, reconciliation, and failure recovery across distributed components.\n\nDrive performance and resilience: capacity planning, load testing, tail-latency analysis, and production readiness.\n\nLead design reviews and raise the technical bar for senior engineers across multiple teams.\n\nBreak down ambiguous, cross-team problems into clear technical plans that teams can deliver.\n\nPartner with product and architecture on integration with legacy cores, payment networks, and bank systems.\n\nMentor engineers and help grow a strong engineering culture.\n\nBuild software the AI-native way: design and run agentic workflows and AI-driven pipelines across design, coding, testing, and delivery.\n\nStay at the forefront of AI technologies, evaluate new tools and models, and bring the best of them into daily engineering practice.\n\nTeach and coach teams to work effectively with AI, and set practical standards for its safe use in a regulated banking environment.\n\n##### **Skills**\n\nMust have\n\n10+ years of software engineering experience, with at least 3 years in a senior or staff-level technical leadership role.\n\nProven track record designing and running high-load distributed systems in production (thousands of TPS, strict latency SLAs).\n\nDeep expertise in performance optimization: profiling, JVM and GC tuning, concurrency and contention analysis, and systematically reducing p99 latency under load.\n\nStrong background in Java and Spring Boot, or a comparable JVM stack.\n\nDeep experience with event-driven architecture and Kafka.\n\nSolid knowledge of relational databases (PostgreSQL or similar): transactions, isolation levels, connection management, and performance tuning.\n\nHands-on experience with cloud-native platforms (AWS, Azure, Kubernetes).\n\nExperience in financial systems: core banking, payments, cards, or trading. You understand double-entry accounting, balance integrity, and why exactly-once semantics matter.\n\nHands-on experience developing in an AI-first paradigm: AI coding agents, multi-agent setups, and agentic pipelines used in real production work, not just experiments.\n\nPractical knowledge of the modern AI toolchain: LLMs, prompt and context engineering, tool use and MCP, and AI-assisted code review and testing.\n\nA track record of driving AI adoption: you have taught engineers to work with AI and measurably improved how a team delivers.\n\nStrong application security mindset: solid knowledge of OWASP Top 10 (including the OWASP Top 10 for LLM applications) and experience building secure-by-design systems.\n\nStrong written communication: you can write a design doc that aligns several teams.\n\nAbility to lead through influence, without direct authority.\n\nNice to have\n\nExperience building ledger or accounting engines, including purpose-built financial databases.\n\nKnowledge of deposit and lending product lifecycles: interest accrual, fees, repayment schedules, end-of-day processing.\n\nCard processing experience: authorization, clearing, settlement, and card scheme integration.\n\nBackground in legacy core banking or mainframe modernization (COBOL, CICS, DB2), especially incremental migration patterns.\n\nExperience with Redis, caching strategies, and performance testing tools such as Gatling.\n\nFamiliarity with banking regulation and compliance (SOC 2, PCI DSS, audit trails).\n\nExperience with business rules engines or product configuration platforms.\n\n##### **Other**\n\nLanguages\n\nEnglish: B2 Upper Intermediate\n\nSeniority\n\nSenior\n\n  \n\nRemote India, India\n\nReq. VR-125828\n\nJava\n\nGrowthX Business\n\n28/12/2026\n\nReq. VR-125828",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "review",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: across, agents, architecture, bank, banking",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Staff Engineer, Core Banking Platform - Taniya Malviya",
+    "body": "Dear Hiring Team at Luxoft,\n\nI am writing to apply for the Staff Engineer, Core Banking Platform role. I am a Senior Software Engineer, 7+ years, and my background in across, agents, architecture matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "eb35a3ffedca": {
    "id": "eb35a3ffedca",
@@ -27710,15 +27786,32 @@
    "emails": [],
    "description": "**About HighLevel:**  \nHighLevel is the AI-powered business operating system that has served about 1 million businesses worldwide. We started in 2018 with one conviction: help small businesses get more customers and make more money. That conviction hasn’t changed. What has changed is the scale at which we’re doing it.  \n  \nWhat started as an agency platform grew into a full operating system with AI at the core, one that now powers how businesses attract leads, close deals, retain customers and operate more efficiently, all from a single platform.  \nToday, more than 150,000 total customers run on HighLevel. And the AI built into the platform isn’t decorative. On an annualized basis, it’s booking more than 3.5 million appointments, generating more than 6.2 million reviews, completing more than 22 million calls and sending more than 318 million messages.\\* Ask AI logs more than 4.7 million sessions and AI Studio sees more than 1.3 million projects created annually.\\* These aren’t pilot numbers. This is AI at work, in the wild, for real businesses every day.  \n  \nBehind the platform, HighLevel powers more than 4 billion API hits and 2.5 billion message events daily. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability.  \n  \n\n* Annualized using Q2'26 actual agentic actions.\n\n  \n**Our People**  \nWe’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. With nearly a third of our team dedicated to R&D, there’s no shortage of hard problems to work on or sharp people to work alongside. Innovation isn’t a department here. It’s just how we operate.  \n  \n**Our Impact**  \nEvery quarter, HighLevel AI takes about 90 million agentic actions\\*\\* on behalf of businesses. Our community includes more than 60,000 Growth Partners as of Q2'26 and customers across over 165 countries. Behind every one of those actions is a business owner trying to grow something real, and behind every feature that makes it possible is someone on this team.  \nThat’s what working at HighLevel feels like. The impact isn’t abstract. Every problem solved, every feature shipped and every system improved connects directly to a business somewhere that needed it to work. And it did.  \n  \n\\*\\*Metric as of Q2'26. An agentic action represents work performed by HighLevel AI on behalf of a business, such as sending a message, handling a call or responding to a review.  \n  \nSound like something you want to be a part of? Learn more about us on our YouTube Channel or Blog Posts\n\n### **About the Role:**\n\nAs a Lead Engineer on the Platform Data team, you will play a pivotal role in shaping the foundation of HighLevel’s platform. You’ll design and develop shared frameworks, libraries, and core services that power products at scale. This role is ideal for engineers who thrive in ambiguity, enjoy solving large-scale engineering challenges, and are passionate about creating systems that enable massive impact across teams.\n\n### **Job Overview:**\n\nWe operate mission-critical data platforms built on SQL(Postgres), MongoDB, ElasticSearch, and ClickHouse. We need a lead-level Software Engineer with deep expertise in these systems and strong coding / system-design skills to drive architecture, performance, and reliability.\n\n### **Requirements:**\n\n* 7+ Years of overall experience.\n* Software engineering experience, with demonstrated success in distributed systems or large-scale backend services\n* Extensive experience configuring, tuning, and operating large-scale managed databases handling TB–PB data volumes and billions of records.\n* Hands-on experience designing, optimizing, and scaling systems using modern databases such as ElasticSearch, Firestore, MongoDB, ClickHouse, and Redis\n* Proven mastery of any programming language with clean, testable codeProven ability to lead technically, navigate ambiguity, and deliver impactful results\n* Deep understanding of distributed-systems principles (CAP, consistency, consensus) and observability best practices.\n* Experiencewith CI/CD, containers (Docker/Kubernetes), and IaC (Terraform/Ansible) for database automation.\n* Solid grasp of SQL fundamentals; prior work with relational engines is a plus.\n\n### **Responsibilities:**\n\n**1. Data System Design, Optimization, and Scaling (Database Focus):**\n\n* Design systems that efficiently interact with large-scale data using ElasticSearch, Google Firestore, MongoDB Atlas, ClickHouse, and Redis.\n* Design, configure, and optimize large-scale clusters of SQL (Postgres), MongoDB, ElasticSearch, and ClickHouse (TB–PB scale, billions of records).Contribute to high-performance service architecture capable of handling terabytes of data.\n* Instrument, benchmark, and tune query paths, indexing, memory/CPU usage, and storage layouts to ensure sub-second latencies.\n\n**2. Framework, Service Development, and Engineering Leadership:**\n\n* Develop, and maintain reusable frameworks, SDKs, and core platform services in programming languages like Node.js and GoLang.\n* Lead design reviews, establish best practices, and mentor senior engineers to raise technical standards across the organization.\n\n**3. Cross-Functional Collaboration and Governance:**\n\n* Collaborate with product and platform teams to embed best-practice data-access patterns, enforce SLAs, and review overall system design.\n* Partner with multiple teams to deliver reliable, secure, and maintainable platform capabilities.\n* Establish governance for backup/restore, disaster recovery, security, and compliance across AWS, GCP, and Azure environments.\n\n### **Nice to Have:**\n\n* Leadership of multi-region or hybrid-cloud data platforms.\n* Expertise in ClickHouse-based real-time analytics or ElasticSearch-powered search at scale.\n* Hands-on with streaming or ETL frameworks (PubSub, Kafka, Pulsar, Spark, Flink).\n\n**EEO Statement:**\n\nThe company is an Equal Opportunity Employer. As an employer subject to affirmative action regulations, we invite you to voluntarily provide the following demographic information. This information is used solely for compliance with government recordkeeping, reporting, and other legal requirements. Providing this information is voluntary and refusal to do so will not affect your application status. This data will be kept separate from your application and will not be used in the hiring decision.  \n  \nWe encourage you to review our Privacy Policy before submitting your application\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "review",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "review",
+     "note": "score 80"
     }
-   ]
+   ],
+   "score": 80,
+   "reasons": [
+    "Matched: across, api, appointments, architecture, backend",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Lead Backend Engineer - Platform Data - Taniya Malviya",
+    "body": "Dear Hiring Team at HighLevel,\n\nI am writing to apply for the Lead Backend Engineer - Platform Data role. I am a Senior Software Engineer, 7+ years, and my background in across, api, appointments matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "87512c6dda7e": {
    "id": "87512c6dda7e",
@@ -27734,15 +27827,34 @@
    "emails": [],
    "description": "### Job Summary\n\nThis is a player/coach role for an engineer-turned-manager who is serious about AI-native engineering. You will lead a team of 4-8 full-stack engineers and simultaneously operate as the teams resident expert in designing and running Claude agent teams - using coordinated AI agents as a structural force multiplier on engineering output.\n\n### What Youll Actually Do\n\n* Lead and grow a high-performing engineering team. Hire, onboard, coach, and develop 4-8 engineers. Set clear expectations, give direct feedback, and build a culture where velocity and quality are not in tension.\n* Design and operate Claude agent teams. Architect agent pipelines using the Claude Agent SDK to parallelize engineering work at scale - parallel feature development, automated test coverage, documentation generation, code review passes, and spec-to-implementation workflows. You know how to define subagent roles, manage inter-agent context handoffs, validate outputs, and escalate to human judgment at the right moments.\n* Stay in the code. You are a working engineer. You write production code, review PRs with technical depth, debug hard problems, and pair with engineers on the work that needs a senior eye. AI augments your output - it does not replace your technical judgment.\n* Set the AI velocity standard. Define how the team uses AI tooling - Cursor, Claude Code, agent pipelines - and push the frontier. You have strong, specific opinions about how to prompt effectively, which tasks to delegate to agents, and how to verify agent output before it ships.\n* Own delivery end to end. Run sprint planning, resolve blockers, manage dependencies across product, clinical, and infrastructure. You own outcomes - not just process.\n* Write tickets AI agents can execute. Your specs are precise, structured, and unambiguous - acceptance criteria, edge cases, API contracts, all present. Claude Code or a junior engineer can run with them without a sync. Your specs dont loop.\n* Build and own consumer app and e-commerce systems. Youve shipped full-stack consumer products end to end - mobile-backed apps, e-commerce storefronts, subscription billing, checkout flows. You understand high-conversion funnel architecture and have built or owned user behavior tracking infrastructure: event schemas, analytics pipelines, conversion funnels, retention dashboards. This is not adjacent to the role - it is the role.\n* Build and own A/B testing infrastructure. Design and maintain the experimentation platform that powers product decisions - feature flags, experiment assignment, statistical significance tracking, and results dashboards. Youve built this before for high-traffic web products. You understand holdout groups, novelty effects, and how to run clean experiments across checkout flows, onboarding, and clinical intake.\n* Build the systems that make the team scale. Engineering standards, PR review norms, deployment practices, observability, incident response. You build the scaffolding once so the team doesnt rebuild it repeatedly.\n* Collaborate cross-functionally. Partner with Product, Clinical, and Ops to translate requirements into engineering reality. You are the technical voice in roadmap conversations - not a scheduler, but a decision-maker.\n\n### What Youlld Own\n\n* Domain Scope\n* Engineering Team 4-8 full-stack engineers - hiring, performance, growth\n* Agent Team Operations\n* Claude agent pipelines for parallelized engineering work\n* Delivery - Sprint execution, unblocking, cross-functional coordination\n* Technical Standards - Code quality, PR norms, AI tooling standards, observability\n* Core Platform - Clinical engine, e-commerce, subscription billing, mobile backend\n* A/B Testing Platform - Experimentation infrastructure, feature flags, statistical tracking\n* AI Infrastructure - LLM integration patterns, agent orchestration architecture\n\n### Required Skills Experience\n\n#### Engineering Leadership:\n\n* 6+ years of software engineering experience, including 2+ years in a lead or management role\n* Hands-on experience with **Node.js / TypeScript** backends and **Next.js / React** frontends - you can read, write, and review production code at a senior level\n* Strong database fundamentals: **PostgreSQL** (schema design, migrations, query optimization), **Redis**\n\n#### AI-Native Engineering (Non-negotiable):\n\n* **Claude Agent SDK:** Demonstrated experience building and orchestrating multi-agent pipelines - decomposing tasks, defining subagent roles, managing context handoffs, validating agent output\n* **LLM Integration:** Production experience integrating LLMs into real systems - streaming, tool use, structured outputs, prompt engineering\n* **AI Dev Tooling:** Daily use of Claude Code, Cursor, or equivalent. You have built workflows around these tools, not just used\n\n  \n  \n Disclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "review",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "review",
+     "note": "score 88"
     }
-   ]
+   ],
+   "score": 88,
+   "reasons": [
+    "Matched: Engineering management, Artificial Intelligence, Distribution system, Code review, E-commerce",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Amazon Ec2"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Engineering Manager - AI-First Platform & Agent Teams - Taniya Malviya",
+    "body": "Dear Hiring Team at Lumimeds,\n\nI am writing to apply for the Engineering Manager - AI-First Platform & Agent Teams role. I am a Senior Software Engineer, 7+ years, and my background in Engineering management, Artificial Intelligence, Distribution system matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "6e864bdd9c86": {
    "id": "6e864bdd9c86",
@@ -27758,15 +27870,37 @@
    "emails": [],
    "description": "TJM Labs builds AI-driven automation that strips away the repetitive, error-prone tasks slowing pharmacies down so teams can focus on patient care. Our bots handle prescription intake, fax processing, insurance workflows and more, helping pharmacies scale efficiently without adding headcount.\n\nTJM Labs is looking for a **Full Stack Engineer** to join our growing team.\n\nThis is an excellent opportunity for someone early in their software engineering career who enjoys solving problems, building thoughtful solutions, and learning quickly in a fast-paced remote environment. We re less focused on where you went to school or how many years of experience you have, and more interested in how you think, how you work, and your potential to grow.\n\nAs a Full Stack Engineer, you ll support the development of internal tools, automations, and software products that help drive our business forward. You ll work closely with technical team members to build practical solutions, troubleshoot issues, and contribute to ongoing product improvements.\n\nWhat Youll Do\n\n* Design, build, and maintain software applications, services, and internal tools.\n* Develop new automation solutions and product features for pharmacy workflows.\n* Build and maintain integrations with third-party systems and APIs.\n* Troubleshoot production issues and improve system reliability and performance.\n* Write clean, maintainable, and well-tested code.\n* Participate in code reviews and technical discussions.\n* Collaborate with teammates to plan, scope, and deliver projects.\n* Use modern development tools, including AI-assisted workflows, to improve productivity and software quality.\n* Identify opportunities to simplify processes and improve engineering efficiency.\n* Contribute to architecture and technical design decisions as the platform grows.\n* Follow secure coding practices, protect company data, and adhere to internal information security policies and procedures.\n\n* 3+ years of software development experience.\n* Strong experience with Python.\n* Experience building web applications, APIs, or backend systems.\n* Experience with Git, GitHub, and modern software development workflows.\n* Familiarity with databases and data modeling.\n* Strong debugging, troubleshooting, and problem-solving skills.\n* Ability to work independently in a remote environment.\n* Clear written and verbal English communication skills.\n* Strong sense of ownership and accountability.\n\nNice to Have\n\n* Experience with JavaScript, TypeScript, React, or modern frontend frameworks.\n* Experience building AI-powered applications, automations, or workflow systems.\n* Experience working with cloud infrastructure and deployment pipelines.\n* Experience integrating with third-party platforms and APIs.\n* Familiarity with healthcare technology or regulated industries.\n* Experience working at a startup or high-growth company.\n\n* Fully remote work environment.\n* Competitive compensation.\n* Meaningful projects with direct business impact.\n* High ownership and autonomy.\n* Opportunity to work with AI-driven technologies and modern development tools.\n* A collaborative team focused on solving real problems for healthcare customers.\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: Software, Healthcare, Cloud Infrastructure, Automation",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Debugging",
+    "Modeling",
+    "Front End Framework",
+    "Framework"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Software Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at TJM Labs,\n\nI am writing to apply for the Software Engineer role. I am a Senior Software Engineer, 7+ years, and my background in Software, Healthcare, Cloud Infrastructure matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "6da86e460ed6": {
    "id": "6da86e460ed6",
@@ -27782,15 +27916,39 @@
    "emails": [],
    "description": "Developer Relations Engineer, Retail Engineering\n\nClear Street is modernizing the brokerage ecosystem. Founded in 2018, Clear Street is a diversified financial services firm replacing the legacy infrastructure used across capital markets.\n\nWe started from scratch by building a completely cloud-native clearing and custody system designed for todays complex, global market. Our platform is fully integrated with central clearing houses and exchanges to support billions in trading volume per day. Weve agonized about our data model abstractions, created horizontal scalability, and crafted thoughtful APIs. All so we can provide a best-in-class experience for our clients.\n\nBy combining highly-skilled product and engineering talent with seasoned finance professionals, were building the essentials to compete in todays fast-paced markets.\n\n**The Team:**\n\nRetail Engineering builds the products that sophisticated retail traders use to trade with Clear Street, including our trading APIs. These are active, technically capable traders who build their own strategies and tools and connect directly to our platform. We are growing a developer community around our API and need someone who can connect what we build with the people who use it. You will sit alongside the engineers building core product and serve as the bridge between sales, product, and services.\n\n**The Role:**\n\nWe are hiring a Developer Relations Engineer to be the technical voice of Clear Street to sophisticated retail traders and independent developers. This is a hands-on engineering role with a strong external focus, fully remote. You will be a key hire for implementing API traders and getting them launched, and you will continue to work closely with the engineers building core product.\n\n* **Developer community building** - grow and engage sophisticated retail traders and independent developers through content, sample code, documentation, events, and online channels\n* **API support** - answer technical API questions across our support channels (Pylon, email, and others); these traders are technical and often debug their own code, so you will give precise, fast answers and turn recurring questions into better documentation, examples, and product fixes\n* **API trader onboarding and launch** - own the technical implementation for API traders, from first connection and credentials through testing and go-live, running many onboardings in parallel\n* **API roadmap and developer feedback** - work closely with product and engineering leadership on the API roadmap, and bring structured developer feedback, pain points, and feature requests back to the team\n* **Cross-functional bridge** - partner with sales, product, and client services so that what we promise, build, and support stay aligned\n\n**What We Value:**\n\n* Engineers who are biased toward action and take ownership of outcomes for the traders they support\n* Clear, empathetic communication with developers and with non-technical stakeholders\n* Curiosity about how traders and developers actually use our product\n* A willingness to challenge assumptions and raise the bar on developer experience\n\n**Requirements:**\n\n* 4+ years of software engineering experience, with strong proficiency in Python (or another language common among retail algorithmic traders, such as JavaScript/TypeScript, C#, or C++)\n* Experience with REST and WebSocket APIs, including streaming market data and order entry, and the ability to debug an integration from a traders code or logs\n* Hands-on experience supporting external developers or technical users, such as developer relations, solutions engineering, or customer-facing engineering\n* Strong written and verbal communication, including documentation, tutorials, or presentations\n* Ability to run many client launches at once while staying responsive to individual traders\n* Familiarity with trading concepts such as order types, market data, the order lifecycle, API rate limits, and market-hours behavior\n* Bachelors degree or higher in Computer Science, Engineering, Mathematics, or a related field, or equivalent practical experience\n\n**Nice To Haves:**\n\n* Experience as an algorithmic or systematic retail trader, or experience at a retail brokerage or trading-platform fintech\n* Experience building or running a developer or trader community (Discord, Slack, forums, meetups, conferences)\n* Experience with options or futures trading APIs\n* Familiarity with FIX protocol\n* Familiarity with support and ticketing tools such as Pylon\n* Experience writing API documentation, SDKs, or sample trading bots and strategies\n\n**We Offer:**\n\nThe Base Salary Range for this role is $180,000 - $230,000. This range is representative of the starting base salaries for this role at Clear Street. Where a candidate falls in this range will be based on job related factors such as relevant experience, skills, and location. This range represents Base Salary only, which is just one element of Clear Streets total compensation. The range stated does not include other factors of total compensation such as bonuses or equity.\n\nAt Clear Street, we offer competitive compensation packages, company equity, 401k matching, gender neutral parental leave, and full medical, dental and vision insurance. In-office benefits include lunch stipends, fully stocked kitchens, happy hours, a great location, and amazing views.\n\nOur top priority is our people. Were continuously investing in a culture that promotes collaboration. We help each other through challenges and celebrate each others successes. We believe that modern workplaces succeed by virtue of having high-performance workforces that are diverse - in ideas, in cultures, and in experiences. We are proud to be an equal opportunity employer and put in the effort to make such a workplace a daily reality. #LI-Remote\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "low_match",
+     "note": "score 25"
     }
-   ]
+   ],
+   "score": 25,
+   "reasons": [
+    "Matched: Development, API Documentation",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Debugging",
+    "Equity",
+    "Marketing",
+    "Fix Protocol",
+    "Documentation",
+    "Futures"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Developer Relations Lead - Taniya Malviya",
+    "body": "Dear Hiring Team at Clearstreet,\n\nI am writing to apply for the Developer Relations Lead role. I am a Senior Software Engineer, 7+ years, and my background in Development, API Documentation matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "229b6fc7092d": {
    "id": "229b6fc7092d",
@@ -27806,15 +27964,36 @@
    "emails": [],
    "description": "Clear Street is modernizing the brokerage ecosystem. Founded in 2018, Clear Street is a diversified financial services firm replacing the legacy infrastructure used across capital markets.\n\nWe started from scratch by building a completely cloud-native clearing and custody system designed for todays complex, global market. Our platform is fully integrated with central clearing houses and exchanges to support billions in trading volume per day. Weve agonized about our data model abstractions, created horizontal scalability, and crafted thoughtful APIs. All so we can provide a best-in-class experience for our clients.\n\nBy combining highly-skilled product and engineering talent with seasoned finance professionals, were building the essentials to compete in todays fast-paced markets.\n\n**The Role:**\n\nAs a Senior Software Engineer on the Clear Street Frontend team, you ll help architect and build the next generation of *Clear Street Active*, our high-performance trading platform tailored for active traders. The platform integrates real-time market data, low-latency execution workflows, and advanced trading tools into a performant, responsive web interface. You ll collaborate with a cross-functional team on large-scale initiatives that deliver high-impact solutions and shape the future of our prime brokerage experience.\n\n**The Team:**\n\nYou will work with a team of talented, passionate, and highly collaborative engineers. Working together, we have built a platform that serves institutional clients and is at the forefront of technological innovation. Our engineers take pride not just in the value we provide our customers but also in the quality of our work. As a member of our team, you will have the opportunity to work with cutting-edge technologies, collaborate with colleagues from diverse backgrounds, and make a meaningful impact on the financial industry. We value creativity, innovation, strong work ethic, and we are committed to providing our team members with the support and resources they need  \nto succeed.\n\n**Tech Stack:** Typescript, React, Tanstack, Tailwind\n\n**Requirements:**\n\n* You have at least 4 years of professional experience implementing web applications.\n* 3+ years of experience working with modern web technologies, including demonstrated success at a Senior or higher Engineer level\n* Expertise in building and maintaining high-performance, scalable web applications using TypeScript, React, Tanstack, Tailwind\n* You prioritize end-user experience, and it shows in your API design, functionality, and performance.\n* You have a strong command of design patterns, data structures, and algorithms.\n* You like working in a team-first environment.\n* You take pride in the quality of your work and hold yourself to a high standard.\n* Passion for creating a best-in-class developer experience, with an eye for tooling, performance, and maintainability\n\n**We Offer:**   \nThe Base Salary Range for this role is $150,000 - $250,000. This range is representative of the starting base salaries for this role at Clear Street. Where a candidate falls in this range will be based on job related factors such as relevant experience, skills, and location. This range represents Base Salary only, which is just one element of Clear Streets total compensation. The range stated does not include other factors of total compensation such as bonuses or equity.\n\nAt Clear Street, we offer competitive compensation packages, company equity, 401k matching, gender neutral parental leave, and full medical, dental and vision insurance. In-office benefits include lunch stipends, fully stocked kitchens, happy hours, a great location, and amazing views.\n\nOur top priority is our people. Were continuously investing in a culture that promotes collaboration. We help each other through challenges and celebrate each others successes. We believe that modern workplaces succeed by virtue of having high-performance workforces that are diverse - in ideas, in cultures, and in experiences. We are proud to be an equal opportunity employer and put in the effort to make such a workplace a daily reality. #LI-Remote\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "review",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: API, Design patterns, Design, Software engineering, Development",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Data structures",
+    "React.js",
+    "Capital Markets"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr / Staff Software Engineer, Mobile - Taniya Malviya",
+    "body": "Dear Hiring Team at Clearstreet,\n\nI am writing to apply for the Sr / Staff Software Engineer, Mobile role. I am a Senior Software Engineer, 7+ years, and my background in API, Design patterns, Design matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "cc34214026e7": {
    "id": "cc34214026e7",
@@ -27830,15 +28009,39 @@
    "emails": [],
    "description": "Jeeves is the stablecoin-native banking platform for global enterprises. Thousands of companies across 35 countries run their corporate cards, payments, treasury and spend on one platform, with more than $5B in annualized volume, payouts to 190 countries, and one of the fastest-growing stablecoin payment networks in the world. BMW, H&M, Lululemon, Burger King, Kavak and XP are among them, and more than 80% of customers use multiple Jeeves products.\n\nWe chose hard problems on purpose.\n\nWe hire for one thing: relentlessness. A strong motor that keeps going when the problem has no playbook. Youll know in your first week if Jeeves is right for you. For the right people, its the steepest learning curve of your career.\n\nJeeves has raised more than $400 million in equity funding from Andreessen Horowitz, Y Combinator, CRV, Coinbase Ventures, GIC, AllianceBernstein, CoinFund and others.\n\nIf you want to rebuild how money moves across borders, come build it with us.\n\nJeeves is building AI into the core of its financial platform - from intelligent spend categorization and anomaly detection to LLM-powered workflows that help finance teams move faster. Were looking for a AI Engineer who is obsessed with building AI systems that actually work in production: reliable, observable, cost-efficient, and genuinely useful.\n\nThis is not a research role. You will ship AI-powered features that process real financial data for real businesses. Youll work alongside backend engineers, data scientists, and product teams to take AI from prototype to production - and youll help define how Jeeves builds with AI as the company scales.\n\nIf youve built LLM pipelines, designed RAG architectures, operated ML systems in production, and care deeply about what happens when your AI makes a wrong call in a financial context - we want to meet you.\n\n**Location**  : This is a full-time remote position. #LI-REMOTE\n\nWhat Youll Do:\n\n**LLM & AI Pipeline Engineering** \n\n* Design, build, and maintain production-grade LLM integration pipelines - including retrieval-augmented generation (RAG), prompt engineering, output parsing, and chain orchestration.\n* Develop and operate AI features within Jeevess core financial products: spend categorization, document extraction, anomaly detection, financial Q&A, and automated reconciliation.\n* Implement structured output validation, fallback handling, and confidence scoring to ensure AI decisions meet reliability standards for financial use cases.\n* Evaluate and integrate AI frameworks and tools (LangChain, LlamaIndex, OpenAI API, Anthropic API, HuggingFace, vector databases) and advocate for the right tool for the job.\n* Establish prompt versioning and evaluation practices to ensure AI outputs remain accurate and consistent as models and data evolve.\n\n**Retrieval & Vector Search** \n\n* Design and maintain vector search pipelines using databases such as Pinecone, Weaviate, or pgvector to power semantic search and RAG-based features.\n* Build document ingestion and chunking pipelines for Jeevess financial data - processing invoices, receipts, policy documents, and transaction records.\n* Optimize retrieval quality through embedding model selection, chunk strategy, metadata filtering, and re-ranking techniques.\n\n**ML Model Serving & Operations** \n\n* Collaborate with data scientists to take trained ML models from experimental notebooks to production serving infrastructure.\n* Build and maintain model serving endpoints with appropriate latency SLOs, input validation, and output monitoring.\n* Implement model performance monitoring and data drift detection to ensure production models remain accurate over time.\n* Support model retraining workflows by designing clean data pipelines and feature engineering that can be continuously updated.\n\n**Backend Integration & Reliability** \n\n* Integrate AI services cleanly with Jeevess backend microservices - designing clear API contracts, circuit breakers, and graceful degradation patterns.\n* Write high-quality, testable backend code in Python or Go/Node.js to power AI-integrated features.\n* Instrument AI components with structured logging, distributed tracing, latency dashboards, and alerting to ensure operational visibility.\n* Build human-in-the-loop review workflows for AI decisions that require oversight - particularly for high-value financial actions.\n\n**Collaboration & Growth** \n\n* Partner with Product, Backend Engineering, and Data Science to define the AI roadmap and translate requirements into reliable systems.\n* Contribute to a culture of quality by writing design docs, reviewing peers AI system designs, and sharing learnings openly.\n* Help grow the AI engineering practice at Jeeves by establishing patterns, tooling, and best practices that the broader team can build on.\n\nRequirements:\n\n**Minimum Requirements** \n\n* Bachelors degree in Computer Science, Engineering, or a related field - or equivalent practical experience.\n* 5+ years of professional software engineering experience, with at least 3 years focused on AI/ML systems in production.\n* Hands-on experience building and deploying LLM-powered applications using APIs such as OpenAI, Anthropic, or Cohere in a production environment.\n* Experience designing and operating RAG pipelines, including chunking strategies, embedding models, and vector database integration (Pinecone, Weaviate, pgvector, or similar).\n* Strong proficiency in Python for AI/ML workloads; familiarity with at least one AI orchestration framework (LangChain, LlamaIndex, or equivalent).\n* Experience with ML model serving infrastructure: REST or gRPC inference endpoints, input/output validation, latency budgeting, and monitoring.\n* Solid backend engineering fundamentals: REST APIs, relational databases (PostgreSQL preferred), async patterns, and cloud infrastructure (AWS, GCP, or Azure).\n* Experience with observability tooling: structured logging, distributed tracing, and building dashboards for AI system health.\n\n**Preferred Qualifications** \n\n* Experience in fintech, financial services, or any regulated industry where AI reliability and auditability are critical.\n* Familiarity with prompt evaluation frameworks, A/B testing AI outputs, and tracking model performance degradation in production.\n* Experience with ML lifecycle management tools: MLflow, Weights & Biases, Vertex AI, or SageMaker.\n* Knowledge of real-time data streaming (Kafka, Kinesis) for event-driven AI pipelines.\n* Contributions to open-source AI tooling, published technical writing, or talks at AI/ML conferences.\n* Prior startup or scale-up experience - comfortable with ambiguity and building foundational systems from scratch.\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.   \n  \nDisclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "low_match",
+     "note": "score 25"
     }
-   ]
+   ],
+   "score": 25,
+   "reasons": [
+    "Matched: AWS, Cloud Infrastructure",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Breakers",
+    "Budgeting",
+    "Anomaly Detection",
+    "Circuit breakers",
+    "Framework",
+    "Microsoft Azure"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for AI Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Tryjeeves,\n\nI am writing to apply for the AI Engineer role. I am a Senior Software Engineer, 7+ years, and my background in AWS, Cloud Infrastructure matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "f5191bbebad9": {
    "id": "f5191bbebad9",
@@ -27854,15 +28057,38 @@
    "emails": [],
    "description": "As a full service studio, we handle the entire lifecycle from concept, licensing, and game development to seamless integration, launch, and ongoing support. We collaborate closely with operators and platforms to deliver consistent quality, stable performance, and innovative content that keeps players returning. Kerma Games is a next generation studio creating premium Slots and Live Casino experiences for the global iGaming market. We specialize in blending modern gameplay, cinematic design, and strong celebrity IPs to deliver next gen games with high engagement and broad player appeal.\n\nHeadquartered in Boston with operations in Monterrey, Barcelona, and Atlanta, we re scaling rapidly.\n\nWe are seeking a **Full Stack Senior Software Engineer (Games)** to play a critical role in the design, development, and stewardship of our web-based games and gaming platforms. This role is ideal for an experienced engineer who is deeply comfortable across the stack-from frontend experiences to backend services and infrastructure-and who takes equal pride in writing high-quality code and raising the bar for the entire engineering team.\n\nYou will serve as a technical leader and mentor, ensuring that junior and mid-level engineers produce maintainable, performant, and secure code aligned with our standards and best practices.\n\nResponsibilities:\n\nFull-Stack Development\n\n* Build and maintain backend services using TypeScript and Python\n* Develop modern frontend applications using contemporary JavaScript/TypeScript frameworks\n* Design and consume RESTful and real-time APIs, with a strong understanding of HTTP, WebSockets, and related web protocols\n* Implement efficient algorithms and data structures to solve performance-critical problems\n* Identify and proactively address technical debt\n\nCode Quality & Best Practices\n\n* Establish and enforce coding standards, testing practices, and review processes\n* Perform thorough code reviews with an emphasis on clarity, correctness, performance, and maintainability\n* Advocate for and implement best practices around:\n* Version control and branching strategies\n* Automated testing (unit, integration, and end-to-end)\n* Documentation and knowledge sharing\n\nInfrastructure & Systems Thinking\n\n* Contribute to and review Infrastructure as Code (IaC) using Terraform\n* Collaborate on cloud-based architectures, CI/CD pipelines, and deployment workflows\n* Ensure systems are observable, reliable, and operable in production environment\n\nMentorship & Team Enablement\n\n* Act as a senior technical resource for the engineering team\n* Mentor junior and mid-level engineers through pairing, reviews, and technical guidance\n* Help engineers grow their skills in system design, debugging, and professional software practices\n* Model strong engineering judgment, communication, and ownership\n\nQualifications:\n\n* 5+ years of professional software engineering experience, including senior-level responsibilities\n* Strong proficiency in TypeScript and Python\n* Deep understanding of:\n\n+ Web application architectures\n+ Client-server communication and web protocols\n+ Data structures and algorithms\n\n* Experience building and maintaining production-grade frontend and backend systems\n* Solid knowledge of software design patterns and architectural principles\n* Experience with Infrastructure as Code and cloud-based systems\n* Proven ability to lead by influence, mentor others, and uphold engineering standards\n* Preferred Qualifications\n* Experience working in fast-moving or scaling engineering teams\n* Experience with containerized workloads and orchestration platforms\n* Strong written and verbal communication skills\n\nThis position is hybrid from our Boston HQ located next to South Station.\n\n  \n  \n Disclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "low_match",
+     "note": "score 38"
     }
-   ]
+   ],
+   "score": 38,
+   "reasons": [
+    "Matched: Game Development, Software, Quality",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Blending",
+    "Debugging",
+    "SR",
+    "Coding",
+    "Data structures"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr Software Engineer - Games | Full Stack - Taniya Malviya",
+    "body": "Dear Hiring Team at Kermagames,\n\nI am writing to apply for the Sr Software Engineer - Games | Full Stack role. I am a Senior Software Engineer, 7+ years, and my background in Game Development, Software, Quality matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "f8a5b7a9c988": {
    "id": "f8a5b7a9c988",
@@ -27878,15 +28104,37 @@
    "emails": [],
    "description": "As a Senior Frontend Engineer, you will lead the architecture, design, and delivery of complex web applications for our meeting platform. You will own large-scale feature development, ensure code quality, and mentor junior engineers. You ll collaborate closely with cross-functional teams to deliver high-performance, scalable, and accessible user experiences. You will also champion best practices and bring startup execution speed while maintaining technical excellence.   \n   \n  **Key Accountabilities & Activities**    \n- Lead the development of complex web applications with React, Next.js, TypeScript, HTML5,   \n   CSS3, JavaScript.\n- Architect scalable and maintainable frontend systems with strong separation of concerns.\n- Drive adoption of RWD, accessibility, and performance best practices across the team.\n- Collaborate with backend and AI engineers to integrate APIs, RTC pipelines, and real-time AI features.\n- Own and improve the frontend build system (Webpack, Vite, or similar) and CI/CD pipelines.\n- Establish and enforce coding standards, testing practices, and documentation guidelines.\n- Conduct design and code reviews, and mentor junior engineers in technical growth.\n- Implement advanced state management (Redux, Zustand, Recoil, MobX).\n- Optimize frontend for low-latency RTC experiences (video/audio streaming).\n- Partner with product managers and designers to align technical feasibility with product vision.\n- Stay updated on frontend trends (SSR/SSG, Next.js, WebAssembly, performance tuning).\n  \n   \n  **Background, Skills & Qualifications**    \n- Bachelor s or Master s degree in Computer Science, Software Engineering, or related field.\n- 8+ years of frontend engineering experience in building production-grade web apps.\n- Expert proficiency in React, Next.js, JavaScript (ES6+), TypeScript, HTML5, CSS3.\n- Strong experience in Responsive Web Design (RWD) and building cross-platform UIs.\n- Proven expertise in state management libraries and architectural patterns.\n- Deep understanding of performance optimization (lazy loading, memoization, bundling).\n- Experience with testing frameworks (Jest, Cypress, Playwright) and CI/CD pipelines.\n- Familiarity with WebRTC or real-time communication technologies.\n- Knowledge of security practices for frontend apps (XSS, CSRF, content security policies).\n- Experience mentoring engineers and driving engineering best practices.\n- Comfortable in a startup environment fast-paced, hands-on, and execution-driven.\n  \n  \nDisclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: Security, Artificial Intelligence, API, Javascript",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "React.js",
+    "Performance tuning",
+    "Front end",
+    "Vision"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr Frontend Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Hilink Ai,\n\nI am writing to apply for the Sr Frontend Engineer role. I am a Senior Software Engineer, 7+ years, and my background in Security, Artificial Intelligence, API matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "a666a7a99aaa": {
    "id": "a666a7a99aaa",
@@ -27902,15 +28150,36 @@
    "emails": [],
    "description": "* Analyse, modernise, and rebuild existing legacy applications using contemporary technologies and scalable architectures.\n* Develop responsive frontend applications using React, Next.js, and TypeScript.\n* Build robust backend services, APIs, and database architectures using Python or Node.js.\n* Design and manage PostgreSQL databases, including data migration and optimisation.\n* Integrate LLMs such as OpenAI, Claude, and Llama into existing products.\n* Develop AI-powered features, including document processing, information extraction, RAG pipelines, semantic search, and intelligent assistants.\n* Implement embeddings, vector databases, prompt engineering, structured outputs, and AI-driven automation.\n* Build asynchronous workflows, background jobs, and event-driven processing systems.\n* Implement authentication, authorisation, API security, and data privacy controls.\n* Establish automated testing, CI/CD pipelines, logging, monitoring, and cloud deployment.\n* Develop reusable AI services, frameworks, and components across multiple products.\n* Monitor and evaluate AI performance, accuracy, hallucinations, retrieval quality, and processing costs.\n* Collaborate with business stakeholders and subject-matter experts to translate business requirements into technical solutions.\n* Document technical standards, recommend architecture improvements, and contribute to the long-term AI development roadmap.\n\nMust Have Skills\n\n* 5+ years of professional experience in full-stack software development.\n* Strong hands-on experience with React, Next.js, and TypeScript.\n* Strong backend development experience using Python (FastAPI/Django) or Node.js.\n* Proven experience rebuilding, modernising, or refactoring legacy applications.\n* Strong knowledge of REST API development and integration.\n* Practical experience with PostgreSQL and database architecture.\n* Hands-on experience integrating LLM APIs and developing Generative AI applications.\n* Understanding of RAG, embeddings, semantic search, and vector databases.\n* Experience with Docker, AWS/Azure, and cloud deployments.\n* Knowledge of authentication, authorisation, and application security.\n* Experience with Git, automated testing, and CI/CD pipelines.\n* Understanding of asynchronous processing, background jobs, and task queues.\n* Strong problem-solving, debugging, and independent project ownership abilities.\n* Ability to communicate technical concepts effectively with non-technical stakeholders.\n\nPreferred Skills\n\n* Experience deploying production-grade RAG and LLM applications.\n* Experience with OCR and intelligent document processing.\n* Knowledge of AI agents, agentic workflows, and MCP integrations.\n* Experience with LangChain, LlamaIndex, or similar AI frameworks.\n* Familiarity with AI evaluation, monitoring, and observability tools.\n* Experience with Redis, Celery, and message queues.\n* Knowledge of Kubernetes and scalable infrastructure.\n* Experience working with sensitive or regulated data.\n* Previous experience as an early-stage engineer, technical lead, or mentoring developers.\n* Familiarity with ESG, sustainability, climate reporting, or risk management platforms.\n\nSkills & Technologies\n\nFull Stack Development | React | Next.js | TypeScript | Python | Node.js | FastAPI | PostgreSQL | REST APIs | LLMs | GenAI | RAG | Vector Databases | AI Agents | Docker | AWS/Azure | CI/CD\n\nDisclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "review",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: API, Backend Development, Architecture, Stack, Automation",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Framework",
+    "Microsoft Azure",
+    "Requirements"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for FULL STACK SOFTWARE ENGINEER - Taniya Malviya",
+    "body": "Dear Hiring Team at My Virtual Mate,\n\nI am writing to apply for the FULL STACK SOFTWARE ENGINEER role. I am a Senior Software Engineer, 7+ years, and my background in API, Backend Development, Architecture matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "1c67a508d82a": {
    "id": "1c67a508d82a",
@@ -27926,15 +28195,38 @@
    "emails": [],
    "description": "Clear Street is modernizing the brokerage ecosystem. Founded in 2018, Clear Street is a diversified financial services firm replacing the legacy infrastructure used across capital markets.\n\nWe started from scratch by building a completely cloud-native clearing and custody system designed for todays complex, global market. Our platform is fully integrated with central clearing houses and exchanges to support billions in trading volume per day. Weve agonized about our data model abstractions, created horizontal scalability, and crafted thoughtful APIs. All so we can provide a best-in-class experience for our clients.\n\nBy combining highly-skilled product and engineering talent with seasoned finance professionals, were building the essentials to compete in todays fast-paced markets.\n\n**The Team:**  The mission of the Clear Street Active team is to provide best execution for every asset class in every market. Active is currently building a new, state-of-the-art, cloud-based trading platform providing high-performance traders access to liquidity venues across multiple asset classes, cutting-edge charting capabilities, and sophisticated order handling with the flexibility to service both the active trader and institutional workflows.   \n   \n\n**The Role:** \n\n* You will build the core AI platform that powers a copilot inside a new, AI-native trading experience\n* You will develop a high-performance backend in Rust that supports streaming responses, low-latency tool execution, caching, and reliable orchestration of model + tools\n* You will design robust APIs and runtime components for AI capabilities: authentication/authorization, rate limits, auditing, tracing, retries, and fallbacks\n* You will build safe action infrastructure for trading workflows: deterministic order previews, confirmation flows, idempotent tool calls, and comprehensive audit logs\n* You will partner with product and frontend to enable great AI-native UX patterns (streaming, citations/grounding, why explanations, reversible actions)\n* You will develop a deep understanding of the business domain and help translate it into secure, resilient platform primitives\n\n  **Tech Stack:**  Rust (backend), Postgres, TypeScript, React / React Native, LLM APIs / model serving\n\n**Requirements:** \n\n* At least Eight (8) years of experience and strong proficiency with any programming language\n* Strong knowledge of systems programming fundamentals: concurrency, networking, performance profiling, reliability, and distributed systems patterns\n* Experience designing and operating production APIs/services with strong observability, correctness guarantees, and security considerations\n* Ability to work with stakeholders to define platform requirements, design the architecture, and deliver it end-to-end\n* High degree of self-motivation and willingness to jump into unfamiliar areas to solve problems\n\n**Bonus:** \n\n* Strong Rust experience in production (Tokio/async, service design, performance tuning)\n* Experience building platforms for AI/ML inference, tool execution, streaming, or retrieval/grounding systems\n* Experience in trading systems (order lifecycle, execution, risk checks, auditability) or other mission-critical financial infrastructure\n* Deep experience with trading across asset classes, margin types, etc.\n* Experience with Postgres performance and data modeling in high-throughput systems\n\n  \n  \nDisclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "low_match",
+     "note": "score 38"
     }
-   ]
+   ],
+   "score": 38,
+   "reasons": [
+    "Matched: API, Architecture, Ai Platform",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Concurrent",
+    "Cache",
+    "Capital Markets",
+    "Networking",
+    "Data"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr / Staff Platform Software Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at Clearstreet,\n\nI am writing to apply for the Sr / Staff Platform Software Engineer role. I am a Senior Software Engineer, 7+ years, and my background in API, Architecture, Ai Platform matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "5e502cbb8015": {
    "id": "5e502cbb8015",
@@ -27950,15 +28242,32 @@
    "emails": [],
    "description": "Flycatch Infotech Pvt. Ltd. is looking for a Full Stack Developer to build and maintain web applications, from backend services through to the user interface.\n\nExperience: 5 years\n\nContract: 1 year\n\nWork mode: Remote\n\nPay: ₹1,50,000 per month\n\nJoining: Immediate joiners preferred\n\nApply by: 31 December 2026\n\nWhat you'll do\n\n* Build backend services and APIs with Node.js\n\n* Develop responsive interfaces with React.js\n\n* Design and query MySQL and MongoDB databases\n\n* Deploy and support applications in the cloud\n\n* Integrate payment systems such as Stripe\n\n* Use AI coding agents in day-to-day development\n\nWhat you'll need\n\n* 5 years of experience, with strong Node.js and React.js skills\n\n* Working knowledge of databases such as MySQL and MongoDB\n\n* Experience with AWS, Azure or GCP\n\n* Familiarity with a payment system such as Stripe\n\n* Experience with Claude Code or similar AI coding agents\n\nPay: ₹150,000.00 per month\n\nWork Location: Remote",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "review",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "review",
+     "note": "score 70"
     }
-   ]
+   ],
+   "score": 70,
+   "reasons": [
+    "Matched: agents, apis, applications, aws, backend",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full Stack Developer (Node.js / React.js) - Taniya Malviya",
+    "body": "Dear Hiring Team at Flycatch Infotech Private Ltd,\n\nI am writing to apply for the Full Stack Developer (Node.js / React.js) role. I am a Senior Software Engineer, 7+ years, and my background in agents, apis, applications matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "0f593788f274": {
    "id": "0f593788f274",
@@ -27974,15 +28283,32 @@
    "emails": [],
    "description": "**₹20L to ₹30L a year****.** Build Rezifi from the database to the screen: the React app job seekers open every day, the Node API and the Postgres beneath it, all in TypeScript.\n\nNot this one? Over 45,000 jobs in India at other companies, each confirmed in the last 3 days.\n\n  \n\n**The work**\n------------\n\n* Deliver features end to end, from the schema to the screen.\n* Work across the resume editor, the jobs feed, billing and the free ATS check.\n* Make sure the app stays fast on a slow phone as well as a laptop.\n* Look at the numbers, talk to users and choose what comes next.\n\n**What you bring**\n------------------\n\n* React and Node in production, in strong TypeScript.\n* Comfort with SQL: schemas, migrations and slow queries.\n* You test your own work and care about what a user feels.\n* Clear writing. We prefer plain words to jargon.\n\n**Nice to have**\n----------------\n\n* Hono, Vite or Next.js\n* Drizzle ORM\n* Cloudflare Workers\n* Heavy use of AI coding tools\n\n**About this job**\n------------------\n\nRezifi tailors a person's own resume to each job, scores it the way an ATS reads it, ranks the openings that fit and fills in applications. In this role you work across all of it.\n\nOne week might bring a new step in the resume editor, the next a faster jobs feed or a billing flow. Your features go from a table in Postgres to the button a job seeker presses, and you see real people use them.\n\nThis job is fully remote. You can work from anywhere in India.\n\n**The stack**\n-------------\n\n* TypeScript\n* React\n* Vite\n* Next.js\n* Node\n* Hono\n* Postgres\n* Redis\n\nPosted 14 Dec 2026Still hiring, confirmed 25 Dec 2026",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "low_match",
+     "note": "score 52"
     }
-   ]
+   ],
+   "score": 52,
+   "reasons": [
+    "Matched: across, api, app, applications., can",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for React Full Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Rezifi,\n\nI am writing to apply for the React Full Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in across, api, app matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "ca1e2263fc9b": {
    "id": "ca1e2263fc9b",
@@ -27998,15 +28324,39 @@
    "emails": [],
    "description": "**Job Summary**    \n\nWe re looking for a sharp, proactive CRO Analyst to join our team as a freelancer. You ll own A/B test setup and analysis end-to-end, work directly alongside our senior CRO team, and communicate findings to clients. This role sits at the intersection of data, UX intuition, and clean technical execution.   \n   \n  **Responsibilities**    \n\n* Set up, manage, and monitor A/B tests using Convert.com and VWO\n* Analyze test results using the Bayesian method and forecast revenue lift\n* Communicate test findings and insights to clients via weekly progress updates\n* Collaborate with designers and developers to implement winning variations\n* Join 2 monthly calls per client to discuss strategy and provide recommendations\n* Participate in internal team syncs at least twice a week\n* Ensure test setup aligns with Shopify templates and targeting is accurate\n\n **Requirements**    \n\n* 2+ years of CRO experience in a performance-focused environment\n* Hands-on experience setting up A/B tests end-to-end, from hypothesis to analysis\n* Proficiency in Convert.com or a comparable testing platform (VWO, Optimizely)\n* Strong GA4 skills - event tracking, funnel analysis, and data interpretation\n* Solid JavaScript skills - able to write clean, dynamic DOM manipulation code without fixed delays or fragile class-based targeting\n* Working knowledge of HTML/CSS for test setup and variant implementation\n* Understanding of Shopify architecture - sections, templates, and theme structure\n* Available during US Pacific Time business hours\n\n **Nice to Have**    \n\n* Experience with Google Looker Studio for reporting\n* Familiarity with heuristic evaluation frameworks (Nielsen s 10, LIFT model, etc.)\n* Experience with session recording and heatmap tools (Hotjar, Microsoft Clarity)\n* Prior agency experience working across multiple client accounts simultaneously\n\n  \n  \nDisclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "low_match",
+     "note": "score 0"
     }
-   ]
+   ],
+   "score": 0,
+   "reasons": [
+    "Few keyword matches",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Hotjar",
+    "CSS",
+    "Analysis",
+    "DOM",
+    "UX",
+    "Bayesian"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for CRO Analyst - Taniya Malviya",
+    "body": "Dear Hiring Team at Blue Stout,\n\nI am writing to apply for the CRO Analyst role. I am a Senior Software Engineer, 7+ years, and my background in software engineering matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "76f5c48e9b29": {
    "id": "76f5c48e9b29",
@@ -28022,15 +28372,36 @@
    "emails": [],
    "description": "**Job Summary**    \n\nJob Title: Senior Backend Developer. This is a remote position. Location: Noida. Working Mode: Remote. Type: Full-time. Experience: 4-5 Years.   \n   \n  **Responsibilities**    \n\n* Architect and build scalable microservices using Go and Node.js\n* Design clean, secure APIs and data pipelines for real-time voice and chat systems\n* Manage cloud infrastructure on Azure or AWS (App Services, containers, databases)\n* Optimize backend systems for performance, cost-efficiency, and reliability\n* Collaborate with AI and Engineering teams to launch new features rapidly\n* Own deployments, monitoring, and backend stability in a production environment\n* Contribute to code reviews, system design decisions, and long-term architecture strategy\n\n  \n   \n  **Requirements**    \n\n* We\u00027re looking for someone with hands-on experience building and scaling systems from scratch, including owning 0-1 product development and scaling them reliably in production environments.\n* At least 3+ years of backend or full-stack experience with Go (Golang), Node.js, React, PostgreSQL or MongoDB\n* Strong understanding of system design, microservice architecture, and clean code practices\n* Experience deploying and scaling cloud applications on Azure or AWS\n* Proven track record of delivering end-to-end features in SaaS, voice tech, or AI-driven platforms\n* A product-first mindset - you think about UX and business impact, not just code\n* Strong communication, ownership, and cross-functional collaboration skills\n* A self-starter attitude - you thrive in startup environments and ambiguity\n\n  \n   \n  **Good to have (Bonus Points)**    \n\n* Exposure to Next.js, or frontend integration workflows\n* Familiarity with CRM integrations, WhatsApp APIs, Twilio, or Knowlarity\n* Experience in early-stage startups or mentoring junior engineers\n* Passion for AI, voice interfaces, or building tools that transform CX\n\n  \n  \nDisclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-29T11:30:47+00:00",
-   "status": "new",
-   "updated_at": "2026-12-29T11:30:47+00:00",
+   "status": "review",
+   "updated_at": "2026-12-29T11:30:50+00:00",
    "history": [
     {
      "at": "2026-12-29T11:30:47+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-29T11:30:50+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: Integration, Backend Development, App Support, Node, IT services",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Golang",
+    "SR",
+    "Coding"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Sr Backend Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Weya,\n\nI am writing to apply for the Sr Backend Developer role. I am a Senior Software Engineer, 7+ years, and my background in Integration, Backend Development, App Support matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   }
  },
  "runs": [
