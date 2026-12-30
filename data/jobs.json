@@ -28417,15 +28417,32 @@
    "emails": [],
    "description": "**Experience Required:** 8-12 Years  \n**No. of vacancies:** 1  \n**Job Type:** Full Time  \n**Vacancy Role:** WFH  \n**Job Category:** Development\n\n**Job Description**\n\nWe are looking for an experienced **Lead Platform Engineer** to independently manage, maintain and ensure the reliability of a **live EV Charging Software Platform for an Australian client.** The platform includes Charge Point Management Systems (CPMS), OCPP and OCPI protocols, adaptive load management, payment integrations, operator portals and React Native-based driver applications. This role primarily focuses on production maintenance, system reliability, security, troubleshooting and compliance rather than new product development.\n\n**Roles & Responsibilities**\n\n* The candidate will be responsible for managing production uptime, monitoring system performance, handling incidents and resolving technical issues.\n* They will manage cloud infrastructure and deployments using Google Cloud Platform, Kubernetes, Argo CD and Bitbucket Pipelines.\n* The role also involves maintaining and releasing React Native/Expo mobile applications across Apple App Store and Google Play Store, including white-label applications.\n* The candidate will manage **OCPP and OCPI protocol updates**, Stripe Connect payment integrations, billing, payouts and reporting requirements.\n* Additionally, the candidate will oversee platform security, access management, credentials, backups and disaster recovery processes.\n* They will diagnose remote EV charger-related issues using OCPP logs and metrics, troubleshoot modem, SIM and meter-related faults, and handle technical escalations from operators and partners.\n* Maintaining technical documentation, operational procedures and deployment runbooks will also be an important part of the role.\n\n**Qualifications**\n\n* Candidates must have 8+ years of experience in software engineering, including significant experience managing and maintaining live production systems.\n* Strong hands-on expertise in **Go (Golang), Chi, Ent, SQLBoiler, TypeScript, Node.js, Express.js, Next.js, React and React Native is required.**\n* The candidate should have strong knowledge of **PostgreSQL, Redis, Kubernetes, Google Cloud Platform, GKE Autopilot, Cloud SQL, Argo CD, Kustomize and infrastructure-as-code tools such as Pulumi or Terraform.**\n* Experience with AWS Cognito, SES, S3 and Stripe Connect is essential. Knowledge of OCPP (1.6J / 2.0.1) and OCPI protocols, or similar IoT/device communication protocols, is highly desirable.\n* Hands-on experience with mobile application releases on both Apple App Store and Google Play Store is also required.\n* A strong understanding of cloud security, access management, backup management and production incident handling is expected.\n* The ideal candidate should have previous experience working as a Senior Engineer, Lead Engineer or Platform Engineer with ownership of a live production platform.\n* They must be comfortable working independently, taking complete responsibility for technical operations, troubleshooting complex issues and communicating effectively with international stakeholders.\n* **Excellent written and verbal English communication skills are required.**\n\nPay: ₹1,800,000.00 - ₹3,000,000.00 per year\n\nBenefits:\n\n* Flexible schedule\n* Leave encashment\n* Provident Fund\n* Work from home\n\nWork Location: Remote",
    "found_at": "2026-12-30T11:09:17+00:00",
-   "status": "new",
-   "updated_at": "2026-12-30T11:09:17+00:00",
+   "status": "review",
+   "updated_at": "2026-12-30T11:09:20+00:00",
    "history": [
     {
      "at": "2026-12-30T11:09:17+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-30T11:09:20+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: across, also, app, application, applications",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Lead Product Engineer - Taniya Malviya",
+    "body": "Dear Hiring Team at ChicMic Studios,\n\nI am writing to apply for the Lead Product Engineer role. I am a Senior Software Engineer, 7+ years, and my background in across, also, app matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "30683f808836": {
    "id": "30683f808836",
@@ -28441,15 +28458,32 @@
    "emails": [],
    "description": "Job Title : Senior Software Engineer (.NET)\n\nBudget- 90K+GST\n\nExperience: 5+\n\nWork Arrangement: Remote\n\nEngagement: Contract\n\nAvailability: Immediate joiners preferred\n\nNote- We are looking for candidates based in Kerala, Tamil Nadu or Karnataka.\n\nWe are looking for technically strong, hands-on professionals with 4–7 years of relevant experience who can contribute to the design, development and deployment of enterprise-grade applications.\n\nPosition Details:\n\nKey Responsibilities:\n\nDesign, develop, test and maintain enterprise-grade web applications and RESTful APIs.\n\nBuild responsive front-end applications using Angular, Vue.js or React.\n\nDevelop backend services using C#, .NET Core and ASP.NET Core.\n\nDesign and optimize database solutions using Microsoft SQL Server and Entity Framework.\n\nImplement application deployment, CI/CD pipelines and DevOps practices.\n\nManage and troubleshoot application hosting using IIS and Azure App Services.\n\nEnsure code quality, application performance, security and maintainability.\n\nMust-Have Skills:\n\n4–7 years of hands-on experience in .NET / ASP.NET Core and C#.\n\nStrong proficiency in Angular 10+ (Vue.js / React also considered).\n\nRESTful API development and Entity Framework.\n\nMicrosoft SQL Server, stored procedures and query optimization.\n\nTypeScript, JavaScript (ES6+), HTML5 and CSS3.\n\nIIS administration and deployment.\n\nMicrosoft Azure services.\n\nHands-on experience with CI/CD pipelines using Azure DevOps or GitHub Actions.\n\nStrong problem-solving and communication skills.\n\nGood-to-Have Skills:\n\nExperience with Vue.js (preferred).\n\nKnowledge of Tailwind CSS.\n\nExperience with Azure App Services.\n\nCloud and on-premises deployment experience.\n\nApplication performance optimization and responsive UI development.\n\nAbility to lead technical initiatives and collaborate with cross-functional teams.\n\nWork Location: Remote",
    "found_at": "2026-12-30T11:09:17+00:00",
-   "status": "new",
-   "updated_at": "2026-12-30T11:09:17+00:00",
+   "status": "review",
+   "updated_at": "2026-12-30T11:09:20+00:00",
    "history": [
     {
      "at": "2026-12-30T11:09:17+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-30T11:09:20+00:00",
+     "status": "review",
+     "note": "score 90"
     }
-   ]
+   ],
+   "score": 90,
+   "reasons": [
+    "Matched: also, angular, api, app, application",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Senior Software Engineer(.NET) - Taniya Malviya",
+    "body": "Dear Hiring Team at Codeone Technology Pvt ltd,\n\nI am writing to apply for the Senior Software Engineer(.NET) role. I am a Senior Software Engineer, 7+ years, and my background in also, angular, api matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "eeef6afc169d": {
    "id": "eeef6afc169d",
@@ -28465,15 +28499,39 @@
    "emails": [],
    "description": "**Job Summary**    \n\nAs a Lead Engineer on the Platform Data team, you will play a pivotal role in shaping the foundation of HighLevel's platform. You'll design and develop shared frameworks, libraries, and core services that power products at scale. This role is ideal for engineers who thrive in ambiguity, enjoy solving large-scale engineering challenges, and are passionate about creating systems that enable massive impact across teams.   \n   \n  **Requirements**    \n\n* 7+ Years of overall experience.\n* Software engineering experience, with demonstrated success in distributed systems or large-scale backend services\n* Extensive experience configuring, tuning, and operating large-scale managed databases handling TB-PB data volumes and billions of records.\n* Hands-on experience designing, optimizing, and scaling systems using modern databases such as ElasticSearch, Firestore, MongoDB, ClickHouse, and Redis\n* Proven mastery of any programming language with clean, testable codeProven ability to lead technically, navigate ambiguity, and deliver impactful results\n* Deep understanding of distributed-systems principles (CAP, consistency, consensus) and observability best practices.\n* Experiencewith CI/CD, containers (Docker/Kubernetes), and IaC (Terraform/Ansible) for database automation.\n* Solid grasp of SQL fundamentals; prior work with relational engines is a plus.\n\n  \n   \n  **1. Data System Design, Optimization, and Scaling (Database Focus):**    \n\n* Design systems that efficiently interact with large-scale data using ElasticSearch, Google Firestore, MongoDB Atlas, ClickHouse, and Redis.\n* Design, configure, and optimize large-scale clusters of SQL (Postgres), MongoDB, ElasticSearch, and ClickHouse (TB-PB scale, billions of records).Contribute to high-performance service architecture capable of handling terabytes of data.\n* Instrument, benchmark, and tune query paths, indexing, memory/CPU usage, and storage layouts to ensure sub-second latencies.\n\n  \n   \n  **2. Framework, Service Development, and Engineering Leadership:**    \n\n* Develop, and maintain reusable frameworks, SDKs, and core platform services in programming languages like Node.js and GoLang.\n* Lead design reviews, establish best practices, and mentor senior engineers to raise technical standards across the organization.\n\n  \n   \n  **3. Cross-Functional Collaboration and Governance:**    \n\n* Collaborate with product and platform teams to embed best-practice data-access patterns, enforce SLAs, and review overall system design.\n* Partner with multiple teams to deliver reliable, secure, and maintainable platform capabilities.\n* Establish governance for backup/restore, disaster recovery, security, and compliance across AWS, GCP, and Azure environments.\n\n  \n   \n  **Nice to Have:**    \n\n* Leadership of multi-region or hybrid-cloud data platforms.\n* Expertise in ClickHouse-based real-time analytics or ElasticSearch-powered search at scale.\n* Hands-on with streaming or ETL frameworks (PubSub, Kafka, Pulsar, Spark, Flink).\n\n  \n  \nDisclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-30T11:09:17+00:00",
-   "status": "new",
-   "updated_at": "2026-12-30T11:09:17+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-30T11:09:20+00:00",
    "history": [
     {
      "at": "2026-12-30T11:09:17+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-30T11:09:20+00:00",
+     "status": "low_match",
+     "note": "score 25"
     }
-   ]
+   ],
+   "score": 25,
+   "reasons": [
+    "Matched: AWS, Automation",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Recovery",
+    "Docker",
+    "Distribution",
+    "Elastic Search",
+    "Disaster recovery",
+    "Disaster Recover"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Lead Backend Engineer - Platform Data - Taniya Malviya",
+    "body": "Dear Hiring Team at Highlevel Llc,\n\nI am writing to apply for the Lead Backend Engineer - Platform Data role. I am a Senior Software Engineer, 7+ years, and my background in AWS, Automation matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "29fc88246815": {
    "id": "29fc88246815",
@@ -28489,15 +28547,32 @@
    "emails": [],
    "description": "**Job Title:** Full Stack AI Developer (Python, RAG & React) - Remote\n\n**Job Overview:**\n\nWe are looking for a hands-on **Full Stack AI Developer** with 3+ years of experience to design, build, and scale production AI systems, RAG pipelines, and intelligent chatbots. You will work closely with our AI and engineering teams to take LLM-powered applications from concept to deployment—combining robust Python backends with responsive React interfaces.\n\nThis is a great opportunity for a builder who wants to work deeply with applied AI, agentic workflows, and modern full-stack architecture.\n\n**Requirements:**\n\n* **Strong Python & FastAPI Fundamentals:** Proven experience building, debugging, and scaling production APIs with Python and FastAPI.\n* **Hands-on AI & RAG Experience:** Practical experience working with LLMs, Retrieval-Augmented Generation (RAG) pipelines, embeddings, vector databases, and prompt engineering.\n* **Frontend Development (React):** Proficiency in building clean, responsive user interfaces in **React** (bonus if you effectively leverage AI coding tools to ship faster).\n* **End-to-End Ownership:** Must have shipped at least one production application independently.\n* **Problem-Solving Mindset:** Strong technical troubleshooting and debugging skills across backend, AI pipelines, and cloud infrastructure.\n* **Tech Stack:** Python, FastAPI, LLMs, RAG, Vector Databases (e.g., Pinecone / pgvector), React, Azure (or AWS), Docker.\n\n**Key Responsibilities:**\n\n* Design, develop, and deploy production **AI chatbots, virtual assistants, and RAG-powered applications** using Python and FastAPI.\n* Build and optimize **RAG pipelines**, including document ingestion, chunking strategies, embeddings, semantic search, and context retrieval to improve answer accuracy and reduce hallucinations.\n* Develop intuitive, real-time **React frontends** that integrate seamlessly with streaming LLM APIs and backend services.\n* Integrate commercial and open-source LLMs with cloud services (Azure), databases, and third-party APIs.\n* Evaluate, test, and fine-tune AI workflows for latency, reliability, token cost, and response quality.\n* Debug and resolve technical issues across the full stack, from vector retrieval anomalies to API bottlenecks.\n* Stay current with advancements in LLMs, RAG architectures, and agentic AI frameworks to continuously improve our systems.\n\n**About Us:**\n\nDistinct Cloud Labs is a leader in AI and ML innovation, specializing in custom software development to empower businesses. We offer AI strategy consulting, machine learning solutions, natural language processing, and production AI systems to help organizations drive real business transformation. Join our team to build impactful, AI-first applications that enhance operations and customer experiences.\n\nJob Type: Full-time\n\nPay: ₹400,000.00 - ₹700,000.00 per year\n\nBenefits:\n\n* Flexible schedule\n* Paid sick time\n\nApplication Question(s):\n\n* What application have you built from scratch as a full-stack developer?\n* How do you debug Fast API code and Frontend framework code?\n* You will have to complete a small assignment as part of the interview process. Are you comfortable with this?\n\nExperience:\n\n* Full-stack development: 3 years (Required)\n\nWork Location: Remote",
    "found_at": "2026-12-30T11:09:17+00:00",
-   "status": "new",
-   "updated_at": "2026-12-30T11:09:17+00:00",
+   "status": "review",
+   "updated_at": "2026-12-30T11:09:20+00:00",
    "history": [
     {
      "at": "2026-12-30T11:09:17+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-30T11:09:20+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: across, api, apis, application, applications",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full Stack AI Developer - Remote - Taniya Malviya",
+    "body": "Dear Hiring Team at Distinct Cloud Labs,\n\nI am writing to apply for the Full Stack AI Developer - Remote role. I am a Senior Software Engineer, 7+ years, and my background in across, api, apis matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "837a76322e47": {
    "id": "837a76322e47",
@@ -28513,15 +28588,32 @@
    "emails": [],
    "description": "SAP BTP Full-Stack Developer\n\n**Experience:** 7+ Years  \n**Location:** Remote  \n**Work Timings:** 6:30 AM – 3:30 PM IST\n\nJob Description\n\nWe are looking for an experienced **SAP BTP Full-Stack Developer** with a strong background in SAP ABAP and hands-on experience in SAP Business Technology Platform (BTP), cloud-native application development, and AI-enabled solutions.\n\nThe ideal candidate should have experience developing end-to-end SAP applications, including backend development using ABAP Cloud/RAP or CAP, frontend development using SAPUI5/Fiori, and integration with SAP systems. Exposure to building custom AI agents using SAP Joule Studio and SAP AI technologies is highly desirable.\n\nKey Responsibilities\n\n* Design, develop, and deploy SAP BTP applications and extensions following Clean Core principles.\n* Develop backend services using ABAP Cloud, RAP, CDS Views, or CAP (Node.js/Java).\n* Build frontend applications using SAPUI5 and Fiori Elements.\n* Develop and integrate OData V2/V4 and REST APIs.\n* Work with SAP Integration Suite (CPI) for system integrations.\n* Modernize legacy ABAP developments into cloud-ready extensions.\n* Configure SAP BTP services, security, destinations, and connectivity.\n* Design and develop custom AI agents using SAP Joule Studio / SAP Build.\n* Integrate AI solutions with SAP business data and processes.\n* Work with SAP AI Core and\n\nPay: ₹80,000.00 - ₹90,000.00 per month\n\nWork Location: Remote",
    "found_at": "2026-12-30T11:09:17+00:00",
-   "status": "new",
-   "updated_at": "2026-12-30T11:09:17+00:00",
+   "status": "review",
+   "updated_at": "2026-12-30T11:09:20+00:00",
    "history": [
     {
      "at": "2026-12-30T11:09:17+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-30T11:09:20+00:00",
+     "status": "review",
+     "note": "score 68"
     }
-   ]
+   ],
+   "score": 68,
+   "reasons": [
+    "Matched: agents, application, applications, backend, building",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for SAP BTP Full-Stack Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Cito Techno,\n\nI am writing to apply for the SAP BTP Full-Stack Developer role. I am a Senior Software Engineer, 7+ years, and my background in agents, application, applications matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "4413738d3ebc": {
    "id": "4413738d3ebc",
@@ -28537,15 +28629,32 @@
    "emails": [],
    "description": "**₹20L to ₹30L a year****.** A remote full stack job in Node.js and React: own features across Rezifi's web app, API and Postgres, from the first sketch to the live release.\n\nNot this one? Over 45,000 jobs in India at other companies, each confirmed in the last 3 days.\n\n  \n\n**The work**\n------------\n\n* Own features from the database design to the finished screen.\n* Build across the resume editor, the jobs feed, billing and the free ATS check.\n* Find what is slow, on a budget phone first, and fix it.\n* Read the numbers, talk to users and help decide what to build.\n\n**What you bring**\n------------------\n\n* React and Node in production, with TypeScript you are confident in.\n* SQL you can design with: schemas, migrations and slow queries.\n* You test your own work, and you notice when a screen feels wrong.\n* Plain, clear writing.\n\n**Nice to have**\n----------------\n\n* Hono, Vite or Next.js\n* Drizzle ORM\n* Cloudflare Workers\n* Daily use of AI coding tools\n\n**About this job**\n------------------\n\nRezifi takes a person through a job application: their own resume fitted to the job, an ATS score, a feed of openings that suit them, and the form filled in. You work on every part of it.\n\nThe work changes week to week. It could be a new tool in the resume editor, a faster jobs feed or a change to billing. You design the tables, write the API, build the screen and watch how people use it.\n\nThis job is fully remote. You can work from anywhere in India.\n\n**The stack**\n-------------\n\n* TypeScript\n* React\n* Vite\n* Next.js\n* Node\n* Hono\n* Postgres\n* Redis\n\nPosted 29 Dec 2026",
    "found_at": "2026-12-30T11:09:17+00:00",
-   "status": "new",
-   "updated_at": "2026-12-30T11:09:17+00:00",
+   "status": "low_match",
+   "updated_at": "2026-12-30T11:09:20+00:00",
    "history": [
     {
      "at": "2026-12-30T11:09:17+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2026-12-30T11:09:20+00:00",
+     "status": "low_match",
+     "note": "score 55"
     }
-   ]
+   ],
+   "score": 55,
+   "reasons": [
+    "Matched: across, api, app, application, can",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full Stack Node.js Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Rezifi,\n\nI am writing to apply for the Full Stack Node.js Developer role. I am a Senior Software Engineer, 7+ years, and my background in across, api, app matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "209bd880cbb3": {
    "id": "209bd880cbb3",
@@ -28561,15 +28670,36 @@
    "emails": [],
    "description": "* Develop, test, and deploy full-stack applications using React.\n* Design and implement secure and efficient IAM systems.\n* Collaborate with cross-functional teams to identify and prioritize project requirements.\n* Ensure compliance with industry standards and best practices for security and scalability.\n* Troubleshoot and resolve technical issues efficiently.\n* Participate in code reviews and contribute to improving the overall code quality.\n\n  \n  \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.",
    "found_at": "2026-12-30T11:09:17+00:00",
-   "status": "new",
-   "updated_at": "2026-12-30T11:09:17+00:00",
+   "status": "review",
+   "updated_at": "2026-12-30T11:09:20+00:00",
    "history": [
     {
      "at": "2026-12-30T11:09:17+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2026-12-30T11:09:20+00:00",
+     "status": "review",
+     "note": "score 62"
     }
-   ]
+   ],
+   "score": 62,
+   "reasons": [
+    "Matched: Quality, Javascript, Code Quality, Full Stack, Development",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "Node.js",
+    "IAM",
+    "Coding"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full Stack Developer (React & Node.js) with IAM Experience - Taniya Malviya",
+    "body": "Dear Hiring Team at Jigya Software Services,\n\nI am writing to apply for the Full Stack Developer (React & Node.js) with IAM Experience role. I am a Senior Software Engineer, 7+ years, and my background in Quality, Javascript, Code Quality matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   }
  },
  "runs": [
