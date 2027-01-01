@@ -28575,15 +28575,32 @@
    "emails": [],
    "description": "We are expanding our development team and seeking for **4+ years of experienced** passionate Full Stack **.NET Developer** with , strong **Angular** skills for front-end development, and expertise in building **microservices**. If you're excited about working in an innovative and collaborative environment, we'd love to hear from you!\n\n**Location**: Remote\n\n**Key Responsibilities:**\n\n* Design, develop, and maintain scalable, high-performance **web applications** using **ASP.NET Core** for back-end and **Angular** for front-end development.\n* Implement **microservices** architecture to create modular, flexible, and maintainable systems.\n* Write clean, efficient, and reusable code for both front-end and back-end components.\n* Collaborate with cross-functional teams, including product managers, UX/UI designers, and other developers, to build seamless applications.\n* Develop **RESTful APIs** to facilitate communication between front-end and back-end systems.\n* Integrate third-party APIs and services as needed.\n* Work with databases like **SQL Server** or **NoSQL** databases to store and retrieve data efficiently.\n* Participate in code reviews, testing, and debugging to ensure high-quality code and deliverables.\n* Optimize application performance and scalability, ensuring that the applications are efficient and meet performance requirements.\n* Stay up to date with the latest industry trends and technologies to enhance the development process.\n\n**Qualifications:**\n\n* **4+ years** of professional experience as a **Full Stack .NET Developer**.\n* Strong knowledge of **C#** and **ASP.NET Core** for building back-end services.\n* Expertise in **Angular** for building dynamic and responsive user interfaces.\n* Experience in building and maintaining **microservices** architectures.\n* Strong understanding of **RESTful APIs** and **JSON** for data exchange.\n* Experience with databases such as **SQL Server**, **MongoDB**, or other NoSQL databases.\n* Familiarity with **Docker** and **Kubernetes** for containerization and orchestration of microservices.\n* Knowledge of **CI/CD** pipelines and tools for automated deployment (e.g., Jenkins, Azure DevOps, GitHub Actions).\n* Strong problem-solving skills and ability to work in an Agile/Scrum environment.\n* Excellent communication skills and ability to work collaboratively in a team setting.\n\n**Preferred Skills:**\n\n* Experience with cloud platforms like Azure or AWS.\n* Familiarity with CI/CD tools and practices.\n* Exposure to Docker or containerized environments.\n\nPay: ₹40,000.00 - ₹50,000.00 per month\n\nBenefits:\n\n* Flexible schedule\n* Health insurance\n* Paid time off\n* Work from home\n\nApplication Question(s):\n\n* What is your notice period? (in days)\n* Is an in-hand monthly salary of ₹45,000 to ₹50,000 acceptable for you?\n\nExperience:\n\n* .NET Framework: 4 years (Required)\n* Angular: 4 years (Required)\n\nWork Location: Remote",
    "found_at": "2027-01-01T11:42:56+00:00",
-   "status": "new",
-   "updated_at": "2027-01-01T11:42:56+00:00",
+   "status": "review",
+   "updated_at": "2027-01-01T11:42:59+00:00",
    "history": [
     {
      "at": "2027-01-01T11:42:56+00:00",
      "status": "new",
      "note": "found on indeed"
+    },
+    {
+     "at": "2027-01-01T11:42:59+00:00",
+     "status": "review",
+     "note": "score 100"
     }
-   ]
+   ],
+   "score": 100,
+   "reasons": [
+    "Matched: angular, apis, application, applications, applications.",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for Full Stack .Net Developer - Taniya Malviya",
+    "body": "Dear Hiring Team at Lattech,\n\nI am writing to apply for the Full Stack .Net Developer role. I am a Senior Software Engineer, 7+ years, and my background in angular, apis, application matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   },
   "b4ca91d0a24c": {
    "id": "b4ca91d0a24c",
@@ -28599,15 +28616,37 @@
    "emails": [],
    "description": "**Job Category:**   IT\n\n**Job Type:**   Full Time\n\n**Job Location:**   Bangalore\n\n**Job Title: .NET Full-Stack Developer**\n\n**Location:** **Bangalore**\n\n**Key Skills:**   \n- C# / .NET / ASP.NET / .NET Core  \n- Angular / React / JavaScript / TypeScript  \n- SQL Server / T-SQL  \n- REST API / Web API / Web Services  \n- Git / Version Control  \n- Azure / AWS - Good to have  \n- CI/CD DevOps - Good to have\n\nLooking for candidates with strong hands-on experience in **.NET Full-Stack Development**.\n\n**Kind Note: Please apply or share your resume only if it matches the above criteria.**",
    "found_at": "2027-01-01T11:42:56+00:00",
-   "status": "new",
-   "updated_at": "2027-01-01T11:42:56+00:00",
+   "status": "low_match",
+   "updated_at": "2027-01-01T11:42:59+00:00",
    "history": [
     {
      "at": "2027-01-01T11:42:56+00:00",
      "status": "new",
      "note": "found on naukri"
+    },
+    {
+     "at": "2027-01-01T11:42:59+00:00",
+     "status": "low_match",
+     "note": "score 50"
     }
-   ]
+   ],
+   "score": 50,
+   "reasons": [
+    "Matched: API, AWS, Javascript, Development",
+    "Scored offline (no AI key)"
+   ],
+   "missing_skills": [
+    "React.js",
+    "Microsoft Azure",
+    "Server",
+    "SQL"
+   ],
+   "scored_by": "keywords",
+   "draft": {
+    "to": "",
+    "subject": "Application for JC05102026- ServiceMax Architect - Taniya Malviya",
+    "body": "Dear Hiring Team at Amakshar Technology,\n\nI am writing to apply for the JC05102026- ServiceMax Architect role. I am a Senior Software Engineer, 7+ years, and my background in API, AWS, Javascript matches what you are looking for.\n\nI would welcome the chance to discuss how I can contribute to your team. My resume is attached for your review.\n\nThank you for your time and consideration.\n\nBest regards,\nTaniya Malviya\nSenior Software Engineer, 7+ years"
+   }
   }
  },
  "runs": [
